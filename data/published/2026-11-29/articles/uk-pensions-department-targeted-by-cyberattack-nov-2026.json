@@ -1,0 +1,175 @@
+{
+  "id": "2026-11-29-uk-pensions-department-targeted-by-cyberattack",
+  "slug": "uk-pensions-department-targeted-by-cyberattack-nov-2026",
+  "publishedAt": "2026-11-29T03:01:11.340790Z",
+  "category": "economics",
+  "title": "UK Pension Services Remain Offline Following Cyberattack",
+  "subtitle": "Government officials work to restore systems as citizens raise concerns over potential payment delays",
+  "summary": {
+    "en": "The UK Department for Work and Pensions has confirmed that a deliberate cyberattack forced several online services to shut down. While officials state that pension and welfare payments are continuing, many users remain unable to access their accounts. Experts suggest the shutdown was a necessary precaution to prevent data theft from older computer systems. The government is working with national security agencies to investigate the incident and restore full access. This event highlights growing concerns about the vulnerability of public digital infrastructure to modern cyber threats.",
+    "zh": "英國就業與退休保障部已證實，一場蓄意的網路攻擊迫使多項線上服務關閉。儘管官員表示退休金與福利金的發放作業持續進行，但許多使用者仍無法登入帳戶。專家認為，關閉系統是防止舊有電腦系統資料遭竊的必要預防措施。政府正與國家安全機構合作調查此事件並恢復全面存取。此事件凸顯了大眾對於公共數位基礎設施在面對現代網路威脅時之脆弱性的日益擔憂。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "The UK's Department for Work and Pensions (DWP) remains in the middle of a major digital recovery effort after confirming a deliberate cyberattack on its systems. The incident, which began late Thursday, forced the government to take several online portals offline as a precaution. These systems include services for state pensions, Universal Credit, and Personal Independence Payment (PIP). As of Saturday afternoon, many of these services were still unavailable to the public.",
+      "zh": "英國就業與退休保障部（Department for Work and Pensions，簡稱 DWP）在證實其系統遭到蓄意網路攻擊後，目前正處於大規模數位修復工作的核心階段。這起事件始於週四深夜，迫使政府採取預防措施，將多個線上入口網站離線。這些系統包含國家退休金、通用福利金（Universal Credit）以及個人獨立給付（Personal Independence Payment，簡稱 PIP）等服務。截至週六下午，許多服務仍無法對外開放使用。"
+    },
+    {
+      "id": "p2",
+      "en": "According to Deutsche Welle (DW), the DWP is working closely with the National Cyber Security Centre and the Government Cyber Coordination Centre to bring these services back online. While the department has confirmed the attack was intentional, officials stated there is currently no evidence that personal information has been compromised. Despite the technical disruption, the government has assured the public that pension and welfare payments are continuing to be made as normal.",
+      "zh": "根據德國之聲（Deutsche Welle，簡稱 DW）報導，就業與退休保障部正與國家網路安全中心（National Cyber Security Centre）及政府網路協調中心（Government Cyber Coordination Centre）密切合作，以恢復這些服務的運作。儘管該部門已證實攻擊是蓄意行為，但官員表示目前尚無證據顯示個人資料遭到外洩。儘管技術運作受到干擾，政府已向大眾保證，退休金與福利金的發放作業仍照常進行。"
+    },
+    {
+      "id": "p3",
+      "en": "However, the situation has caused anxiety for many citizens who rely on these services. The BBC reports that some benefit claimants have experienced delays in receiving their money. One user, 21-year-old Jacob Dwight, expressed concern that he might lose part of his income because he cannot access his account to explain a missed meeting. While the DWP believes these payment delays are not directly linked to the cyberattack, the inability to use the online portal has left many people feeling uncertain about their financial status.",
+      "zh": "然而，此情況已導致許多依賴這些服務的民眾感到焦慮。英國廣播公司（BBC）報導指出，部分福利金申請者在領取款項時遭遇延遲。一名二十一歲的使用者雅各．德懷特（Jacob Dwight）表示擔憂，因為他無法登入帳戶來解釋錯過會議的原因，這可能導致他損失部分收入。雖然就業與退休保障部認為這些付款延遲與網路攻擊並無直接關聯，但無法使用線上入口網站已讓許多人對自身的財務狀況感到不安。"
+    },
+    {
+      "id": "p4",
+      "en": "Experts believe the government made the right choice by shutting down the systems. John Curry, a cyber security expert at Bath Spa University, told the BBC that the DWP almost certainly detected hacking activity and chose to \"slam the front door shut\" to stop data from being stolen. He noted that the government might be releasing only limited information to keep potential attackers in the dark about how they are securing the systems.",
+      "zh": "專家認為政府關閉系統的決定是正確的。巴斯泉大學（Bath Spa University）的網路安全專家約翰．庫里（John Curry）向 BBC 表示，就業與退休保障部幾乎可以確定是偵測到了駭客活動，並選擇「將前門重重關上」以防止資料遭竊。他指出，政府可能僅釋出有限的資訊，是為了不讓潛在的攻擊者掌握他們如何保護系統的細節。"
+    },
+    {
+      "id": "p5",
+      "en": "This incident has sparked a wider conversation about the state of government technology. Matthew Gould, a former head of cyber security for the Cabinet Office, explained to the BBC that the government relies on many \"legacy systems.\" These are older computer platforms that require constant maintenance. Gould suggested that while these systems are managed with great skill, they need significant investment to become more resilient against modern threats. He noted that upgrading this digital infrastructure is often difficult work that does not make for exciting news headlines, but it is essential for keeping public services strong.",
+      "zh": "這起事件引發了關於政府科技現況的廣泛討論。曾任內閣辦公室（Cabinet Office）網路安全主管的馬修．古爾德（Matthew Gould）向 BBC 解釋，政府依賴許多「舊有系統」。這些是需要持續維護的較舊型電腦平台。古爾德認為，雖然這些系統在管理上相當專業，但仍需大量投資才能提升對現代威脅的韌性。他指出，升級這些數位基礎設施往往是艱鉅的工作，雖然無法成為引人注目的新聞頭條，卻是維持公共服務穩健運作的必要條件。"
+    },
+    {
+      "id": "p6",
+      "en": "This attack is part of a larger trend of cyber incidents affecting British institutions. In recent years, organizations such as the British Library, Transport for London, and major retailers have all faced similar disruptions. Additionally, the National Cyber Security Centre recently warned that the UK should prepare for the possibility of AI-powered cyberattacks targeting critical national infrastructure over the next two years. AI, or artificial intelligence, refers to computer systems that can perform tasks that usually require human intelligence, which hackers can now use to find weaknesses in security more quickly.",
+      "zh": "此次攻擊是影響英國機構之網路事件趨勢的一部分。近年來，大英圖書館（British Library）、倫敦交通局（Transport for London）以及大型零售商都面臨過類似的干擾。此外，國家網路安全中心近期警告，英國應為未來兩年內可能遭受針對國家關鍵基礎設施的人工智慧（AI）網路攻擊做好準備。人工智慧是指能執行通常需要人類智慧之任務的電腦系統，駭客現在能利用此技術更快速地找出安全漏洞。"
+    },
+    {
+      "id": "p7",
+      "en": "While Downing Street confirmed on Friday that no other government departments were accessed by a malicious actor, the investigation into who is responsible remains ongoing. The UK’s Information Commissioner’s Office, which acts as a data protection watchdog, is also in contact with the DWP regarding the incident. Meanwhile, the government has issued guidance to help organizations identify and report suspicious activity.",
+      "zh": "雖然唐寧街（Downing Street）於週五證實沒有其他政府部門遭到惡意行為者入侵，但針對責任歸屬的調查仍在進行中。擔任資料保護監督機構的英國資訊專員辦公室（Information Commissioner’s Office）也正就此事件與就業與退休保障部保持聯繫。同時，政府已發布指引，協助各組織識別並通報可疑活動。"
+    },
+    {
+      "id": "p8",
+      "en": "This event also occurs during a time of increased international tension. According to Deutsche Welle (DW), Britain's domestic intelligence service, MI5, and the Ministry of Defence have recently warned military suppliers about a rise in Russian sabotage attempts. Sabotage is the act of deliberately destroying or damaging something to prevent it from working properly. While it is unclear if this specific cyberattack is linked to those wider threats, the government is clearly on high alert.",
+      "zh": "此事件發生的時機正值國際緊張局勢升溫之際。根據德國之聲報導，英國國內情報機構軍情五處（MI5）與國防部近期已警告軍事供應商，俄羅斯的破壞企圖有所增加。破壞是指蓄意摧毀或損壞某物，以阻礙其正常運作的行為。雖然目前尚不清楚這起特定的網路攻擊是否與這些更廣泛的威脅有關，但政府顯然已處於高度警戒狀態。"
+    },
+    {
+      "id": "p9",
+      "en": "For now, the priority for the DWP is to restore full service for the millions of people who depend on its payments every day. As the investigation continues, the government faces the difficult task of balancing the need for transparency with the need to protect sensitive systems from further harm. For citizens like Jacob Dwight, the hope is that the systems will be back to normal soon, allowing them to manage their finances without the fear of losing their benefits.",
+      "zh": "目前，就業與退休保障部的首要任務是為每天依賴其款項的數百萬民眾恢復全面服務。隨著調查持續進行，政府面臨著一項艱鉅任務，即如何在保持透明度與保護敏感系統免受進一步損害之間取得平衡。對於像雅各．德懷特這樣的公民而言，他們期盼系統能儘快恢復正常，讓他們能管理財務，而不必擔心失去福利。"
+    }
+  ],
+  "wordCount": 782,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "slam the front door shut",
+      "definitionEn": "To close something very quickly and firmly to prevent access or escape.",
+      "definitionZh": "猛然關上大門（比喻迅速封鎖系統以防駭客入侵）。",
+      "partOfSpeech": "idiom",
+      "noteZh": "這是一個生動的隱喻，形容迅速採取強硬措施阻斷駭客。文中：John Curry, a cyber security expert at Bath Spa University, told the BBC that the DWP almost certainly detected hacking activity and chose to \"slam the front door shut\" to stop data from being stolen."
+    },
+    {
+      "term": "in the dark",
+      "definitionEn": "Not knowing something that other people know.",
+      "definitionZh": "被蒙在鼓裡，對某事一無所知。",
+      "partOfSpeech": "idiom",
+      "noteZh": "字面意思是「在黑暗中」，引申為對資訊不了解。文中：He noted that the government might be releasing only limited information to keep potential attackers in the dark about how they are securing the systems."
+    },
+    {
+      "term": "legacy systems",
+      "definitionEn": "Old computer systems or software that are still in use despite being outdated.",
+      "definitionZh": "舊型系統（指雖然過時但仍在運作的電腦系統）。",
+      "partOfSpeech": "noun phrase",
+      "noteZh": "「Legacy」常見指「遺產」，但在科技領域指過時的舊技術。文中：Matthew Gould, a former head of cyber security for the Cabinet Office, explained to the BBC that the government relies on many \"legacy systems.\""
+    },
+    {
+      "term": "on high alert",
+      "definitionEn": "Prepared to deal with a dangerous situation or emergency at any moment.",
+      "definitionZh": "高度戒備，處於警戒狀態。",
+      "partOfSpeech": "idiom",
+      "noteZh": "形容對潛在威脅保持高度警覺。文中：While it is unclear if this specific cyberattack is linked to those wider threats, the government is clearly on high alert."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Deutsche Welle (DW) Top",
+      "url": "https://www.dw.com/en/uk-pensions-department-confirms-cyberattack/a-80087224?maca=en-rss-en-top-1022-rdf",
+      "title": "UK pensions department confirms cyberattack",
+      "publishedAt": "2026-11-28T19:16:00Z"
+    },
+    {
+      "name": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "publishedAt": "2026-11-28T16:01:09Z"
+    }
+  ],
+  "story": {
+    "id": "cyberattack-disrupts-uk-pensions-and-benefits",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "cyberattack-disrupts-uk-pensions-and-benefits-nov-2026",
+        "title": "UK Pension and Benefits Systems Hit by Cyberattack",
+        "publishedAt": "2026-11-28T22:13:47.359465Z",
+        "category": "economics",
+        "summaryEn": "The UK Department for Work and Pensions has confirmed a deliberate cyberattack on its computer systems. Several online portals for pensions and benefits were taken offline as a precaution to protect data. While officials say there is no evidence of personal information being stolen, many users are reporting payment delays. The government is working with national security experts to restore services and investigate the breach. This incident highlights ongoing concerns about the safety of aging government digital infrastructure."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What is the official stance of the DWP regarding the potential compromise of personal data during the cyberattack?",
+      "options": {
+        "A": "They have confirmed that personal information was stolen by the attackers.",
+        "B": "They currently have no evidence that personal information has been compromised.",
+        "C": "They are uncertain if data was lost and are still conducting a full audit.",
+        "D": "They admitted that sensitive pension records were accessed by unauthorized users."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第二段，政府明確指出「there is currently no evidence that personal information has been compromised」，這直接證實了目前沒有證據顯示個資外洩。選項 A 與事實相反；選項 C 雖然提到調查中，但文中對個資安全的說明是明確的否定；選項 D 則是錯誤的臆測，文章並未提及敏感紀錄被存取。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the information provided, what can be inferred about the DWP's decision to shut down their online portals?",
+      "options": {
+        "A": "The shutdown was a scheduled maintenance event that happened to coincide with the attack.",
+        "B": "The DWP was forced to close the portals because their servers were physically destroyed.",
+        "C": "The shutdown was a proactive security measure taken to prevent further data theft.",
+        "D": "The DWP shut down the systems because they were unable to pay benefits to citizens."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第四段，專家 John Curry 指出政府選擇「slam the front door shut」（關閉門戶）是為了防止資料被竊取，這是一種預防性的安全手段。選項 A 錯誤，因為文章開頭說是「deliberate cyberattack」導致的；選項 B 誇大了損壞程度，文中並未提及硬體損毀；選項 D 不正確，因為文章提到政府保證支付福利金的作業仍正常運作。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fifth paragraph, what does the author mean by describing the government's computer platforms as 'legacy systems'?",
+      "options": {
+        "A": "They are outdated systems that require ongoing maintenance and investment.",
+        "B": "They are brand-new, high-security systems designed to stop modern hackers.",
+        "C": "They are systems that have been abandoned by the government for years.",
+        "D": "They are secret systems used only by the intelligence services."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。文中第五段解釋「legacy systems」為「older computer platforms that require constant maintenance」，意指老舊且需要持續維護的系統。選項 B 與文意完全相反；選項 C 雖然提到老舊，但文中並未說這些系統被拋棄，反而說它們仍在運作；選項 D 則是無中生有，文章並未將其與情報單位連結。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of this article regarding the DWP cyberattack?",
+      "options": {
+        "A": "The attack was caused by a specific failure of the National Cyber Security Centre.",
+        "B": "The government has successfully identified and arrested the hackers responsible.",
+        "C": "The attack highlights the vulnerability of aging government infrastructure to modern digital threats.",
+        "D": "The public should be worried that their pension payments will be permanently canceled."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章從 DWP 的網路攻擊事件出發，進而討論到政府依賴「legacy systems」的風險、網路安全趨勢，以及未來面臨 AI 攻擊的挑戰，核心在於探討政府數位基礎設施的脆弱性。選項 A 文中未提及；選項 B 錯誤，因為調查仍在進行中；選項 D 錯誤，因為政府已保證福利金支付不受影響。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
