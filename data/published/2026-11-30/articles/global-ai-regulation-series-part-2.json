@@ -1,0 +1,192 @@
+{
+  "id": "series-global-ai-regulation-series-part-2",
+  "slug": "global-ai-regulation-series-part-2",
+  "publishedAt": "2026-11-30T09:26:17.895220Z",
+  "category": "technology",
+  "title": "The Global Challenge of Regulating Generative AI: Part 2",
+  "subtitle": "Understanding the competing interests of governments, tech giants, and civil society in the race to manage artificial intelligence.",
+  "byline": "Adapted from reporting by the Council on Foreign Relations and Stanford HAI, October 2024",
+  "summary": {
+    "en": "This article explores the different ways the EU and the US approach AI regulation. It examines how private companies and civil society groups influence these policies. Readers will learn about the complex power balance in the global AI ecosystem.",
+    "zh": "本文探討歐盟與美國在人工智慧監管上的不同路徑。文章分析了私人企業與公民社會團體如何影響這些政策，並協助讀者了解全球 AI 生態系統中複雜的權力平衡。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "According to the Council on Foreign Relations, the global landscape of artificial intelligence regulation is currently defined by a fundamental divide between different governance philosophies. While the European Union has moved toward a comprehensive, rights-based legislative framework, the United States has historically favored a more flexible, industry-led approach. This report suggests that these competing strategies create a complex environment for international businesses that operate across borders. As generative AI continues to evolve, governments are struggling to balance the need for safety with the desire to foster innovation, leading to a fragmented global regulatory map that impacts everything from data privacy to intellectual property rights.",
+      "zh": "根據美國外交關係協會（Council on Foreign Relations）的報告，目前全球人工智慧監管的格局，是由不同治理理念之間的基本分歧所定義。歐盟已轉向全面且以權利為基礎的立法架構，而美國在歷史上則傾向採取更靈活、以產業為主導的發展策略。該報告指出，這些相互競爭的策略為跨國經營的企業創造了複雜的環境。隨著生成式 AI 持續發展，各國政府正努力在安全需求與促進創新的渴望之間取得平衡，這導致了全球監管版圖的分裂，進而影響從資料隱私到智慧財產權的各個層面。"
+    },
+    {
+      "id": "p2",
+      "en": "The European Union’s approach, as detailed by the Council on Foreign Relations, focuses heavily on protecting fundamental human rights and ensuring transparency. By implementing strict rules for high-risk AI applications, the EU aims to create a 'gold standard' for digital governance that other regions might eventually adopt. Reports from various policy analysts suggest that this proactive stance is designed to prevent algorithmic bias and protect citizens from potential harms associated with automated decision-making. By prioritizing safety and ethical standards, the EU hopes to build public trust in new technologies while maintaining its position as a global leader in regulatory policy.",
+      "zh": "根據美國外交關係協會的詳細說明，歐盟的方法極為重視保障基本人權與確保透明度。透過對高風險 AI 應用實施嚴格規範，歐盟旨在建立一套數位治理的「黃金標準」，供其他地區參考採用。各類政策分析師的報告顯示，這種主動的立場旨在防止演算法偏見，並保護公民免受自動化決策帶來的潛在傷害。透過優先考慮安全與倫理標準，歐盟希望在維持其全球監管政策領導地位的同時，建立大眾對新技術的信任。"
+    },
+    {
+      "id": "p3",
+      "en": "In contrast, the United States has largely relied on voluntary commitments from major tech companies, as reported by the Council on Foreign Relations. Policy experts note that the American strategy emphasizes maintaining a competitive edge in the global technology race, fearing that overly restrictive laws could stifle domestic innovation. Instead of broad legislation, the US government often utilizes executive orders and agency-specific guidance to manage AI risks. This approach reflects a long-standing belief that the private sector is best equipped to identify and mitigate technological dangers, provided that the government sets clear goals for national security and economic stability.",
+      "zh": "相反地，根據美國外交關係協會的報導，美國在很大程度上依賴大型科技公司的自願承諾。政策專家指出，美國的策略強調在全球科技競賽中保持競爭優勢，並擔心過於嚴格的法律可能會扼殺國內創新。美國政府通常不採取廣泛的立法，而是利用行政命令與特定機構的指導方針來管理 AI 風險。這種做法反映了一種長期的信念，即只要政府為國家安全與經濟穩定設定明確目標，私人企業便最能識別並減輕技術危險。"
+    },
+    {
+      "id": "p4",
+      "en": "Private companies play a massive role in shaping these regulations, often through extensive lobbying efforts and public-private partnerships. According to research from Stanford HAI, tech giants frequently participate in policy discussions to ensure that new rules do not negatively impact their business models or growth potential. Experts at Stanford HAI suggest that these companies provide essential technical expertise that lawmakers often lack, which gives them significant influence over the final wording of AI bills. This dynamic creates a tension where the public interest must be weighed against the commercial interests of the very companies developing these powerful new tools.",
+      "zh": "私人企業在塑造這些法規方面扮演了極為重要的角色，通常透過廣泛的遊說活動與公私部門合作來發揮影響力。根據史丹佛大學以人為本人工智慧研究院（Stanford HAI）的研究，科技巨頭經常參與政策討論，以確保新規則不會對其商業模式或成長潛力產生負面影響。史丹佛 HAI 的專家認為，這些公司提供了立法者通常缺乏的必要技術專業知識，這使他們對 AI 法案的最終條文擁有重大影響力。這種動態關係造成了一種緊張局勢，即在制定法規時，必須權衡公眾利益與這些開發強大新工具的企業之商業利益。"
+    },
+    {
+      "id": "p5",
+      "en": "Civil society groups, including human rights organizations and academic institutions, are increasingly influential in the AI debate, according to reports from global policy observers. These groups advocate for greater transparency, accountability, and the inclusion of diverse perspectives in the development of AI systems. By highlighting the potential for AI to cause societal harm, such as job displacement or the spread of misinformation, civil society organizations force governments to consider broader social impacts. Experts say that these groups serve as a necessary check on both corporate power and government overreach, ensuring that technology serves the public good rather than just private interests.",
+      "zh": "根據全球政策觀察家的報告，包括人權組織與學術機構在內的公民社會團體，在 AI 辯論中的影響力正日益增加。這些團體倡導更高的透明度、責信度，並主張在 AI 系統開發過程中納入多元觀點。透過強調 AI 可能造成的社會危害（例如工作機會流失或假訊息散布），公民社會組織迫使政府考慮更廣泛的社會影響。專家表示，這些團體在制衡企業權力與政府過度擴權方面發揮了必要作用，確保技術是服務於公共利益，而非僅僅服務於私人利益。"
+    },
+    {
+      "id": "p6",
+      "en": "The interaction between these stakeholders is constantly evolving, as seen in recent international summits where both governments and industry leaders have met to discuss AI safety. Reports from international policy forums indicate that while there is a general consensus on the need for some level of oversight, the specifics remain heavily contested. Governments are under pressure to act quickly, but they must also navigate the complex technical realities of generative AI. Meanwhile, tech companies continue to invest heavily in self-regulation, hoping to demonstrate that they can manage the risks of their own products without the need for burdensome government intervention.",
+      "zh": "這些利害關係人之間的互動正不斷演變，近期國際高峰會中，各國政府與產業領袖齊聚討論 AI 安全便是明證。國際政策論壇的報告指出，儘管各界對於需要一定程度的監督已達成共識，但具體細節仍爭議不斷。政府面臨必須迅速採取行動的壓力，但同時也必須應對生成式 AI 複雜的技術現實。與此同時，科技公司持續投入大量資源進行自我監管，希望藉此證明他們有能力管理自家產品的風險，而無需政府進行繁瑣的介入。"
+    },
+    {
+      "id": "p7",
+      "en": "Looking forward, the global governance of AI will likely remain a patchwork of different approaches rather than a single unified set of laws. According to analysis by the Council on Foreign Relations, this diversity is not necessarily a failure, but rather a reflection of different cultural and political priorities. As countries continue to experiment with their own regulatory frameworks, the influence of civil society and the technical contributions of private companies will remain central to the process. Ultimately, the success of AI regulation will depend on how well these stakeholders can collaborate to create a safe, ethical, and innovative future for all members of the global community.",
+      "zh": "展望未來，全球 AI 治理很可能仍將是多種路徑的拼湊，而非一套統一的法律體系。根據美國外交關係協會的分析，這種多樣性並不代表失敗，而是反映了不同文化與政治優先事項的差異。隨著各國持續試驗其監管架構，公民社會的影響力以及私人企業的技術貢獻，將持續成為該過程的核心。最終，AI 監管的成功將取決於這些利害關係人能多好地進行合作，為全球社區的所有成員創造一個安全、合乎倫理且具創新性的未來。"
+    }
+  ],
+  "wordCount": 710,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "governance",
+      "partOfSpeech": "noun",
+      "definitionEn": "The activity of governing a country or controlling a company or an organization.",
+      "definitionZh": "治理；管理。指政府或組織對事務的控制與決策過程。",
+      "noteZh": "在政策文章中常出現，指涉範圍比 government 更廣。"
+    },
+    {
+      "term": "legislative framework",
+      "partOfSpeech": "noun",
+      "definitionEn": "The system of laws and rules that define how something is regulated.",
+      "definitionZh": "立法架構。指一套用於規範某事物的法律體系。"
+    },
+    {
+      "term": "algorithmic bias",
+      "partOfSpeech": "noun",
+      "definitionEn": "Systematic and repeatable errors in a computer system that create unfair outcomes.",
+      "definitionZh": "演算法偏見。指電腦系統中導致不公平結果的系統性錯誤。"
+    },
+    {
+      "term": "lobbying",
+      "partOfSpeech": "noun",
+      "definitionEn": "The act of attempting to influence the decisions of officials, especially legislators.",
+      "definitionZh": "遊說。指試圖影響官員或立法者決策的活動。"
+    },
+    {
+      "term": "stakeholders",
+      "partOfSpeech": "noun",
+      "definitionEn": "People or groups who have an interest in or are affected by a particular project or policy.",
+      "definitionZh": "利害關係人。指對特定專案或政策有興趣或受其影響的個人或團體。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Council on Foreign Relations",
+      "url": "https://www.cfr.org/blog/how-countries-are-regulating-ai",
+      "title": "How Countries Are Regulating AI",
+      "publishedAt": "2024-05-15T00:00:00Z"
+    },
+    {
+      "name": "Stanford HAI",
+      "url": "https://hai.stanford.edu/policy",
+      "title": "AI Policy and Governance",
+      "publishedAt": "2024-08-20T00:00:00Z"
+    }
+  ],
+  "series": {
+    "id": "global-ai-regulation-series",
+    "part": 2,
+    "totalParts": 5
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, how does the US approach to AI regulation differ from the EU's?",
+      "options": {
+        "A": "The US focuses on human rights, while the EU focuses on national security.",
+        "B": "The US relies more on voluntary commitments from companies, while the EU uses a rights-based legislative framework.",
+        "C": "The US has banned all AI development, while the EU encourages it.",
+        "D": "The US uses only international laws, while the EU uses only local laws."
+      },
+      "correct": "B",
+      "explanationZh": "文章明確指出歐盟傾向以權利為基礎的立法架構，而美國則傾向依賴科技公司的自願承諾。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why do tech companies often participate in AI policy discussions?",
+      "options": {
+        "A": "To ensure that new regulations do not harm their business growth.",
+        "B": "To take over the role of the government completely.",
+        "C": "To prove that AI is dangerous to the public.",
+        "D": "To force the EU to adopt American laws."
+      },
+      "correct": "A",
+      "explanationZh": "文中提到科技巨頭參與討論是為了確保新規則不會對其商業模式或成長潛力產生負面影響。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "What is the meaning of 'lobbying' as used in the article?",
+      "options": {
+        "A": "Creating new AI software.",
+        "B": "Testing computer systems for errors.",
+        "C": "Trying to influence the decisions of government officials.",
+        "D": "Hosting international summits for leaders."
+      },
+      "correct": "C",
+      "explanationZh": "Lobbying 指的是遊說，即試圖影響政府官員或立法者的決策。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the main challenge in global AI regulation described in the article?",
+      "options": {
+        "A": "There are too many AI companies in the world.",
+        "B": "Governments are struggling to balance safety, innovation, and competing stakeholder interests.",
+        "C": "Civil society groups have too much power to stop all technological progress.",
+        "D": "The EU and the US have already agreed on a single set of global rules."
+      },
+      "correct": "B",
+      "explanationZh": "整篇文章的核心在於探討政府如何在安全、創新以及各方利害關係人的利益之間取得平衡。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 根據連載大綱生成，事實與引用請以原始來源為準。審閱後方可發佈。",
+  "_generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "tokensUsed": 4545,
+    "durationSec": 25.53
+  },
+  "_seriesPartMeta": {
+    "angle": "The competing interests of major stakeholders in the AI ecosystem.",
+    "learningGoal": "Identify the roles and motivations of the EU, the US, and major AI companies.",
+    "keyQuestions": [
+      "How does the EU's approach differ from the US approach?",
+      "What role do private companies play in shaping regulation?",
+      "What is the influence of civil society groups?"
+    ],
+    "sourcePlan": [
+      {
+        "sourceType": "analysis",
+        "searchHint": "Council on Foreign Relations AI regulation comparison",
+        "whyUseful": "Compares the regulatory philosophies of major global powers.",
+        "whyUsefulZh": "比較全球主要大國的監管哲學。",
+        "attributionExample": "The Council on Foreign Relations notes that while the EU focuses on rights..."
+      },
+      {
+        "sourceType": "expert Q&A",
+        "searchHint": "Stanford HAI policy expert interview",
+        "whyUseful": "Provides expert perspective on corporate lobbying and policy influence.",
+        "whyUsefulZh": "提供關於企業遊說與政策影響力的專家觀點。",
+        "attributionExample": "Dr. [Name], a fellow at Stanford HAI, stated that..."
+      }
+    ]
+  }
+}

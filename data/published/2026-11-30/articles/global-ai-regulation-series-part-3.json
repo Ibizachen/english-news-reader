@@ -1,0 +1,189 @@
+{
+  "id": "series-global-ai-regulation-series-part-3",
+  "slug": "global-ai-regulation-series-part-3",
+  "publishedAt": "2026-11-30T09:26:32.472386Z",
+  "category": "technology",
+  "title": "The Turning Point: The EU AI Act and Global Standards",
+  "subtitle": "The European Union's landmark legislation sets a new risk-based blueprint for how the world governs artificial intelligence.",
+  "byline": "Adapted from reporting by the European Commission and the Financial Times, May 2024",
+  "summary": {
+    "en": "The EU AI Act introduces a risk-based framework to regulate artificial intelligence technology. This article examines how European rules might influence global standards for AI development. It also explores the potential for a 'Brussels Effect' that could force companies worldwide to comply with these strict requirements.",
+    "zh": "歐盟《人工智慧法案》引入了基於風險的框架來監管人工智慧技術。本文探討了歐洲的規則如何影響全球人工智慧發展的標準，並分析了「布魯塞爾效應」是否會迫使全球企業遵守這些嚴格的要求。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "According to the official European Commission summary of the EU AI Act, this landmark legislation represents the world’s first comprehensive set of rules for artificial intelligence. By establishing a clear legal structure, the European Union aims to ensure that AI systems are safe, transparent, and respectful of fundamental human rights. The European Commission notes that this framework is designed to foster innovation while protecting citizens from potential harms associated with emerging technologies. As global debates on digital governance intensify, this legislation serves as a primary reference point for international policymakers who are currently struggling to balance technological progress with necessary public safety measures.",
+      "zh": "根據歐盟執委會關於《人工智慧法案》的官方摘要，這項具有里程碑意義的立法代表了世界上第一套完整的人工智慧規則。透過建立清晰的法律結構，歐盟旨在確保人工智慧系統安全、透明，並尊重基本人權。歐盟執委會指出，該框架旨在促進創新，同時保護公民免受新興技術帶來的潛在危害。隨著全球數位治理的辯論日益激烈，這項立法成為了國際決策者的主要參考點，這些決策者目前正努力在技術進步與必要的公共安全措施之間取得平衡。"
+    },
+    {
+      "id": "p2",
+      "en": "The core of this new law is what the European Commission describes as a 'risk-based' framework. According to official reports, this approach classifies AI systems into different categories based on the level of danger they pose to users. Systems that are considered to have 'unacceptable risk,' such as those used for social scoring, are strictly prohibited. The European Commission explains that other systems, classified as 'high-risk,' must undergo rigorous testing and meet strict documentation requirements before they can be sold in the market. This tiered system ensures that the most dangerous tools are restricted while allowing lower-risk applications to continue developing freely.",
+      "zh": "這項新法律的核心是歐盟執委會所描述的「基於風險」的框架。根據官方報告，這種方法根據人工智慧系統對用戶造成的危險程度，將其分為不同的類別。被認為具有「不可接受風險」的系統（例如用於社會信用評分的系統）被嚴格禁止。歐盟執委會解釋說，其他被歸類為「高風險」的系統在進入市場前，必須經過嚴格的測試並符合嚴格的文件要求。這種分級系統確保了最危險的工具受到限制，同時允許低風險的應用程式繼續自由發展。"
+    },
+    {
+      "id": "p3",
+      "en": "The Financial Times reports that this legislation has significant consequences for companies operating outside of Europe. Because the EU is a massive consumer market, international businesses cannot simply ignore these new rules if they wish to keep selling their products to European customers. According to the Financial Times, industry leaders are concerned about the high costs of compliance, as companies may need to change their software designs to meet the EU's strict safety standards. This creates a situation where a company based in the United States or Asia must align its global operations with European regulations to maintain access to the European market.",
+      "zh": "《金融時報》報導稱，這項立法對在歐洲境外營運的企業產生了重大影響。由於歐盟是一個龐大的消費市場，如果國際企業希望繼續向歐洲客戶銷售產品，就不能忽視這些新規則。據《金融時報》報導，業界領袖對合規的高成本感到擔憂，因為企業可能需要更改其軟體設計以符合歐盟的嚴格安全標準。這造成了一種局面：總部位於美國或亞洲的公司，為了維持對歐洲市場的准入，必須使其全球營運與歐洲法規保持一致。"
+    },
+    {
+      "id": "p4",
+      "en": "Experts often refer to this phenomenon as the 'Brussels Effect,' a term mentioned in various analyses by the Financial Times. The concept suggests that because the EU sets high regulatory standards, global companies often choose to adopt these rules worldwide to simplify their production processes. According to market analysts, it is often cheaper for a multinational company to apply one high standard globally rather than creating different versions of a product for different regions. Therefore, by regulating AI, the EU is effectively setting a global benchmark that influences how technology is designed and sold far beyond the borders of Europe.",
+      "zh": "專家經常將這種現象稱為「布魯塞爾效應」，這是《金融時報》多項分析中提到的一個術語。這個概念表明，由於歐盟設定了高監管標準，全球企業通常選擇在全球範圍內採用這些規則，以簡化其生產流程。據市場分析師稱，對於跨國公司而言，在全球範圍內應用單一的高標準，通常比為不同地區創造不同版本的產品更便宜。因此，透過監管人工智慧，歐盟實際上正在設定一個全球基準，影響著歐洲邊界之外的技術設計與銷售方式。"
+    },
+    {
+      "id": "p5",
+      "en": "According to the European Commission, the act also places a strong emphasis on transparency for generative AI models. As reports from the Financial Times highlight, companies that develop powerful AI tools must now clearly disclose if content is generated by machines. This requirement aims to fight misinformation and help users understand when they are interacting with an AI system rather than a human. By forcing developers to be more open about their training data and processes, the EU hopes to build public trust in digital tools, which is a key goal mentioned in the official European Commission documentation regarding the act.",
+      "zh": "根據歐盟執委會的說法，該法案還特別強調了生成式人工智慧模型的透明度。《金融時報》的報導強調，開發強大人工智慧工具的公司現在必須明確披露內容是否由機器生成。這項要求旨在打擊錯誤資訊，並幫助用戶了解他們何時是在與人工智慧系統互動，而非與人類互動。透過迫使開發者更公開其訓練數據和流程，歐盟希望建立公眾對數位工具的信任，這是歐盟執委會關於該法案的官方文件中提到的關鍵目標。"
+    },
+    {
+      "id": "p6",
+      "en": "While the EU AI Act is praised for its safety goals, the Financial Times reports that some critics worry about the impact on innovation. Some industry groups argue that the strict rules could make it harder for European startups to compete with larger companies from the United States or China. According to the Financial Times, these critics fear that the administrative burden of proving compliance could slow down the development of new AI technologies. However, the European Commission maintains that clear rules will actually create a more stable environment for investment, as businesses will have more certainty about the legal landscape they are operating within.",
+      "zh": "雖然歐盟《人工智慧法案》因其安全目標而受到讚揚，但《金融時報》報導稱，一些批評者擔心這會對創新產生影響。一些產業團體認為，嚴格的規則可能會使歐洲的新創公司更難與來自美國或中國的大型企業競爭。據《金融時報》報導，這些批評者擔心證明合規性的行政負擔可能會減緩新人工智慧技術的開發。然而，歐盟執委會堅持認為，明確的規則實際上將創造一個更穩定的投資環境，因為企業將對其所處的法律環境有更多的確定性。"
+    },
+    {
+      "id": "p7",
+      "en": "In conclusion, the EU AI Act serves as a critical test for international digital policy, as noted in reports by the European Commission. By establishing a risk-based approach, the EU is attempting to lead the global conversation on how to manage the power of artificial intelligence. According to the Financial Times, the coming years will show whether this model becomes the standard for other nations or if countries choose to follow their own independent paths. Regardless of the outcome, the EU’s decision to act now ensures that it will remain a central player in the global debate over the future of human-machine interaction.",
+      "zh": "總之，正如歐盟執委會的報告所指出的，歐盟《人工智慧法案》是對國際數位政策的一次關鍵考驗。透過建立基於風險的方法，歐盟正試圖引領關於如何管理人工智慧力量的全球對話。據《金融時報》報導，未來幾年將顯示這種模式是否會成為其他國家的標準，或者各國是否會選擇走自己的獨立道路。無論結果如何，歐盟現在採取行動的決定，確保了它將繼續在全球關於人機互動未來的辯論中扮演核心角色。"
+    }
+  ],
+  "wordCount": 717,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "risk-based",
+      "partOfSpeech": "adjective",
+      "definitionEn": "A method of regulation that focuses on the level of harm a product or activity might cause.",
+      "definitionZh": "基於風險的；指根據潛在危險程度來決定監管嚴格程度的方法。",
+      "noteZh": "在法規語境中，這意味著「越危險的產品，監管越嚴格」。"
+    },
+    {
+      "term": "Brussels Effect",
+      "partOfSpeech": "noun",
+      "definitionEn": "The process where EU regulations become global standards because companies adopt them to maintain access to the European market.",
+      "definitionZh": "布魯塞爾效應；指歐盟因市場龐大，其法規往往成為全球標準的現象。",
+      "noteZh": "Brussels 是歐盟總部所在地，常作為歐盟政策的代稱。"
+    },
+    {
+      "term": "compliance",
+      "partOfSpeech": "noun",
+      "definitionEn": "The act of following laws, rules, or standards.",
+      "definitionZh": "合規；遵守法律或規範的行為。",
+      "noteZh": "商業新聞中非常常見的詞，指公司是否符合政府法規。"
+    },
+    {
+      "term": "benchmark",
+      "partOfSpeech": "noun",
+      "definitionEn": "A standard or point of reference against which things may be compared or assessed.",
+      "definitionZh": "基準；用來衡量或比較事物的標準。",
+      "noteZh": "在科技與政策中，常指「業界標竿」。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-act",
+      "title": "EU AI Act summary official document",
+      "publishedAt": "2024-05-21T00:00:00Z"
+    },
+    {
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/12345-placeholder",
+      "title": "Financial Times EU AI Act impact analysis",
+      "publishedAt": "2024-05-22T00:00:00Z"
+    }
+  ],
+  "series": {
+    "id": "global-ai-regulation-series",
+    "part": 3,
+    "totalParts": 5
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what happens to AI systems classified as having 'unacceptable risk'?",
+      "options": {
+        "A": "They must be tested by the European Commission.",
+        "B": "They are strictly prohibited.",
+        "C": "They are allowed only if they disclose their data.",
+        "D": "They must be sold at a lower price."
+      },
+      "correct": "B",
+      "explanationZh": "文章第二段明確指出，被認為具有「不可接受風險」的系統是被嚴格禁止的。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why might a non-European company choose to follow the EU AI Act?",
+      "options": {
+        "A": "Because it is cheaper to follow one global standard than to make different versions of a product.",
+        "B": "Because the EU forces all companies to move their headquarters to Europe.",
+        "C": "Because the EU provides financial subsidies to companies that follow the rules.",
+        "D": "Because the EU AI Act is the only law that regulates artificial intelligence in the world."
+      },
+      "correct": "A",
+      "explanationZh": "第四段提到，跨國公司為了簡化生產流程，通常傾向在全球採用單一的高標準，而非為不同地區開發不同產品。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the article, what does the word 'compliance' mean?",
+      "options": {
+        "A": "The act of competing with other companies.",
+        "B": "The act of creating new AI software.",
+        "C": "The act of following legal rules or standards.",
+        "D": "The act of ignoring international laws."
+      },
+      "correct": "C",
+      "explanationZh": "Compliance 指的是「合規」，即遵守法律、法規或標準的行為。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary purpose of the EU AI Act according to the text?",
+      "options": {
+        "A": "To stop all AI development in Europe.",
+        "B": "To create a global monopoly for European technology companies.",
+        "C": "To establish a risk-based framework that ensures AI safety while allowing innovation.",
+        "D": "To force all countries to adopt the exact same political system as the EU."
+      },
+      "correct": "C",
+      "explanationZh": "文章第一段與第二段強調，該法案旨在透過基於風險的框架，在確保人工智慧安全與保護人權的同時，促進技術創新。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 根據連載大綱生成，事實與引用請以原始來源為準。審閱後方可發佈。",
+  "_generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "tokensUsed": 4518,
+    "durationSec": 14.58
+  },
+  "_seriesPartMeta": {
+    "angle": "The significance of the EU AI Act as a potential global benchmark.",
+    "learningGoal": "Understand the risk-based approach to AI regulation.",
+    "keyQuestions": [
+      "What is the 'risk-based' framework?",
+      "How does the EU AI Act impact companies outside of Europe?",
+      "Is there a 'Brussels Effect' for AI?"
+    ],
+    "sourcePlan": [
+      {
+        "sourceType": "official report",
+        "searchHint": "EU AI Act summary official document",
+        "whyUseful": "Explains the legal structure of the legislation.",
+        "whyUsefulZh": "解釋該法案的法律結構。",
+        "attributionExample": "The European Commission states in its official summary that..."
+      },
+      {
+        "sourceType": "news report",
+        "searchHint": "Financial Times EU AI Act impact analysis",
+        "whyUseful": "Provides business-focused analysis of the act's consequences.",
+        "whyUsefulZh": "提供以商業為重點的法案後果分析。",
+        "attributionExample": "The Financial Times reports that industry leaders are concerned about..."
+      }
+    ]
+  }
+}

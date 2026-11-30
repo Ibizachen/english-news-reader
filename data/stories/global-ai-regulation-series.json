@@ -1,0 +1,37 @@
+{
+  "id": "global-ai-regulation-series",
+  "title": "The Global Challenge of Regulating Generative AI",
+  "subtitle": "An examination of how governments and international bodies are attempting to govern the rapid evolution of artificial intelligence.",
+  "description": "This series explores the complex intersection of technology, law, and ethics as generative AI reshapes global industries. Readers will gain insight into the policy frameworks and international debates defining the future of digital governance.",
+  "category": "technology",
+  "status": "active",
+  "updatedAt": "2026-11-30T09:27:10.618721Z",
+  "cadence": "5-part reading path. Complete series available.",
+  "articles": [
+    {
+      "slug": "global-ai-regulation-series-part-1",
+      "label": "Part 1",
+      "note": "The transition from AI as a research curiosity to a societal force requiring oversight."
+    },
+    {
+      "slug": "global-ai-regulation-series-part-2",
+      "label": "Part 2",
+      "note": "The competing interests of major stakeholders in the AI ecosystem."
+    },
+    {
+      "slug": "global-ai-regulation-series-part-3",
+      "label": "Part 3",
+      "note": "The significance of the EU AI Act as a potential global benchmark."
+    },
+    {
+      "slug": "global-ai-regulation-series-part-4",
+      "label": "Part 4",
+      "note": "The real-world effects of AI regulation on economic growth and job security."
+    },
+    {
+      "slug": "global-ai-regulation-series-part-5",
+      "label": "Part 5",
+      "note": "The future of international cooperation and the challenge of superintelligence."
+    }
+  ]
+}
