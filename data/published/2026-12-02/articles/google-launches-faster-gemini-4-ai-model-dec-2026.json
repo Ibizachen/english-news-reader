@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-02-google-launches-faster-gemini-4-ai-model",
+  "slug": "google-launches-faster-gemini-4-ai-model-dec-2026",
+  "publishedAt": "2026-12-02T22:13:32.151748Z",
+  "category": "technology",
+  "title": "Google Launches Faster Gemini 4 AI Models",
+  "subtitle": "New voice and translation tools aim to make human-AI conversations feel more natural.",
+  "summary": {
+    "en": "Google has released its new Gemini 4 Live and Gemini 4 Live Translate models. These updates focus on making voice interactions much faster than previous versions. The technology includes a new feature that can watch a camera feed and describe surroundings in real time. Developers can now adjust how deeply the AI thinks before it gives an answer. These tools will also be used in Google's upcoming smart glasses.",
+    "zh": "Google 已發布全新的 Gemini 4 Live 與 Gemini 4 Live Translate 模型。這些更新重點在於大幅提升語音互動速度，使其遠快於舊版本。該技術包含一項新功能，能即時觀看攝影機畫面並描述周遭環境。開發者現在可以調整人工智慧在給出答案前的思考深度。這些工具也將應用於 Google 即將推出的智慧眼鏡中。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Google has officially launched its latest artificial intelligence voice models, Gemini 4 Live and Gemini 4 Live Translate. These new tools are designed to replace older versions across the company’s AI ecosystem. According to Ars Technica, the company is focusing on solving a common problem: balancing the speed of a response with its accuracy. By making these improvements, Google hopes to make talking to AI feel more like a natural conversation between two people.",
+      "zh": "Google 已正式推出其最新的人工智慧語音模型 Gemini 4 Live 與 Gemini 4 Live Translate。這些新工具旨在取代該公司人工智慧生態系統中的舊版本。根據科技媒體 Ars Technica 報導，該公司正致力於解決一個常見問題：在回應速度與準確性之間取得平衡。透過這些改進，Google 希望讓與人工智慧的對話感覺更像兩人之間自然的交談。"
+    },
+    {
+      "id": "p2",
+      "en": "One of the biggest changes is the speed of the new Gemini 4 Live model. Google reports that it is more than three times faster than the previous generation. In technical terms, this means the time it takes for the AI to give its first reply has dropped to just 0.39 seconds. To make these interactions feel smoother, the model uses a clever trick. When a user asks a complex question that requires more processing time, the AI will acknowledge the user immediately. This keeps the conversation moving while the system works on the answer in the background.",
+      "zh": "最大的變革之一是 Gemini 4 Live 模型的回應速度。Google 指出，其速度比上一代快了三倍以上。以技術層面而言，這意味著人工智慧給出首次回覆所需的時間已縮短至僅零點三九秒。為了讓互動感覺更流暢，該模型運用了一項巧妙的技巧：當使用者提出需要較長處理時間的複雜問題時，人工智慧會立即給予回應。這能在系統於背景運算答案的同時，維持對話的順暢進行。"
+    },
+    {
+      "id": "p3",
+      "en": "Another major update is the \"proactive video\" feature. This allows the AI to look at a live camera feed or a screen and alert the user when something changes. The Verge notes that a service called Aira, which helps people who are blind or have low vision, is already testing this technology. The AI can describe a person’s surroundings and identify objects as they appear. This feature is currently available for developers through Google’s AI Studio and the Gemini Live API.",
+      "zh": "另一項重大更新是「主動式影像」功能。這項功能允許人工智慧觀察即時攝影機畫面或螢幕，並在出現變化時提醒使用者。科技網站 The Verge 指出，一項名為 Aira 的服務（旨在協助視障或低視能人士）已在測試這項技術。人工智慧可以描述使用者的周遭環境，並在物體出現時進行辨識。此功能目前已透過 Google 的 AI Studio 與 Gemini Live 應用程式介面開放給開發者使用。"
+    },
+    {
+      "id": "p4",
+      "en": "Google is also updating its translation capabilities. The new Gemini 4 Live Translate model works across more than 70 languages. While it is not as fast as the standard model, it is still a significant improvement over the previous version. According to The Verge, the wait time for a translation has been reduced from over three seconds to less than two seconds. Google claims this speed is close enough to the rhythm of normal human speech that it will not fall behind the person speaking.",
+      "zh": "Google 也正在更新其翻譯能力。全新的 Gemini 4 Live Translate 模型支援超過七十種語言。雖然其速度不及標準模型，但與前一版本相比仍有顯著進步。根據 The Verge 報導，翻譯的等待時間已從超過三秒縮短至不到兩秒。Google 聲稱，這樣的速度已足夠貼近人類正常說話的節奏，不會落後於說話者。"
+    },
+    {
+      "id": "p5",
+      "en": "These updates are arriving just in time for the launch of Google’s new smart glasses on December 10th. These glasses will use the Gemini technology to help people identify objects, get directions, and translate languages in real time. To give users more control, Google is allowing developers to adjust \"thinking levels.\" This means the AI can be set to respond very quickly for simple questions, or take more time to process complicated, multi-step requests.",
+      "zh": "這些更新正好趕上 Google 將於十二月十日推出的新款智慧眼鏡。這些眼鏡將運用 Gemini 技術，協助使用者辨識物體、獲取導航指引，並即時翻譯語言。為了賦予使用者更多掌控權，Google 允許開發者調整「思考層級」。這意味著人工智慧可以被設定為針對簡單問題快速回應，或花更多時間處理複雜、多步驟的請求。"
+    },
+    {
+      "id": "p6",
+      "en": "Personalization is also a key part of this launch. Google is offering more than 2,000 preset voices for developers to choose from. For regular users, the Gemini app will include voices with local accents from several countries, including the US, UK, India, Indonesia, South Korea, and Brazil. Additionally, Google is updating its Search Live feature. In the coming weeks, users will receive both audio responses and on-screen visuals when they search for information using their voice or camera.",
+      "zh": "個人化也是此次發布的重點。Google 為開發者提供了超過兩千種預設語音供選擇。對於一般使用者而言，Gemini 應用程式將包含來自多個國家的在地口音，包括美國、英國、印度、印尼、南韓與巴西。此外，Google 也正在更新其「搜尋即時」功能。在未來幾週內，當使用者透過語音或攝影機搜尋資訊時，將會同時收到語音回覆與螢幕視覺畫面。"
+    },
+    {
+      "id": "p7",
+      "en": "As AI technology becomes more common, questions about safety and identification remain important. To address this, Google confirmed that audio created by these new models will include a \"SynthID\" watermark. This is a digital tag that marks the audio as AI-generated, helping people know when they are listening to a machine rather than a human. The new models are currently rolling out in the Gemini app and will soon be available in the Google Translate app for Android and iOS users.",
+      "zh": "隨著人工智慧技術日益普及，關於安全與辨識的問題依然重要。為了解決此問題，Google 確認由這些新模型生成的音訊將包含「SynthID」浮水印。這是一種數位標籤，用以標記該音訊為人工智慧生成，協助人們辨識何時是在聆聽機器而非人類的聲音。這些新模型目前正陸續在 Gemini 應用程式中推出，並將很快於 Android 與 iOS 系統的 Google 翻譯應用程式中開放使用。"
+    }
+  ],
+  "wordCount": 638,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "trick",
+      "definitionEn": "A clever or effective method or technique for doing something.",
+      "definitionZh": "技巧、竅門。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見作「詭計」或「惡作劇」，這裡指解決問題的巧妙方法。文中：To make these interactions feel smoother, the model uses a clever trick."
+    },
+    {
+      "term": "fall behind",
+      "definitionEn": "To fail to keep up with the speed or progress of something.",
+      "definitionZh": "落後、跟不上。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "這裡指翻譯速度跟不上說話者的節奏。文中：Google claims this speed is close enough to the rhythm of normal human speech that it will not fall behind the person speaking."
+    },
+    {
+      "term": "rolling out",
+      "definitionEn": "To introduce a new product or service to the public.",
+      "definitionZh": "推出、發布（新產品或服務）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "原意為「滾動」，這裡指軟體正式上線或發布。文中：The new models are currently rolling out in the Gemini app and will soon be available in the Google Translate app for Android and iOS users."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "publishedAt": "2026-12-02T19:21:36Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "publishedAt": "2026-12-02T19:01:43Z"
+    }
+  ],
+  "story": {
+    "id": "google-launches-faster-gemini-4-ai-model",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what technique does the Gemini 4 Live model use to maintain the flow of a conversation?",
+      "options": {
+        "A": "It processes all complex questions within 0.39 seconds.",
+        "B": "It provides an immediate acknowledgement while processing complex answers in the background.",
+        "C": "It uses a pre-recorded audio file to fill in gaps during long pauses.",
+        "D": "It automatically shortens the user's question to reduce processing time."
+      },
+      "correct": "B",
+      "explanationZh": "根據文章第二段，當使用者提出複雜問題時，AI 會先給予即時回應（acknowledge the user immediately），同時在背景處理答案，藉此讓對話感覺更流暢。選項 A 錯誤，因為 0.39 秒是首個回應的平均速度，而非處理複雜問題的時間。選項 C 與 D 在文中並未提及，屬於無中生有的干擾選項。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the relationship between Gemini 4 Live and Google's upcoming smart glasses?",
+      "options": {
+        "A": "The glasses are the only device that will support the new SynthID watermark technology.",
+        "B": "The glasses will function primarily as a tool for developers to test AI Studio.",
+        "C": "The glasses will rely on Gemini technology to provide real-time assistance to users.",
+        "D": "The glasses will be the first Google product to offer more than 2,000 different voice options."
+      },
+      "correct": "C",
+      "explanationZh": "根據第五段，Google 將在 12 月 10 日推出智慧眼鏡，並明確指出這些眼鏡將使用 Gemini 技術來幫助使用者辨識物體、導航及即時翻譯。這暗示了 Gemini 是這些眼鏡功能的核心。選項 A 錯誤，因為 SynthID 是應用在模型而非僅限眼鏡；選項 B 錯誤，眼鏡是消費產品而非僅供開發者使用；選項 D 錯誤，文中提到 2,000 種聲音是針對開發者，而非眼鏡的專屬功能。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the article, what does the word 'rhythm' mean in the phrase 'close enough to the rhythm of normal human speech'?",
+      "options": {
+        "A": "The physical speed and natural timing of a conversation.",
+        "B": "The musical quality or melody of a speaker's voice.",
+        "C": "The specific vocabulary choices made by a native speaker.",
+        "D": "The emotional intensity of a spoken argument."
+      },
+      "correct": "A",
+      "explanationZh": "在第四段中，作者討論翻譯速度從三秒縮短至兩秒，並提到這與人類說話的節奏（rhythm）相符，不會落後於說話者。這裡的 rhythm 指的是對話進行的流暢度與時間間隔。選項 B 雖然有音樂的意思，但在這裡不符；選項 C 與 D 則與語速或翻譯延遲無關，屬於錯誤的語意延伸。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary purpose of this article?",
+      "options": {
+        "A": "To warn users about the potential safety risks of using AI voice models.",
+        "B": "To announce Google's new Gemini 4 Live updates and their focus on natural, real-time interaction.",
+        "C": "To compare Google's AI technology with other competitors in the current market.",
+        "D": "To provide a technical tutorial for developers on how to use the Gemini Live API."
+      },
+      "correct": "B",
+      "explanationZh": "文章全文圍繞著 Google 發布 Gemini 4 Live 及其相關更新，強調其在速度、多模態（視覺與翻譯）以及對話自然度上的改進。選項 A 雖然提到安全性，但僅是結尾的一小部分，非主旨；選項 C 文中並未與其他公司比較；選項 D 雖然提到開發者，但文章是新聞報導性質，而非教學指南。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
