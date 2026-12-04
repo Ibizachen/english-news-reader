@@ -1,0 +1,166 @@
+{
+  "id": "2026-12-04-cyberattacks-and-ai-security-risks",
+  "slug": "cyberattacks-and-ai-security-risks-dec-2026",
+  "publishedAt": "2026-12-04T22:13:57.885359Z",
+  "category": "technology",
+  "title": "New Cyberattack on DoorDash Highlights Growing AI Security Risks",
+  "subtitle": "As companies move to protect data from quantum computers, hackers are already using AI to find new ways into digital systems.",
+  "summary": {
+    "en": "DoorDash recently revealed that hackers used automated AI tools to access user data. This incident highlights how artificial intelligence is changing the landscape of cyberattacks. While companies work to defend their systems, experts are also preparing for future threats like quantum computing. The company is now working with law enforcement to improve its security measures. Users are being warned to watch for suspicious activity following the data breach.",
+    "zh": "DoorDash 最近揭露駭客利用自動化人工智慧工具存取了用戶資料。此事件凸顯了人工智慧如何改變網路攻擊的態勢。在企業致力於防禦系統的同時，專家們也正為量子運算等未來威脅做準備。該公司目前正與執法單位合作以改善安全措施。用戶則被警告在資料外洩後，需留意帳戶是否有可疑活動。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "In a recent security update, the delivery company DoorDash confirmed that its systems were hit by a cyberattack in November. According to The Verge, hackers used automated artificial intelligence (AI) tools to gain access to the company’s internal systems. This breach exposed the personal information of many users, including names, email addresses, phone numbers, and delivery locations. While the company stated that no full banking information or passwords were stolen, the event serves as a sharp reminder of how quickly digital threats are evolving.",
+      "zh": "在最近的一次安全更新中，外送平台 DoorDash 確認其系統於十一月遭到網路攻擊。根據科技媒體 The Verge 報導，駭客利用自動化人工智慧工具入侵了該公司的內部系統。此次外洩事件暴露了許多用戶的個人資訊，包括姓名、電子郵件地址、電話號碼以及外送地點。儘管該公司表示並未竊取完整的銀行資訊或密碼，但此事件嚴正提醒了我們，數位威脅的演變速度有多麼迅速。"
+    },
+    {
+      "id": "p2",
+      "en": "DoorDash reported that it responded immediately to the attack once it was discovered. The company is now working with law enforcement and an independent cybersecurity firm to investigate the incident and fix the weaknesses in its systems. Although the company did not say exactly how many people were affected, it has reached out to those whose information was accessed. DoorDash is advising all users to remain alert for phishing—a type of online fraud where someone tries to trick you into giving away personal information—and other suspicious activity on their accounts.",
+      "zh": "DoorDash 表示，在發現攻擊後已立即採取應對措施。該公司目前正與執法單位及獨立網路安全公司合作，調查此事件並修復系統漏洞。雖然該公司並未說明確切受影響的人數，但已主動聯繫資訊遭存取的用戶。DoorDash 建議所有用戶對網路釣魚——即透過詐騙手段誘使他人洩露個人資訊的線上詐欺行為——以及帳戶中的其他可疑活動保持警覺。"
+    },
+    {
+      "id": "p3",
+      "en": "This incident is part of a larger, ongoing conversation about digital safety in an age of rapid technological change. As AI becomes more common, it is changing both how attacks happen and how companies defend themselves. DoorDash noted that it was already using AI to find and fix vulnerabilities, which are weak points in a computer system that hackers can use to get inside. The company plans to expand these efforts and use the lessons learned from this recent attack to make its platforms safer for everyone.",
+      "zh": "此事件是當前數位安全議題中，關於科技快速變遷的一環。隨著人工智慧日益普及，它不僅改變了攻擊發生的方式，也改變了企業防禦自身的方法。DoorDash 指出，該公司早已利用人工智慧來偵測並修復漏洞，也就是駭客可用以入侵電腦系統的弱點。該公司計畫擴大這些防禦工作，並從此次攻擊中汲取教訓，讓其平台對所有人而言更加安全。"
+    },
+    {
+      "id": "p4",
+      "en": "These concerns come at a time when the global security community is already preparing for even bigger challenges. Earlier in December 2026, the United States National Security Agency (NSA) issued an urgent warning regarding the future of digital security. The NSA is calling for an immediate move to \"post-quantum cryptography.\" This is a new, stronger type of digital protection designed to defend sensitive information against future quantum computers. These powerful machines, which are currently in development, could eventually break the digital locks that protect most of our data today.",
+      "zh": "這些擔憂正值全球安全社群準備迎接更大挑戰之際。二零二六年十二月初，美國國家安全局（National Security Agency, NSA）針對未來數位安全發布了緊急警告。美國國家安全局呼籲立即轉向「後量子密碼學」。這是一種新型且更強大的數位保護技術，旨在防禦未來量子電腦的威脅。這些目前仍在研發中的強大機器，未來可能破解現今保護我們大多數資料的數位鎖。"
+    },
+    {
+      "id": "p5",
+      "en": "Experts have been discussing these risks for some time. In previous reports, researchers highlighted the difficulty of creating international standards for AI regulation. As superintelligent systems become more capable, the potential for harm grows. This makes the need for strong, updated security measures more important than ever. Whether it is a small data breach at a delivery company or a massive threat from future computer technology, the goal remains the same: to keep private information safe from those who wish to steal it.",
+      "zh": "專家們討論這些風險已有一段時間。在先前的報告中，研究人員強調了制定人工智慧監管國際標準的困難。隨著超智慧系統的能力日益增強，潛在危害也隨之增加。這使得建立強大且與時俱進的安全措施變得比以往任何時候都更加重要。無論是外送公司的小型資料外洩，還是來自未來電腦技術的巨大威脅，目標始終如一：保護私人資訊，使其免受有心人士竊取。"
+    },
+    {
+      "id": "p6",
+      "en": "For now, the focus for many organizations is on staying one step ahead of hackers who are also using advanced tools. The DoorDash incident shows that even well-known companies can be caught off guard by automated attacks. While the company says there is no need for users to change their passwords at this time, the situation remains serious. Security experts suggest that users should always be careful about the emails they open and the links they click, as these are common ways that hackers try to use stolen contact information.",
+      "zh": "目前，許多組織的重點在於領先同樣使用先進工具的駭客一步。DoorDash 事件顯示，即使是知名企業也可能因自動化攻擊而措手不及。雖然該公司表示目前用戶無需更改密碼，但情況依然嚴峻。安全專家建議，用戶應隨時留意開啟的電子郵件及點擊的連結，因為這些是駭客利用竊取來的聯絡資訊進行攻擊的常見手法。"
+    },
+    {
+      "id": "p7",
+      "en": "Looking ahead, the path to better security will likely involve a mix of new technology and better human awareness. As the NSA and other groups push for stronger encryption—the process of turning information into a secret code that only authorized people can read—companies must also invest in better ways to detect AI-driven attacks. The race between those who want to protect data and those who want to steal it is becoming faster and more complex. For the average person, the best defense is to stay informed, use strong security habits, and watch for any signs that their personal data might be at risk.",
+      "zh": "展望未來，通往更佳安全性的途徑很可能結合新技術與提升人類的警覺性。隨著美國國家安全局及其他組織推動更強大的加密技術——即將資訊轉換為僅授權人員可讀取的秘密代碼的過程——企業也必須投入更多資源，以更有效的方式偵測人工智慧驅動的攻擊。保護資料者與竊取資料者之間的競賽正變得愈發快速且複雜。對於一般大眾而言，最好的防禦方式就是保持資訊靈通、養成良好的安全習慣，並隨時留意個人資料可能面臨風險的跡象。"
+    }
+  ],
+  "wordCount": 712,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "hit",
+      "definitionEn": "To be negatively affected or attacked by something.",
+      "definitionZh": "遭受（攻擊、災難等）。",
+      "partOfSpeech": "verb (past participle)",
+      "noteZh": "常見作「擊打」，這裡指遭受網路攻擊。文中：DoorDash confirmed that its systems were hit by a cyberattack in November."
+    },
+    {
+      "term": "reached out to",
+      "definitionEn": "To contact someone, usually to offer help or provide information.",
+      "definitionZh": "主動聯繫（以提供協助或資訊）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "並非字面上的「伸手」，而是指主動與人取得聯繫。文中：Although the company did not say exactly how many people were affected, it has reached out to those whose information was accessed."
+    },
+    {
+      "term": "caught off guard",
+      "definitionEn": "To be surprised by something because one was not prepared.",
+      "definitionZh": "措手不及、毫無防備。",
+      "partOfSpeech": "idiom",
+      "noteZh": "形容因為缺乏準備而感到驚訝或受挫。文中：The DoorDash incident shows that even well-known companies can be caught off guard by automated attacks."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "publishedAt": "2026-12-04T13:57:34Z"
+    }
+  ],
+  "story": {
+    "id": "global-ai-encryption-and-security-warnings",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "nsa-warns-of-quantum-computing-security-risks-dec-2026",
+        "title": "The Race for Digital Safety: NSA Urges Move to New Encryption",
+        "publishedAt": "2026-12-03T22:14:00.380487Z",
+        "category": "technology",
+        "summaryEn": "The US National Security Agency has issued a new, urgent warning regarding digital security. They are calling for an immediate move to post-quantum cryptography to protect sensitive data. This technology is needed to defend against future quantum computers that could break current systems. While the advice focuses on national security, it highlights a growing global concern. Experts suggest that the threat from these powerful machines may arrive sooner than many people previously expected."
+      },
+      {
+        "slug": "global-ai-encryption-and-security-warnings-dec-2026",
+        "title": "A New Digital Warning: Why Experts Are Preparing for a Future Without Current Encryption",
+        "publishedAt": "2026-12-03T21:31:22.752579Z",
+        "category": "technology",
+        "summaryEn": "The US National Security Agency has officially advised organizations to begin moving to new, stronger security systems. This move is a response to the growing power of quantum computers, which could eventually break current digital locks. Experts are concerned that these future machines will make today's standard encryption methods useless. The agency also noted that recent discoveries by AI companies have added to these security worries. While the advice is mainly for government and military systems, it highlights a global need to prepare for a new era of digital safety."
+      },
+      {
+        "slug": "global-ai-regulation-series-part-5",
+        "title": "The Path Ahead: Unresolved Questions and Future Trends",
+        "publishedAt": "2026-11-30T09:27:10.616643Z",
+        "category": "technology",
+        "summaryEn": "This article explores the future of global AI regulation. It examines the challenges of creating international standards and the potential risks of superintelligent systems. Finally, it highlights where future policy efforts should focus to ensure safe development."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what specific action did DoorDash take regarding user passwords after the November security breach?",
+      "options": {
+        "A": "They required all users to reset their passwords immediately.",
+        "B": "They advised that users do not need to change their passwords at this time.",
+        "C": "They confirmed that all user passwords had been stolen by hackers.",
+        "D": "They implemented a new AI-driven password encryption system."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第六段，DoorDash 明確表示目前用戶無需更改密碼。選項 A 錯誤，因為公司並未強制要求重設；選項 C 錯誤，因為文章第一段提到密碼並未被竊取；選項 D 雖然提到 AI，但與密碼重設無關。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the role of AI in cybersecurity based on the provided text?",
+      "options": {
+        "A": "AI is primarily used by security firms, not by hackers.",
+        "B": "AI will eventually eliminate the need for human awareness in security.",
+        "C": "AI acts as a double-edged sword that both creates risks and provides solutions.",
+        "D": "AI is the only reason that modern data breaches occur."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章第三段提到駭客使用 AI 發動攻擊，但公司也使用 AI 來尋找漏洞並防禦，這顯示 AI 在資安領域中扮演了攻擊與防禦的雙重角色。選項 A 忽略了駭客使用 AI 的事實；選項 B 與文章第七段強調「人類意識」的重要性矛盾；選項 D 過於絕對，文中未指出 AI 是唯一的威脅來源。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what does the word 'encryption' mean in the context of digital security?",
+      "options": {
+        "A": "The process of converting data into a secure, unreadable code.",
+        "B": "The act of deleting sensitive files to prevent theft.",
+        "C": "The method of using AI to track suspicious hackers.",
+        "D": "The creation of physical locks for computer hardware."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。文章第七段明確定義 encryption 為「將資訊轉化為僅授權人員可讀的秘密代碼的過程」。選項 B 是刪除資料而非加密；選項 C 指的是偵測技術；選項 D 則是對加密一詞的字面誤解，加密是數位過程而非實體硬體鎖。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of the article regarding the current state of digital security?",
+      "options": {
+        "A": "DoorDash is the only company currently struggling with AI-powered cyberattacks.",
+        "B": "The NSA has already solved the problem of future quantum computer threats.",
+        "C": "Phishing is the only method hackers use to steal personal information today.",
+        "D": "Rapid technological change requires both advanced defenses and human vigilance to protect data."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。全文探討了科技進步帶來的資安挑戰，並在結論中強調未來資安路徑需要結合「新科技」與「人類意識」。選項 A 錯誤，因為文章指出這是更廣泛的現象；選項 B 錯誤，NSA 僅是發出警告而非解決問題；選項 C 錯誤，文中提到釣魚只是手法之一，並非唯一。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
