@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-05-nvidia-ceo-senate-testimony-on-chip-smuggling",
+  "slug": "nvidia-ceo-senate-testimony-on-chip-smuggling-dec-2026",
+  "publishedAt": "2026-12-05T03:37:59.536519Z",
+  "category": "politics",
+  "title": "Nvidia CEO Faces Tough Questions Over China Chip Smuggling",
+  "subtitle": "Jensen Huang changes his position during Senate hearing as lawmakers express deep concerns about national security.",
+  "summary": {
+    "en": "Nvidia CEO Jensen Huang recently appeared before the U.S. Senate to address concerns about his company's chips reaching China. During the hearing, Huang admitted that his products are being smuggled into the country, reversing his earlier claims. Senators questioned his leadership and potential security risks related to his business dealings. The CEO faced intense pressure regarding how his company manages its complex supply chain. Lawmakers remain unsatisfied with his explanations and continue to investigate the matter.",
+    "zh": "輝達執行長黃仁勳近期出席美國參議院聽證會，回應關於其公司晶片流入中國的擔憂。在聽證會中，黃仁勳推翻了先前的說法，承認其產品正遭到走私進入該國。參議員們質疑他的領導能力，以及其商業往來可能帶來的安全風險。這位執行長在如何管理複雜供應鏈的問題上面臨巨大壓力。國會議員對他的解釋仍不滿意，並將持續調查此事。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Nvidia CEO Jensen Huang recently spent a difficult week in Washington, D.C., answering tough questions from members of Congress. During a three-hour hearing before the Senate Banking, Housing, and Urban Affairs Committee, Huang faced intense pressure regarding the movement of his company’s advanced chips into China. This appearance follows several days of private meetings with lawmakers who are concerned about how these powerful technologies are being used.",
+      "zh": "輝達 (Nvidia) 執行長黃仁勳 (Jensen Huang) 近期在華盛頓特區度過了艱難的一週，他在國會議員的嚴厲質詢下進行答辯。在參議院銀行、住宅與城市事務委員會舉行的三小時聽證會中，黃仁勳面臨關於其公司高階晶片流入中國的巨大壓力。在此之前，他已與多位擔憂這些強大技術遭濫用的國會議員進行了數日的閉門會議。"
+    },
+    {
+      "id": "p2",
+      "en": "For a long time, Huang maintained that Nvidia had found no evidence of its chips being sent to China against U.S. rules. However, during the recent Senate hearing, he changed his position. When asked by the committee chair, Tim Scott, if he still believed that companies like Megaspeed were not diverting chips to China, Huang admitted that he now believes smuggling is happening. According to Ars Technica, Huang stated, \"Regretfully, I do believe that computers are being smuggled with our chips in it.\"",
+      "zh": "長期以來，黃仁勳堅稱輝達並未發現其晶片違反美國規定流入中國的證據。然而，在近期的參議院聽證會上，他改變了立場。當委員會主席史考特 (Tim Scott) 詢問他是否仍相信像 Megaspeed 這類公司沒有將晶片轉運至中國時，黃仁勳承認他現在認為走私確實正在發生。根據科技媒體 Ars Technica 報導，黃仁勳表示：「遺憾的是，我的確相信含有我們晶片的電腦正遭到走私。」"
+    },
+    {
+      "id": "p3",
+      "en": "Huang explained that the supply chain—the network of companies and processes used to create and deliver a product—is very complicated. He noted that Nvidia sells chips to computer manufacturers, which then sell finished products to data centers or cloud services. Along this path, Huang suggested, there are \"sources of leakages\" where chips are diverted. He told the committee that while Nvidia tries to follow all export control laws, it is important to work more closely with the U.S. government to protect national security across the entire supply chain.",
+      "zh": "黃仁勳解釋說，供應鏈——即用於製造與交付產品的企業與流程網絡——非常複雜。他指出，輝達將晶片賣給電腦製造商，這些製造商再將成品賣給資料中心或雲端服務供應商。黃仁勳認為，在這個過程中存在「洩漏源」，導致晶片被轉移。他向委員會表示，雖然輝達努力遵守所有出口管制法律，但與美國政府更緊密合作，以維護整個供應鏈的國家安全至關重要。"
+    },
+    {
+      "id": "p4",
+      "en": "Despite this admission, many senators remained unconvinced. According to Ars Technica, lawmakers repeatedly reminded the CEO that he could face legal consequences for lying while under oath. The senators expressed strong doubts about his leadership, especially given reports that he had not previously taken enough action to stop the flow of technology to restricted areas. The Verge reports that the hearing did not seem to calm the concerns of lawmakers, who continue to have questions about Huang’s personal affairs, his business dealings, and his political relationships.",
+      "zh": "儘管做出了這項承認，許多參議員仍不買帳。根據 Ars Technica 報導，國會議員多次提醒這位執行長，若在宣誓後撒謊將面臨法律後果。參議員們對他的領導能力表達了強烈質疑，特別是有報導指出他先前並未採取足夠行動來阻止技術流向受限地區。科技媒體 The Verge 報導稱，這場聽證會似乎並未平息議員們的擔憂，他們持續對黃仁勳的個人事務、商業往來以及政治關係提出質疑。"
+    },
+    {
+      "id": "p5",
+      "en": "One specific example of Nvidia’s oversight came up during the testimony. Huang explained that his company only stopped selling to a business called Megaspeed after finding suspicious, unopened boxes during a site visit. He noted that the company refused to let his investigators check those boxes. Huang described this as a \"sketchy interaction\" that led to the company being placed on a no-sell list. However, for many in the Senate, this was not enough to prove that Nvidia is doing enough to prevent its technology from falling into the wrong hands.",
+      "zh": "聽證會期間提到了輝達監管疏失的一個具體案例。黃仁勳解釋說，他的公司是在一次實地考察中發現了可疑且未拆封的箱子後，才停止向一家名為 Megaspeed 的企業供貨。他指出，該公司拒絕讓他的調查人員檢查那些箱子。黃仁勳將此描述為一次「可疑的互動」，這導致該公司被列入禁止銷售名單。然而，對於參議院中的許多人來說，這不足以證明輝達已盡全力防止其技術落入不當之手。"
+    },
+    {
+      "id": "p6",
+      "en": "Beyond the issue of chip smuggling, the hearing touched on broader concerns regarding Nvidia’s role in the global technology market. The Verge notes that the committee members were not satisfied with the answers provided by the CEO. The ongoing situation has created a tense environment in Washington, as both parties in Congress look for ways to ensure that American technology does not support foreign rivals. The bipartisan approach—meaning members from both major political parties are working together—shows how seriously the Senate is taking this issue.",
+      "zh": "除了晶片走私問題外，聽證會還觸及了關於輝達在全球科技市場角色更廣泛的擔憂。The Verge 指出，委員會成員對執行長提供的回答並不滿意。持續發酵的情勢在華盛頓營造了緊張氛圍，國會兩黨皆在尋求確保美國技術不會支援外國競爭對手的途徑。這種兩黨合作的方式——意即兩大主要政黨的成員共同努力——顯示參議院對此議題的重視程度。"
+    },
+    {
+      "id": "p7",
+      "en": "Looking ahead, the situation remains uncertain for both Nvidia and its leader. The Senate committee is expected to continue its investigation into how these chips are moving across borders. As the U.S. government works to tighten export controls, companies like Nvidia will likely face even stricter rules. For now, the public testimony has only increased the pressure on Huang to prove that his company can operate in a way that respects U.S. national security goals. The debate over how much control a company can realistically have over its products once they are sold will likely continue to be a major topic in the coming months.",
+      "zh": "展望未來，輝達及其領導人的處境依然充滿不確定性。預計參議院委員會將繼續調查這些晶片如何跨越國界流動。隨著美國政府致力於收緊出口管制，像輝達這樣的公司可能會面臨更嚴格的規定。目前，公開聽證會只增加了黃仁勳的壓力，他必須證明其公司能在尊重美國國家安全目標的前提下運作。關於企業在產品售出後，對其產品能有多大程度的實際控制權，這場辯論在未來幾個月內很可能持續成為熱門話題。"
+    }
+  ],
+  "wordCount": 678,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "maintained",
+      "definitionEn": "To continue to state that something is true, even if others doubt it.",
+      "definitionZh": "堅持主張；堅稱。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「維護、保養」，這裡指在壓力下堅持自己的說法。文中：For a long time, Huang maintained that Nvidia had found no evidence of its chips being sent to China against U.S. rules."
+    },
+    {
+      "term": "sketchy",
+      "definitionEn": "Seeming dishonest, dangerous, or suspicious.",
+      "definitionZh": "可疑的；不誠實的；令人起疑的。",
+      "partOfSpeech": "adjective",
+      "noteZh": "口語用法，形容行為舉止讓人覺得有問題。文中：Huang described this as a \"sketchy interaction\" that led to the company being placed on a no-sell list."
+    },
+    {
+      "term": "touched on",
+      "definitionEn": "To briefly mention or deal with a subject during a conversation or meeting.",
+      "definitionZh": "簡略地提到；涉及。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "並非字面上的「觸摸」，而是指討論到某個話題。文中：Beyond the issue of chip smuggling, the hearing touched on broader concerns regarding Nvidia’s role in the global technology market."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "publishedAt": "2026-12-04T21:12:07Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "title": "Jensen Huang’s testimony does not compute",
+      "publishedAt": "2026-12-04T15:03:43Z"
+    }
+  ],
+  "story": {
+    "id": "spain-faces-pivotal-right-wing-election",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "nvidia-ceo-senate-testimony-on-chip-smuggling-dec-2026",
+        "title": "Nvidia CEO Faces Tough Senate Questions Over Chip Smuggling",
+        "publishedAt": "2026-12-04T22:13:57.885359Z",
+        "category": "politics",
+        "summaryEn": "Nvidia CEO Jensen Huang recently appeared before the U.S. Senate to answer questions about technology smuggling. During the hearing, Huang admitted that his company's chips are reaching China, changing his previous statements. Senators expressed strong doubts about his leadership and the security of the company's supply chain. This testimony follows a week of intense questioning in Washington regarding business dealings and national security. Lawmakers remain concerned about how these advanced chips are being diverted to restricted markets."
+      },
+      {
+        "slug": "nvidia-ceo-jensen-huang-testifies-to-senate-dec-2026",
+        "title": "Nvidia CEO Faces Tough Questions in Senate Hearing Over China Chip Smuggling",
+        "publishedAt": "2026-12-03T21:31:22.752579Z",
+        "category": "politics",
+        "summaryEn": "Nvidia CEO Jensen Huang testified before the U.S. Senate regarding the smuggling of advanced AI chips into China. Huang admitted that his company's technology had been diverted, reversing his previous claims. Senators from both parties questioned his judgment and his company's security practices. The hearing also explored Huang's relationship with an executive linked to a company under investigation. Lawmakers are now calling for further testimony from Nvidia's board and government officials."
+      },
+      {
+        "slug": "nvidia-ceo-testifies-on-chip-smuggling-dec-2026",
+        "title": "Nvidia CEO Faces Senate Questions Over Chip Smuggling and Security Risks",
+        "publishedAt": "2026-12-04T11:01:49.144965Z",
+        "category": "politics",
+        "summaryEn": "Nvidia CEO Jensen Huang recently testified before the U.S. Senate regarding the illegal movement of AI chips to China. During the hearing, Huang admitted that his company's technology had been smuggled into the country, reversing his earlier statements. Lawmakers from both parties questioned his judgment and his relationship with a former executive linked to a Chinese spy agency. The hearing highlighted serious concerns about national security and the control of sensitive technology. Senators are now calling for further investigations into how these chips were diverted."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific event triggered Nvidia's decision to stop selling products to the company Megaspeed?",
+      "options": {
+        "A": "A formal government order from the Senate committee.",
+        "B": "The discovery of unopened boxes that the company refused to let Nvidia inspect.",
+        "C": "Evidence provided by law enforcement regarding illegal smuggling.",
+        "D": "A public report released by Ars Technica about Megaspeed's activities."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第五段，Huang 解釋公司停止與 Megaspeed 合作是因為在現場訪查時發現了可疑的未開封箱子，且對方拒絕讓調查人員檢查，這種「可疑的互動」(sketchy interaction) 導致其被列入禁售名單。選項 A 錯誤，因為這並非政府直接下令。選項 C 錯誤，文章未提及執法單位的證據。選項 D 錯誤，Ars Technica 是報導此事的媒體，而非觸發決定的原因。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the relationship between Nvidia and the U.S. government based on the text?",
+      "options": {
+        "A": "The government trusts Nvidia to self-regulate its supply chain effectively.",
+        "B": "Nvidia is actively working with foreign rivals to bypass U.S. export laws.",
+        "C": "There is a significant lack of mutual trust regarding national security compliance.",
+        "D": "The government plans to nationalize Nvidia to ensure better control over chip distribution."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。從文章第四段提到參議員對 Huang 的領導能力表示強烈懷疑，且對其是否採取足夠行動感到不滿，以及第六段提到委員會對 CEO 的回答並不滿意，可以推論出雙方缺乏互信。選項 A 與文意相反，政府並不滿意其監管。選項 B 過度推論，文章僅提到監管漏洞，未指控 Nvidia 主動與外國對手合作。選項 D 在文中完全未提及，屬於無中生有的選項。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fifth paragraph, what does the word 'sketchy' mean in the context of Huang's description of his interaction with Megaspeed?",
+      "options": {
+        "A": "Suspicious or dishonest.",
+        "B": "Brief and incomplete.",
+        "C": "Informal and friendly.",
+        "D": "Poorly planned or organized."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在文章第五段中，Huang 用 \"sketchy interaction\" 來形容 Megaspeed 拒絕讓調查人員檢查箱子的行為，這顯然是指該行為令人起疑、不誠實或有鬼。選項 B 雖然 \"sketchy\" 有時指草率，但在這裡是指行為可疑。選項 C 與文意完全相反。選項 D 雖然 \"sketchy\" 可指草圖，但在描述人際互動或商業行為時，通常帶有負面、不透明或不道德的含義。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary focus of the article?",
+      "options": {
+        "A": "The technical process of how Nvidia manufactures its advanced chips.",
+        "B": "The personal life and political relationships of Jensen Huang.",
+        "C": "The challenges and scrutiny Nvidia faces regarding chip export controls and national security.",
+        "D": "The history of the Senate Banking, Housing, and Urban Affairs Committee."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。本文主要報導 Jensen Huang 在參議院聽證會上面臨的壓力，核心議題在於 Nvidia 的晶片如何流入受限地區（如中國），以及政府如何加強出口管制以維護國家安全。選項 A 僅在第三段簡短提到供應鏈，非主旨。選項 B 僅在第四段作為參議員擔憂的一小部分被提及。選項 D 錯誤，委員會僅是事件發生的場景，而非文章探討的主題。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
