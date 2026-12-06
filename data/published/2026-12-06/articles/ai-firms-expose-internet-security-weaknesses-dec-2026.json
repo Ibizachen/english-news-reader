@@ -1,0 +1,166 @@
+{
+  "id": "2026-12-06-ai-firms-expose-internet-security-weaknesses",
+  "slug": "ai-firms-expose-internet-security-weaknesses-dec-2026",
+  "publishedAt": "2026-12-06T03:12:58.404072Z",
+  "category": "technology",
+  "title": "AI Leaders Reveal Hidden Flaws in Internet Security",
+  "subtitle": "Major tech companies are racing to update digital defenses as new research highlights risks to global data protection.",
+  "summary": {
+    "en": "OpenAI and Anthropic have discovered long-standing mathematical flaws in current internet security systems. These companies confirmed they are the firms mentioned in a recent US government warning about digital threats. While the weaknesses do not pose an immediate danger, they highlight the need for faster upgrades to new security standards. Both firms are now accelerating their own transition to post-quantum cryptography to protect sensitive information. Experts warn that some bad actors may already be collecting data to break these codes in the future.",
+    "zh": "OpenAI 與 Anthropic 發現了現行網際網路安全系統中長期存在的數學缺陷。這些公司證實他們即是美國政府近期針對數位威脅警告中所提及的企業。雖然這些弱點目前未構成立即危險，但凸顯了加速升級至新安全標準的必要性。兩家公司目前正加速轉向後量子密碼學，以保護敏感資訊。專家警告，部分惡意行為者可能已經在蒐集資料，企圖在未來破解這些加密代碼。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "In a significant update to the ongoing conversation about digital safety, two of the world’s leading artificial intelligence companies have confirmed their role in a recent security alert. OpenAI and Anthropic released a joint statement revealing that they have identified fundamental weaknesses in the cryptography—the technology used to create digital locks that protect our private information—that currently powers the internet.",
+      "zh": "在關於數位安全持續進行的討論中，一項重大更新引起關注，全球兩家領先的人工智慧公司已證實其在近期一則安全警報中扮演的角色。OpenAI 與 Anthropic 發布聯合聲明，揭露他們發現了密碼學中的根本性弱點；密碼學是目前支撐網際網路運作、用於建立數位鎖以保護個人隱私資訊的技術。"
+    },
+    {
+      "id": "p2",
+      "en": "According to The Verge, these flaws are not new; they are deeply connected to the mathematical systems that have supported internet security for years. The companies explained that their researchers discovered these issues while testing new, unreleased AI models. By sharing these findings with the United States government, the firms confirmed they were the “frontier AI companies” mentioned in a December 2nd announcement by the National Security Agency (NSA). The NSA had previously urged organizations to speed up their move to \"post-quantum cryptography,\" which is a new, stronger standard of security designed to withstand the power of future, advanced computers.",
+      "zh": "根據科技媒體 The Verge 報導，這些缺陷並非新發現，而是與多年來支撐網際網路安全的數學系統有著深層關聯。這兩家公司解釋，他們的研究人員是在測試尚未發布的全新人工智慧模型時發現這些問題。透過與美國政府分享這些發現，這些公司證實了他們正是美國國家安全局 (NSA) 在十二月二日公告中所提到的「前沿人工智慧公司」。國家安全局先前曾敦促各組織加速轉向「後量子密碼學」，這是一種旨在抵禦未來先進電腦運算能力、更強大的新型安全標準。"
+    },
+    {
+      "id": "p3",
+      "en": "While the news might sound alarming, both OpenAI and Anthropic have worked to calm public fears. They stated clearly that these mathematical flaws do not create an immediate threat to the average person using the internet today. The companies noted that their findings do not change the current standards set by the National Institute of Standards and Technology (NIST). However, the situation remains serious because of how digital information is handled globally.",
+      "zh": "雖然這則新聞聽起來令人擔憂，但 OpenAI 與 Anthropic 皆致力於平息大眾的恐懼。他們明確表示，這些數學缺陷並不會對現今使用網際網路的一般大眾造成立即威脅。兩家公司指出，他們的發現並未改變美國國家標準暨技術研究院 (NIST) 目前所設定的標準。然而，由於全球處理數位資訊的方式環環相扣，此情況依然相當嚴峻。"
+    },
+    {
+      "id": "p4",
+      "en": "One major concern is that the threat is not limited to the United States. OpenAI and Anthropic emphasized that other countries also have powerful AI research labs, meaning the race to secure data is a global challenge. The NSA has warned that some bad actors—people or groups with harmful intentions—are likely already collecting encrypted data. Even if they cannot read this information right now, they may be saving it to \"decrypt\" or unlock it in the future when more powerful technology becomes available. This process could put sensitive personal or government data at risk if systems are not updated in time.",
+      "zh": "其中一個主要擔憂在於，此威脅並不僅限於美國。OpenAI 與 Anthropic 強調，其他國家也擁有強大的人工智慧研究實驗室，這意味著保護資料的競賽是一項全球性的挑戰。國家安全局警告，一些惡意行為者（即意圖不軌的個人或團體）很可能已經在蒐集加密資料。即便他們目前無法解讀這些資訊，也可能將其儲存起來，等待未來擁有更強大的技術時再進行「解密」或破解。若系統未及時更新，此過程可能會使敏感的個人或政府資料面臨風險。"
+    },
+    {
+      "id": "p5",
+      "en": "In response to these findings, the tech companies are taking immediate action. OpenAI and Anthropic announced they are speeding up their own transition to post-quantum security standards. Originally, they planned to finish this upgrade in several years, but they have now moved their target date to the first half of 2027. To maintain safety during this transition, the firms are also tightening security around their most advanced models and adding stricter controls to their commercial products. They have decided not to share the specific methods they used to find these weaknesses to prevent others from using the same techniques to cause harm.",
+      "zh": "針對這些發現，科技公司正採取立即行動。OpenAI 與 Anthropic 宣布將加速轉向後量子安全標準。原本他們計畫在幾年內完成此升級，但現在已將目標日期提前至二零二七年上半年。為了在過渡期間維持安全，這些公司也正在加強其最先進模型的安全防護，並對其商業產品實施更嚴格的控管。他們決定不公開發現這些弱點的具體方法，以防止他人利用相同的技術造成危害。"
+    },
+    {
+      "id": "p6",
+      "en": "This development follows a series of warnings issued earlier in December 2026. As reported by The Verge, experts have been calling for a global shift in how we protect digital information. The rise of quantum computing, which can solve problems much faster than today’s computers, means that the \"digital locks\" we currently rely on will eventually become too weak. The discovery by OpenAI and Anthropic serves as a reminder that as AI technology grows, our security systems must evolve just as quickly to keep pace.",
+      "zh": "此進展接續了二零二六年十二月稍早發布的一系列警告。正如 The Verge 所報導，專家們一直呼籲全球應改變保護數位資訊的方式。量子運算的興起能比現今的電腦更快解決問題，這意味著我們目前所依賴的「數位鎖」終將變得過於脆弱。OpenAI 與 Anthropic 的發現提醒我們，隨著人工智慧技術的發展，我們的安全系統必須同步快速演進，才能跟上腳步。"
+    },
+    {
+      "id": "p7",
+      "en": "Moving forward, the focus will likely remain on how fast organizations can adopt these new, stronger security measures. While the transition to post-quantum cryptography is a complex and expensive task, the joint statement from these AI leaders suggests that the industry is finally treating the issue with the urgency it requires. For now, the public is encouraged to stay informed as the internet undergoes this necessary, large-scale security update to protect against the threats of tomorrow.",
+      "zh": "展望未來，焦點可能會持續放在各組織採用這些新型、更強大安全措施的速度上。雖然轉向後量子密碼學是一項複雜且昂貴的任務，但這些人工智慧龍頭的聯合聲明顯示，產業界終於開始以應有的急迫感來處理此議題。目前，大眾應持續關注相關資訊，因為網際網路正經歷這場必要的、大規模的安全更新，以防範未來的威脅。"
+    }
+  ],
+  "wordCount": 678,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "powers",
+      "definitionEn": "To provide the energy or support that makes a system or machine work.",
+      "definitionZh": "驅動、支撐（系統或機器運作）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（力量、權力），這裡作動詞用。文中：the technology used to create digital locks that protect our private information—that currently powers the internet."
+    },
+    {
+      "term": "bad actors",
+      "definitionEn": "Individuals or groups who intentionally perform harmful or illegal actions.",
+      "definitionZh": "惡意行為者、壞份子。",
+      "partOfSpeech": "idiom",
+      "noteZh": "非指戲劇中的「壞演員」，而是指有惡意的團體或個人。文中：The NSA has warned that some bad actors—people or groups with harmful intentions—are likely already collecting encrypted data."
+    },
+    {
+      "term": "keep pace",
+      "definitionEn": "To move or progress at the same speed as something else.",
+      "definitionZh": "跟上（進度或速度）。",
+      "partOfSpeech": "idiom",
+      "noteZh": "由動詞與名詞組成的慣用語，形容同步發展。文中：The discovery by OpenAI and Anthropic serves as a reminder that as AI technology grows, our security systems must evolve just as quickly to keep pace."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "publishedAt": "2026-12-05T19:49:32Z"
+    }
+  ],
+  "story": {
+    "id": "global-ai-encryption-and-security-warnings",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "ai-companies-expose-internet-encryption-weaknesses-dec-2026",
+        "title": "AI Companies Reveal Weaknesses in Internet Security",
+        "publishedAt": "2026-12-05T22:14:05.449918Z",
+        "category": "technology",
+        "summaryEn": "Two major AI firms have identified long-standing mathematical weaknesses in current internet security systems. These discoveries led the US National Security Agency to issue a warning about potential future threats. While there is no immediate danger to the public, experts are pushing for a faster transition to new, stronger security standards. The companies are now moving quickly to update their own systems to protect against future risks. This development highlights the growing role of AI in both finding and fixing digital vulnerabilities."
+      },
+      {
+        "slug": "nsa-urges-transition-to-quantum-safe-encryption-dec-2026",
+        "title": "New Security Warnings: Why the World Must Upgrade Digital Encryption",
+        "publishedAt": "2026-12-04T11:01:49.144965Z",
+        "category": "technology",
+        "summaryEn": "The US National Security Agency has issued an urgent call for organizations to switch to post-quantum cryptography. This technology is designed to protect sensitive data from future, more powerful computers. Major tech companies, including OpenAI and Cloudflare, have joined this effort to support the transition. While fears of an immediate 'encryption apocalypse' have circulated, experts suggest that the situation is manageable with careful planning. The goal is to replace current, vulnerable security methods before they can be broken by new mathematical breakthroughs."
+      },
+      {
+        "slug": "global-ai-encryption-and-security-warnings-dec-2026",
+        "title": "A New Digital Warning: Why Experts Are Preparing for a Future Without Current Encryption",
+        "publishedAt": "2026-12-03T21:31:22.752579Z",
+        "category": "technology",
+        "summaryEn": "The US National Security Agency has officially advised organizations to begin moving to new, stronger security systems. This move is a response to the growing power of quantum computers, which could eventually break current digital locks. Experts are concerned that these future machines will make today's standard encryption methods useless. The agency also noted that recent discoveries by AI companies have added to these security worries. While the advice is mainly for government and military systems, it highlights a global need to prepare for a new era of digital safety."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What is the new target date for OpenAI and Anthropic to complete their transition to post-quantum security standards?",
+      "options": {
+        "A": "December 2026",
+        "B": "The first half of 2027",
+        "C": "The end of 2028",
+        "D": "Immediately, as of December 2nd"
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第五段，這兩家公司原本計劃在幾年內完成升級，但現在已將目標日期提前至 2027 年上半年（the first half of 2027）。選項 A 是專家發出警告的時間點，並非升級截止日；選項 C 是錯誤的時間推算；選項 D 混淆了 NSA 發佈公告的日期與公司升級的時程。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why are bad actors potentially collecting encrypted data today that they cannot currently read?",
+      "options": {
+        "A": "They want to verify the strength of current cryptography standards.",
+        "B": "They are waiting for NIST to officially change the global security standards.",
+        "C": "They intend to unlock the information once more powerful technology is available.",
+        "D": "They are trying to prevent OpenAI and Anthropic from discovering new weaknesses."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第四段，NSA 警告壞份子（bad actors）正在收集加密數據，即便現在無法解密，他們是為了在未來擁有更強大的科技（如量子計算）時再進行解密。選項 A 與原文意圖不符；選項 B 錯誤，因為壞份子不會等待標準更新，而是試圖規避標準；選項 D 則與文章提到的研究發現無直接因果關係。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the phrase 'the cryptography... that currently powers the internet,' what does the word 'powers' mean?",
+      "options": {
+        "A": "Provides the energy or foundation for",
+        "B": "Physically strengthens the hardware",
+        "C": "Grants legal authority to",
+        "D": "Limits the speed of access to"
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在文中，'powers' 用於比喻，意指加密技術是網際網路運作的基礎與核心動力。選項 B 錯誤，因為加密是軟體與數學層面的機制，非硬體層面；選項 C 混淆了技術基礎與法律權限；選項 D 與文意相反，加密是為了保護安全而非限制存取速度。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of this article regarding digital security?",
+      "options": {
+        "A": "OpenAI and Anthropic are responsible for the current flaws in the internet.",
+        "B": "The U.S. government has successfully fixed all mathematical security flaws.",
+        "C": "Quantum computing is the only threat that internet users need to worry about.",
+        "D": "The rise of advanced AI necessitates an urgent, global upgrade to stronger security standards."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。全文的核心在於指出 AI 與量子計算的發展使得現有的加密技術面臨風險，因此全球必須加速轉向更強大的安全標準（post-quantum cryptography）。選項 A 錯誤，因為公司是發現者而非製造者；選項 B 與文意不符，政府僅是在推動更新；選項 C 敘述過於狹隘，未涵蓋 AI 帶來的整體安全挑戰。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
