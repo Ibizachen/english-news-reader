@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-07-california-considers-new-safety-rules-for-ai",
+  "slug": "california-considers-new-safety-rules-for-ai-dec-2026",
+  "publishedAt": "2026-12-07T03:25:56.779697Z",
+  "category": "technology",
+  "title": "California Debates New Safety Rules for Artificial Intelligence",
+  "subtitle": "A proposed law aims to prevent risks from powerful AI, but tech leaders and politicians remain divided.",
+  "summary": {
+    "en": "California lawmakers have passed a new bill that would require developers of powerful AI models to test their technology for safety. The law aims to prevent dangerous outcomes like cyberattacks or the creation of biological weapons. Supporters believe it is a necessary step to protect the public from potential harm. However, critics argue that the rules are too strict and could hurt the growth of the technology industry. Governor Gavin Newsom now faces the decision of whether to sign the bill into law.",
+    "zh": "加州立法者通過了一項新法案，要求強大人工智慧模型的開發者必須對其技術進行安全性測試。該法律旨在預防網路攻擊或研發生物武器等危險後果。支持者認為這是保護大眾免受潛在傷害的必要步驟。然而，批評者認為這些規則過於嚴苛，可能會損害科技產業的發展。州長紐森目前面臨是否簽署該法案使其生效的抉擇。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "California is currently at the center of a major debate over the future of technology. Lawmakers in the state have passed a new bill that would create the first safety standards in the United States for the most powerful artificial intelligence (AI) models. This move comes as the state tries to balance the need for innovation with the responsibility to keep the public safe from potential dangers.",
+      "zh": "加州目前正處於一場關於科技未來重大辯論的核心。該州立法者通過了一項新法案，將為美國境內最強大的人工智慧模型建立首套安全標準。此舉反映出該州正試圖在創新需求與保護大眾免受潛在危險的責任之間取得平衡。"
+    },
+    {
+      "id": "p2",
+      "en": "According to NPR News, the bill focuses on preventing what supporters call \"catastrophes.\" These include serious risks such as cyberattacks on critical infrastructure—the basic systems like power grids and water supplies that a society needs to function—or the development of biological weapons. Under the proposed law, companies that spend more than one hundred million dollars to train their AI models would be required to test them for these dangers. If a company fails to prevent harm, the California attorney general could take legal action against them.",
+      "zh": "根據美國國家公共廣播電台（NPR）報導，該法案重點在於預防支持者所稱的「災難」。這些災難包括嚴重的風險，例如針對關鍵基礎設施（即社會運作所需的基本系統，如電網與供水系統）的網路攻擊，或是生物武器的研發。根據這項擬議的法律，投入超過一億美元訓練人工智慧模型的公司，將被要求針對這些危險進行測試。若公司未能防止損害發生，加州檢察長將可對其採取法律行動。"
+    },
+    {
+      "id": "p3",
+      "en": "State Senator Scott Wiener, who introduced the bill, argues that this is a necessary and careful approach. He noted that the goal is not to stop progress, but to ensure that developers are held accountable for the safety of their products. By creating these rules, California hopes to set a standard that other states might follow in the future.",
+      "zh": "提出該法案的州參議員威善高（Scott Wiener）主張，這是一種必要且謹慎的做法。他指出，目標並非阻礙進步，而是確保開發者必須為其產品的安全性負責。透過制定這些規則，加州希望建立一個未來其他州可能效仿的標準。"
+    },
+    {
+      "id": "p4",
+      "en": "However, the tech industry is deeply divided on the issue. Many prominent figures in Silicon Valley have expressed strong concerns. Stanford professor and former Google executive Andrew Ng warned that the law could \"strangle\" the industry while it is still in its early stages. He argued that the bill is unclear and that it would be very difficult for companies to know exactly what they are required to do to follow the law. According to NPR News, others in the industry worry that the rules will simply lead to high legal costs without actually making AI safer for the average person.",
+      "zh": "然而，科技產業對此議題存在嚴重分歧。矽谷許多知名人士已表達強烈擔憂。史丹佛大學教授兼前 Google 高階主管吳恩達（Andrew Ng）警告，該法律可能會在產業仍處於萌芽階段時就將其「扼殺」。他認為該法案內容不明確，且公司將很難確切得知為了遵守法律必須做些什麼。根據 NPR 報導，產業內其他人則擔心，這些規則只會導致高昂的法律成本，卻無法真正讓一般大眾使用的人工智慧變得更安全。"
+    },
+    {
+      "id": "p5",
+      "en": "Political leaders are also split. Nancy Pelosi, a former House Speaker who represents a part of Silicon Valley, has spoken out against the bill. While she acknowledged that the goal of the law is good, she told NPR News that the measure is \"ill informed\" and could lead California down a \"bad path.\" On the other side of the debate, some high-profile figures have supported the move. Elon Musk has publicly stated that AI should be regulated like any other technology that poses a potential risk to the public.",
+      "zh": "政治領袖們的意見也呈現分裂。代表矽谷部分地區的前眾議院議長裴洛西（Nancy Pelosi）已公開反對該法案。雖然她承認該法律的目標是良善的，但她向 NPR 表示，這項措施「資訊不足」，可能會讓加州走上「錯誤的道路」。在辯論的另一方，一些重量級人物則支持此舉。馬斯克（Elon Musk）曾公開表示，人工智慧應像任何其他對公眾構成潛在風險的技術一樣受到監管。"
+    },
+    {
+      "id": "p6",
+      "en": "This debate highlights the difficulty of regulating a technology that is changing very quickly. Because AI is a general-purpose tool—meaning it can be used for many different tasks—it is hard to create rules that cover all possibilities without stopping new ideas from growing. Senator Wiener has defended his approach, saying that he has spent the last year in a \"pitched battle\" with industry leaders to find a balance that works for everyone.",
+      "zh": "這場辯論凸顯了監管一項發展極其迅速的技術之困難。由於人工智慧是一種通用工具（意即它可用於許多不同的任務），要在不阻礙新創意發展的情況下制定涵蓋所有可能性的規則相當困難。參議員威善高為他的做法辯護，表示他過去一年來與產業領袖進行了「激烈的交鋒」，以尋求一個對各方都適用的平衡點。"
+    },
+    {
+      "id": "p7",
+      "en": "As the deadline approaches, all eyes are on Governor Gavin Newsom. He has until September 30 to decide whether to sign the bill into law or use his power to veto it. Senator Wiener expressed confidence that the governor will make an informed choice after speaking with both supporters and those who oppose the measure. For now, the tech world and the public must wait to see if California will become the first state to officially set these strict safety rules for the AI industry.",
+      "zh": "隨著期限臨近，所有目光都集中在州長紐森（Gavin Newsom）身上。他必須在 9 月 30 日前決定是否簽署該法案使其成為法律，或是動用否決權。參議員威善高表示有信心，認為州長在與支持者及反對者對話後，會做出明智的選擇。目前，科技界與大眾只能等待，看加州是否會成為第一個正式為人工智慧產業制定這些嚴格安全規則的州。"
+    }
+  ],
+  "wordCount": 628,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "strangle",
+      "definitionEn": "To prevent something from growing or developing.",
+      "definitionZh": "扼殺、阻礙（發展）。",
+      "partOfSpeech": "verb (metaphorical)",
+      "noteZh": "常見作「勒死」的物理動作，這裡用來形容阻礙產業發展。文中：Stanford professor and former Google executive Andrew Ng warned that the law could \"strangle\" the industry while it is still in its early stages."
+    },
+    {
+      "term": "split",
+      "definitionEn": "Divided into different groups or having different opinions.",
+      "definitionZh": "意見分歧的、分裂的。",
+      "partOfSpeech": "adjective",
+      "noteZh": "常見作動詞（分開），這裡作形容詞形容人的立場。文中：Political leaders are also split."
+    },
+    {
+      "term": "pitched battle",
+      "definitionEn": "A fierce and intense argument or struggle between two sides.",
+      "definitionZh": "激烈的爭論、對抗。",
+      "partOfSpeech": "idiom",
+      "noteZh": "字面意思為「擺開陣勢的戰鬥」，這裡指雙方立場堅定的激烈辯論。文中：Senator Wiener has defended his approach, saying that he has spent the last year in a \"pitched battle\" with industry leaders to find a balance that works for everyone."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "title": "California could be the first state to require standards for powerful AI models",
+      "publishedAt": "2026-12-06T12:38:44Z"
+    }
+  ],
+  "story": {
+    "id": "california-moves-to-regulate-powerful-ai-models",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "california-moves-to-regulate-powerful-ai-models-dec-2026",
+        "title": "California Considers New Safety Rules for Artificial Intelligence",
+        "publishedAt": "2026-12-06T22:14:06.764952Z",
+        "category": "technology",
+        "summaryEn": "California is currently debating a new law that would set safety standards for the most powerful artificial intelligence models. The bill requires companies to test their technology to prevent serious risks like cyberattacks or the creation of weapons. Supporters believe this is a necessary step to protect the public from potential disasters. However, critics argue that the rules are too strict and could hurt the growth of the technology industry. Governor Gavin Newsom now faces the difficult decision of whether to sign the bill into law."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, which specific criteria determine if an AI company must comply with the new safety testing requirements?",
+      "options": {
+        "A": "The company must be based in Silicon Valley.",
+        "B": "The company must spend over $100 million to train its AI models.",
+        "C": "The company must be developing AI for government infrastructure.",
+        "D": "The company must have been in operation for more than one year."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第二段，法律明確規定「companies that spend more than one hundred million dollars to train their AI models」必須進行安全測試。選項 A 雖然提到矽谷，但文章未將其作為法律規範的門檻；選項 C 混淆了「風險對象」（如基礎設施）與「適用對象」（支出金額）；選項 D 文中並未提及公司營運年資與法律適用性的關係。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the potential impact of this bill on future AI development?",
+      "options": {
+        "A": "It will likely force all AI companies to move their headquarters out of California.",
+        "B": "It will guarantee that no AI-related cyberattacks will occur in the future.",
+        "C": "It may influence other states to adopt similar regulatory frameworks for AI.",
+        "D": "It will immediately stop all progress in AI research within the United States."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章第三段提到「California hopes to set a standard that other states might follow in the future」，這暗示了加州的立法具有示範作用，可能引發連鎖效應。選項 A 過度推論，文中僅提到業界反對，未提及搬遷；選項 B 過於絕對，法律旨在降低風險而非保證零風險；選項 D 錯誤，參議員 Wiener 強調目標是平衡發展與安全，而非停止進步。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the sixth paragraph, what does the phrase 'pitched battle' suggest about the process of creating the bill?",
+      "options": {
+        "A": "The process involved intense and difficult conflict.",
+        "B": "The process was conducted in a loud, public stadium.",
+        "C": "The process was completed very quickly and easily.",
+        "D": "The process was focused primarily on sports technology."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。文中提到參議員 Wiener 花了一年時間與業界領袖進行「pitched battle」，意指激烈的爭執或對抗。選項 B 是對「pitched」一詞的字面誤解，與體育場無關；選項 C 與文章描述的「困難」與「分歧」完全相反；選項 D 則是對語境的錯誤聯想，文中討論的是 AI 安全而非體育。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central theme of this article?",
+      "options": {
+        "A": "The technical process of how AI models are trained and secured.",
+        "B": "The personal conflict between Senator Scott Wiener and Andrew Ng.",
+        "C": "The challenges and controversy surrounding the regulation of AI in California.",
+        "D": "The history of how California became the leader of the global tech industry."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。全文的核心在於探討加州針對 AI 立法所引發的爭議，包含支持者與反對者的觀點、立法目的以及面臨的挑戰。選項 A 僅涉及技術細節，非全文主旨；選項 B 僅為文章中提到的個別案例，無法代表整體；選項 D 偏離主題，文章重點在於「當前」的立法爭議，而非加州的科技發展史。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
