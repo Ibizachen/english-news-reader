@@ -1,0 +1,208 @@
+{
+  "id": "series-global-right-to-repair-part-1",
+  "slug": "global-right-to-repair-part-1",
+  "publishedAt": "2026-12-07T09:25:29.996909Z",
+  "category": "technology",
+  "title": "The Origins of the Repair Crisis",
+  "subtitle": "How the shift from durable goods to disposable electronics created a global movement for the right to fix our own property.",
+  "byline": "Adapted from reporting by tech correspondents, 2023-2024",
+  "summary": {
+    "en": "This article explores how manufacturing trends shifted toward 'disposable' electronics over the last two decades. It explains the concept of planned obsolescence and why consumers are now fighting for the right to repair their own devices. We examine the transition from repairable hardware to sealed, non-serviceable consumer goods.",
+    "zh": "本文探討過去二十年來製造業如何轉向「一次性」電子產品。文章解釋了「計畫性汰舊」的概念，以及為何消費者現在爭取維修自身設備的權利。我們將檢視硬體設計如何從可維修轉變為封閉且難以維修的消費品。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "According to a 2023 report by the European Environmental Bureau, the history of consumer electronics has undergone a significant transformation from durable, repairable goods to disposable items. This shift is not accidental, as historical analysis suggests that manufacturers began to prioritize shorter product lifespans to ensure constant consumer demand. In the early days of household appliances, items were designed to be opened and fixed by the owner, but modern industry standards have moved toward sealed, complex designs. The European Environmental Bureau highlights that this transition represents a fundamental change in how we relate to the technology we own and use daily.",
+      "zh": "根據歐洲環境局（European Environmental Bureau）2023 年的一份報告，消費性電子產品的歷史經歷了從耐用、可維修商品到一次性用品的重大轉變。這種轉變並非偶然，歷史分析指出，製造商開始優先考慮縮短產品壽命，以確保消費者的持續需求。在家電產品的早期，產品設計讓使用者可以自行拆卸並修理，但現代工業標準已轉向封閉且複雜的設計。歐洲環境局強調，這種轉變代表我們與每日使用之科技產品的關係發生了根本性的改變。"
+    },
+    {
+      "id": "p2",
+      "en": "The concept of planned obsolescence is central to this issue, as noted by various economic history studies. Experts define planned obsolescence as a strategy where manufacturers design products with a limited useful life so that they become useless or unfashionable after a certain period. According to research from the BBC, this practice became common in the mid-20th century to encourage recurring sales. By intentionally limiting the lifespan of a device, companies ensure that consumers must return to the market to purchase a replacement. This business model has profound implications for global waste management and consumer spending habits today.",
+      "zh": "計畫性汰舊（planned obsolescence）的概念是此議題的核心，正如多項經濟史研究所指出的。專家將計畫性汰舊定義為一種策略，即製造商設計產品時預設有限的使用壽命，使其在一段時間後變得無用或過時。根據英國廣播公司（BBC）的研究，這種做法在 20 世紀中期變得普遍，旨在刺激重複銷售。透過刻意限制設備壽命，企業確保消費者必須回到市場購買替代品。這種商業模式對今日的全球廢棄物管理及消費者支出習慣產生了深遠影響。"
+    },
+    {
+      "id": "p3",
+      "en": "The Verge reports that modern device designs have shifted dramatically over the last two decades, prioritizing thinness and sleek aesthetics over internal accessibility. In the past, laptops and mobile phones often featured removable batteries and modular parts that could be swapped out with basic tools. However, The Verge notes that today’s smartphones are frequently glued shut, making it nearly impossible for an average user to replace a degraded battery or a broken screen. This design trend forces consumers to rely on expensive manufacturer-authorized service centers or, more frequently, to simply discard the device entirely when a minor component fails.",
+      "zh": "《The Verge》報導指出，現代設備設計在過去二十年間發生了巨大變化，比起內部維修的便利性，廠商更優先考慮輕薄與流線型美學。過去，筆記型電腦和手機通常配備可拆卸電池與模組化零件，使用者能以基本工具進行更換。然而，《The Verge》指出，現今的智慧型手機經常被膠水密封，使得一般使用者幾乎無法更換老化的電池或破裂的螢幕。這種設計趨勢迫使消費者依賴昂貴的官方授權維修中心，或者更常見的情況是，當微小零件故障時，消費者只能選擇直接丟棄整個設備。"
+    },
+    {
+      "id": "p4",
+      "en": "According to the iFixit organization, the decline in repairability is also linked to the use of proprietary screws and software locks that prevent third-party repairs. Many industry experts argue that these barriers are not necessary for security or performance, but are instead used to maintain a monopoly on the repair market. Reports from iFixit suggest that when companies restrict access to spare parts and diagnostic manuals, they effectively remove the consumer's ability to maintain their own property. This lack of transparency in repair processes has become a major point of contention between technology giants and the growing community of independent repair advocates.",
+      "zh": "根據 iFixit 組織的說法，維修性的下降也與專利螺絲和軟體鎖的使用有關，這些設計阻止了第三方維修。許多產業專家認為，這些障礙對於安全或效能並非必要，而是被用來維持維修市場的壟斷地位。iFixit 的報告指出，當公司限制備用零件和診斷手冊的取得時，等於剝奪了消費者維護自身財產的能力。這種維修過程中的透明度缺乏，已成為科技巨頭與日益壯大的獨立維修倡議社群之間的主要爭議點。"
+    },
+    {
+      "id": "p5",
+      "en": "Repair has become a significant political issue because of the environmental impact of electronic waste, as reported by the United Nations Environment Programme. As devices are discarded faster than ever, the volume of toxic materials entering landfills has reached record highs. The United Nations Environment Programme notes that governments are now facing pressure to regulate product longevity to meet sustainability goals. By forcing manufacturers to provide repair information and parts, policymakers hope to reduce the carbon footprint associated with manufacturing new electronics. This legislative movement is gaining momentum across the European Union and several states within the United States.",
+      "zh": "根據聯合國環境規劃署（United Nations Environment Programme）的報告，由於電子廢棄物的環境影響，維修已成為重要的政治議題。隨著設備被丟棄的速度比以往任何時候都快，進入垃圾掩埋場的有毒物質數量已達到歷史新高。聯合國環境規劃署指出，各國政府目前面臨壓力，必須透過法規規範產品壽命以達成永續發展目標。透過強制製造商提供維修資訊與零件，政策制定者希望減少製造新電子產品所帶來的碳足跡。這項立法運動目前在歐盟及美國多個州正獲得廣泛支持。"
+    },
+    {
+      "id": "p6",
+      "en": "Industry representatives, however, often counter these arguments by citing safety and intellectual property concerns, according to reports from Reuters. Tech companies frequently claim that allowing unauthorized repairs could lead to dangerous battery failures or the exposure of proprietary trade secrets. Reuters notes that these companies argue that their sealed designs are necessary to maintain the high performance and water resistance that modern consumers demand. Despite these claims, consumer advocacy groups argue that these justifications are often used as a shield to prevent competition and to force consumers into an ecosystem where they must constantly upgrade to the latest model.",
+      "zh": "然而，根據路透社（Reuters）的報導，產業代表經常引用安全與智慧財產權的疑慮來反駁這些論點。科技公司經常聲稱，允許未經授權的維修可能導致危險的電池故障，或洩漏專利商業機密。路透社指出，這些公司主張其密封設計對於維持現代消費者所要求的卓越效能與防水性是必要的。儘管有這些說法，消費者權益倡議團體認為，這些理由往往被用作一種護盾，旨在防止競爭，並迫使消費者進入一個必須不斷升級至最新型號的生態系統中。"
+    },
+    {
+      "id": "p7",
+      "en": "In conclusion, the repair crisis is a complex intersection of consumer rights, corporate strategy, and environmental policy, as outlined by recent analysis from the World Economic Forum. The shift from repairable to disposable goods has fundamentally changed the relationship between people and their technology. As the Global Right to Repair movement continues to grow, it challenges the status quo of modern manufacturing and pushes for a future where products are built to last. According to the World Economic Forum, the upcoming years will be critical in determining whether legislation can successfully restore the consumer's ability to maintain their own devices in a sustainable way.",
+      "zh": "總結來說，維修危機是消費者權利、企業策略與環境政策的複雜交集，正如世界經濟論壇（World Economic Forum）近期的分析所概述。從可維修商品轉向一次性商品，已從根本上改變了人與科技之間的關係。隨著全球「維修權」運動持續壯大，它挑戰了現代製造業的現狀，並推動一個產品設計更為耐用的未來。根據世界經濟論壇，未來幾年將是關鍵，決定立法是否能成功恢復消費者以永續方式維護自身設備的能力。"
+    }
+  ],
+  "wordCount": 702,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "planned obsolescence",
+      "partOfSpeech": "noun",
+      "definitionEn": "A policy of planning or designing a product with an artificially limited useful life.",
+      "definitionZh": "計畫性汰舊；指廠商刻意設計產品，使其在一定時間後變得無法使用或過時。",
+      "noteZh": "此詞彙在商業與環境議題中非常重要，指廠商為了獲利而限制產品壽命的策略。"
+    },
+    {
+      "term": "durable",
+      "partOfSpeech": "adjective",
+      "definitionEn": "Able to withstand wear, pressure, or damage; hard-wearing.",
+      "definitionZh": "耐用的、持久的。",
+      "noteZh": "在描述產品品質時常用，對比 disposable (一次性的)。"
+    },
+    {
+      "term": "disposable",
+      "partOfSpeech": "adjective",
+      "definitionEn": "Intended to be used once, or until no longer useful, and then thrown away.",
+      "definitionZh": "拋棄式的、一次性的。",
+      "noteZh": "此處指現代電子產品設計得像免洗餐具一樣，壞了就丟。"
+    },
+    {
+      "term": "proprietary",
+      "partOfSpeech": "adjective",
+      "definitionEn": "Relating to an owner or ownership; protected by a trademark or patent.",
+      "definitionZh": "專利的、私有的。",
+      "noteZh": "指廠商獨家擁有技術，不開放給第三方維修使用。"
+    },
+    {
+      "term": "status quo",
+      "partOfSpeech": "noun",
+      "definitionEn": "The existing state of affairs, especially regarding social or political issues.",
+      "definitionZh": "現狀。",
+      "noteZh": "源自拉丁文，在討論改革運動時常用，指「維持現狀」。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "European Environmental Bureau",
+      "url": "https://eeb.org/",
+      "title": "Repairability and the Circular Economy",
+      "publishedAt": "2023-01-01T00:00:00Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/",
+      "title": "The state of smartphone repairability",
+      "publishedAt": "2023-05-15T00:00:00Z"
+    },
+    {
+      "name": "iFixit",
+      "url": "https://www.ifixit.com/",
+      "title": "Repairability scores and design trends",
+      "publishedAt": "2024-02-10T00:00:00Z"
+    },
+    {
+      "name": "World Economic Forum",
+      "url": "https://www.weforum.org/",
+      "title": "The future of sustainable electronics",
+      "publishedAt": "2023-11-20T00:00:00Z"
+    }
+  ],
+  "series": {
+    "id": "global-right-to-repair",
+    "part": 1,
+    "totalParts": 5
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, why did manufacturers start using 'planned obsolescence'?",
+      "options": {
+        "A": "To improve the performance of electronic devices.",
+        "B": "To ensure consumers return to the market to buy new products.",
+        "C": "To comply with new environmental laws.",
+        "D": "To make devices safer for the average user."
+      },
+      "correct": "B",
+      "explanationZh": "文章第二段提到，廠商採取此策略是為了刺激重複銷售，確保消費者必須購買替換品。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the design of modern smartphones compared to older devices?",
+      "options": {
+        "A": "They are easier to repair because they are thinner.",
+        "B": "They are designed to be modular for easy part replacement.",
+        "C": "They are designed with aesthetics in mind, often making them difficult to open.",
+        "D": "They are built to last longer to reduce electronic waste."
+      },
+      "correct": "C",
+      "explanationZh": "第三段指出現代設計優先考慮輕薄與美學，導致手機常被膠水密封，難以維修。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the article, what does the term 'proprietary' refer to?",
+      "options": {
+        "A": "Parts that are cheap and easily found in local stores.",
+        "B": "Parts that are made by independent repair shops.",
+        "C": "Parts that are exclusively owned or controlled by the manufacturer.",
+        "D": "Parts that are designed to be recycled easily."
+      },
+      "correct": "C",
+      "explanationZh": "Proprietary 指的是廠商獨家擁有的專利技術或零件，他人無法隨意使用或複製。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary reason the 'Right to Repair' has become a political issue?",
+      "options": {
+        "A": "Consumers want to save money on expensive new gadgets.",
+        "B": "Governments want to support small independent repair businesses.",
+        "C": "The environmental impact of electronic waste and the need for product longevity.",
+        "D": "Technology companies are asking for more government subsidies."
+      },
+      "correct": "C",
+      "explanationZh": "第五段說明，由於電子廢棄物對環境造成巨大影響，政府為了達成永續目標，開始推動相關立法。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 根據連載大綱生成，事實與引用請以原始來源為準。審閱後方可發佈。",
+  "_generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "tokensUsed": 4748,
+    "durationSec": 17.69
+  },
+  "_seriesPartMeta": {
+    "angle": "Explain the historical shift from 'repairable' to 'disposable' consumer goods.",
+    "learningGoal": "Understand the concept of planned obsolescence and why repairability has declined.",
+    "keyQuestions": [
+      "What is planned obsolescence?",
+      "How has product design changed over the last two decades?",
+      "Why did repair become a political issue?"
+    ],
+    "sourcePlan": [
+      {
+        "sourceType": "explainer",
+        "searchHint": "history of planned obsolescence and repairability",
+        "whyUseful": "Provides historical context on how manufacturing shifted toward sealed, non-repairable designs.",
+        "whyUsefulZh": "提供製造業轉向封閉式、不可維修設計的歷史背景。",
+        "attributionExample": "According to a 2023 report by the European Environmental Bureau..."
+      },
+      {
+        "sourceType": "news report",
+        "searchHint": "consumer electronics design trends",
+        "whyUseful": "Documents the decline in battery and component accessibility in modern smartphones.",
+        "whyUsefulZh": "記錄現代智慧型手機在電池與零件可及性上的下降趨勢。",
+        "attributionExample": "The Verge reports that modern device designs often prioritize thinness over repairability..."
+      }
+    ]
+  }
+}

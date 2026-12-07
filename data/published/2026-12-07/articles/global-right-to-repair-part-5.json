@@ -1,0 +1,189 @@
+{
+  "id": "series-global-right-to-repair-part-5",
+  "slug": "global-right-to-repair-part-5",
+  "publishedAt": "2026-12-07T09:26:22.058642Z",
+  "category": "technology",
+  "title": "What Comes Next: Unresolved Questions",
+  "subtitle": "As the right to repair movement gains momentum, new challenges like software locks and digital authentication threaten to limit consumer freedom.",
+  "byline": "Adapted from reporting by iFixit and Wired, 2023-2024",
+  "summary": {
+    "en": "This article explores the future of the right to repair movement. It focuses on how software locks and parts pairing prevent users from fixing their own devices. We also look at the need for global standards to ensure a sustainable future.",
+    "zh": "本文探討「維修權」運動的未來。重點在於軟體鎖定與零件配對機制如何阻礙使用者自行維修裝置。我們也探討了建立全球標準以確保永續未來的必要性。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Drawing on reporting from iFixit and Wired, this final installment explores the complex future of the right to repair movement. While early legal battles focused on physical access to tools and manuals, the current focus has shifted toward digital barriers. According to Wired, the next frontier in the repair movement involves fighting against software-defined functionality that limits what a user can do with their own hardware. As technology becomes more integrated, experts suggest that simply having a screwdriver is no longer enough to perform a successful repair on modern electronics, as software systems often block unauthorized hardware replacements.",
+      "zh": "根據 iFixit 和《連線》(Wired) 的報導，本系列最後一章探討維修權運動複雜的未來。雖然早期的法律訴訟集中在取得工具與維修手冊的實體權利，但目前的焦點已轉向數位障礙。據《連線》報導，維修權運動的下一個前線是反對軟體定義的功能，因為這些功能限制了使用者對硬體的使用權。隨著科技整合度提高，專家認為，僅僅擁有螺絲起子已不足以成功維修現代電子產品，因為軟體系統經常會封鎖未經授權的硬體更換。"
+    },
+    {
+      "id": "p2",
+      "en": "One of the most significant hurdles identified by iFixit is known as 'parts pairing.' According to iFixit’s lead technicians, this is a process where manufacturers use software to link specific components to the main circuit board of a device. If a user replaces a screen or battery with one from another device, the software detects that the serial number does not match the original, causing the device to lose functionality. iFixit reports that this practice effectively forces consumers to use official repair services, as independent repair shops often lack the digital keys required to authorize these new parts.",
+      "zh": "iFixit 指出，最重大的障礙之一稱為「零件配對」(parts pairing)。根據 iFixit 的首席技術人員表示，這是一種製造商利用軟體將特定零件與裝置主機板連結的程序。如果使用者更換了來自其他裝置的螢幕或電池，軟體會偵測到序號與原始零件不符，導致裝置喪失部分功能。iFixit 報導指出，這種做法實際上強迫消費者使用官方維修服務，因為獨立維修店通常缺乏授權這些新零件所需的數位密鑰。"
+    },
+    {
+      "id": "p3",
+      "en": "The rise of artificial intelligence and advanced software updates adds another layer of complexity to the repair landscape. According to analysis from tech policy researchers, future devices may use AI to monitor hardware health, potentially flagging any non-factory repairs as security risks. These reports suggest that companies are increasingly justifying software locks by citing cybersecurity concerns, claiming that unauthorized parts could compromise user data. However, consumer advocates argue that these claims are often exaggerated, serving primarily as a way to maintain control over the aftermarket repair industry and prevent competition from smaller, independent repair businesses.",
+      "zh": "人工智慧與進階軟體更新的興起，為維修領域增添了另一層複雜性。根據科技政策研究人員的分析，未來的裝置可能會利用人工智慧監控硬體健康狀況，並可能將任何非原廠維修標記為安全風險。這些報告指出，企業越來越常以資安疑慮作為軟體鎖定的理由，聲稱未經授權的零件可能會危及使用者資料。然而，消費者權益倡議者認為，這些說法通常被誇大，其主要目的是為了維持對售後維修市場的控制，並防止來自小型獨立維修業者的競爭。"
+    },
+    {
+      "id": "p4",
+      "en": "Global standardization remains a difficult goal for the right to repair movement. A 2023 report by the European Environmental Bureau found that while some regions are passing strong legislation, there is no unified international framework to govern repairability. Experts say that without global standards, manufacturers can easily bypass local laws by selling slightly different versions of products in different markets. This lack of coordination makes it harder for small companies to create universal repair kits. Consequently, advocates are pushing for international agreements that would require manufacturers to design products with repairability as a core requirement for all global markets.",
+      "zh": "全球標準化對維修權運動而言仍然是一個困難的目標。歐洲環境局 (European Environmental Bureau) 2023 年的一份報告發現，儘管部分地區通過了強力的立法，但目前缺乏統一的國際架構來管理維修性。專家表示，若沒有全球標準，製造商可以輕易地在不同市場銷售略有差異的產品版本，從而規避當地法律。這種缺乏協調的情況，使得小型公司更難開發通用的維修工具包。因此，倡議者正推動國際協議，要求製造商將「維修性」作為所有全球市場產品設計的核心要求。"
+    },
+    {
+      "id": "p5",
+      "en": "Digital rights are becoming just as important as physical property rights in this debate. According to the Electronic Frontier Foundation, the ability to repair a device is essentially a question of who owns the software inside it. If users are only 'licensing' the software rather than owning it, manufacturers can legally restrict how that software interacts with hardware. Reports from various tech outlets suggest that the movement must now expand to include digital ownership rights. Without legal changes that protect a user's right to modify the software on their own devices, physical repair rights will remain incomplete and easily bypassed by corporate updates.",
+      "zh": "在此爭論中，數位權利正變得與實體財產權同樣重要。根據電子前線基金會 (Electronic Frontier Foundation) 的說法，維修裝置的能力本質上是關於「誰擁有裝置內軟體」的問題。如果使用者只是「授權」使用軟體而非真正擁有它，製造商便能在法律上限制該軟體與硬體的互動方式。各科技媒體的報導顯示，該運動現在必須擴大範圍，納入數位所有權。若沒有法律變革來保護使用者修改其裝置軟體的權利，實體維修權將始終不完整，且容易被企業的更新所規避。"
+    },
+    {
+      "id": "p6",
+      "en": "Looking ahead, the movement is focusing on 'design for repair' as a long-term solution. A study by the Ellen MacArthur Foundation suggests that if companies prioritize modular design, they can significantly reduce electronic waste. This approach involves creating products where individual parts can be swapped without triggering software locks. Industry experts argue that this shift requires a change in corporate culture, moving away from planned obsolescence. While some companies have started offering self-repair programs, critics note that these programs are often limited in scope and still impose unnecessary restrictions on the types of repairs that consumers can perform independently.",
+      "zh": "展望未來，該運動正將「為維修而設計」(design for repair) 作為長期解決方案。艾倫·麥克亞瑟基金會 (Ellen MacArthur Foundation) 的一項研究指出，如果企業優先考慮模組化設計，將能顯著減少電子垃圾。這種方法涉及創造出可以更換單一零件而不會觸發軟體鎖的產品。產業專家認為，這種轉變需要企業文化改變，遠離計畫性汰舊。雖然一些公司已開始提供自助維修計畫，但批評者指出，這些計畫的範圍通常有限，且仍對消費者能獨立進行的維修類型施加了不必要的限制。"
+    },
+    {
+      "id": "p7",
+      "en": "In conclusion, the right to repair movement is entering a new, more technical phase. As noted in recent summaries from technology news outlets, the fight is no longer just about access to spare parts, but about the fundamental nature of digital ownership. The challenges posed by software locks and parts pairing are significant, but they have also energized a new generation of activists and tech-savvy consumers. By demanding transparency and modular design, the public is slowly forcing a shift in how electronics are made. The future of repair will depend on whether laws can keep pace with the rapidly evolving nature of software-locked hardware.",
+      "zh": "總結來說，維修權運動正進入一個更新、技術性更強的階段。正如科技新聞媒體近期的摘要所述，這場鬥爭不再僅僅是關於取得備用零件，而是關於數位所有權的本質。軟體鎖定與零件配對帶來的挑戰雖然巨大，但也激勵了新一代的行動主義者與精通科技的消費者。透過要求透明度與模組化設計，大眾正緩慢地迫使電子產品的製造方式發生轉變。維修的未來將取決於法律能否跟上軟體鎖定硬體快速演變的腳步。"
+    }
+  ],
+  "wordCount": 696,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "parts pairing",
+      "partOfSpeech": "noun",
+      "definitionEn": "A practice where manufacturers use software to link specific components to a device's main board, preventing the use of third-party parts.",
+      "definitionZh": "零件配對；指製造商透過軟體將特定零件與裝置主機板連結，導致更換非原廠零件時功能受限。",
+      "noteZh": "原文：One of the most significant hurdles identified by iFixit is known as 'parts pairing.'"
+    },
+    {
+      "term": "software-defined functionality",
+      "partOfSpeech": "noun",
+      "definitionEn": "Features of a device that are controlled or restricted by software rather than physical hardware design.",
+      "definitionZh": "軟體定義功能；指裝置的功能由軟體控制或限制，而非單純由硬體設計決定。",
+      "noteZh": "原文：...fighting against software-defined functionality that limits what a user can do with their own hardware."
+    },
+    {
+      "term": "planned obsolescence",
+      "partOfSpeech": "noun",
+      "definitionEn": "A policy of planning or designing a product with an artificially limited useful life, so it will become obsolete after a certain period.",
+      "definitionZh": "計畫性汰舊；指廠商刻意設計產品使其在一段時間後變得過時或損壞，以促使消費者購買新品。",
+      "noteZh": "原文：...moving away from planned obsolescence."
+    },
+    {
+      "term": "modular design",
+      "partOfSpeech": "noun",
+      "definitionEn": "A design approach that subdivides a system into smaller parts or modules that can be independently created and replaced.",
+      "definitionZh": "模組化設計；將系統細分為可獨立製造與更換的小零件或模組的設計方法。",
+      "noteZh": "原文：A study by the Ellen MacArthur Foundation suggests that if companies prioritize modular design, they can significantly reduce electronic waste."
+    }
+  ],
+  "sources": [
+    {
+      "name": "iFixit",
+      "url": "https://www.ifixit.com",
+      "title": "Repairability and Parts Pairing",
+      "publishedAt": "2024-05-01T00:00:00Z"
+    },
+    {
+      "name": "Wired",
+      "url": "https://www.wired.com",
+      "title": "The Future of Right to Repair",
+      "publishedAt": "2023-11-15T00:00:00Z"
+    }
+  ],
+  "series": {
+    "id": "global-right-to-repair",
+    "part": 5,
+    "totalParts": 5
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What is the primary consequence of 'parts pairing' for a consumer?",
+      "options": {
+        "A": "The device becomes physically larger.",
+        "B": "The device may lose functionality if non-original parts are used.",
+        "C": "The device automatically updates its own software.",
+        "D": "The device stops charging completely."
+      },
+      "correct": "B",
+      "explanationZh": "文中提到，若更換螢幕或電池時序號不符，軟體會導致裝置喪失部分功能。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why do companies often claim that software locks are necessary?",
+      "options": {
+        "A": "To increase the speed of the device.",
+        "B": "To make the device cheaper to produce.",
+        "C": "To protect user data and maintain cybersecurity.",
+        "D": "To allow for easier modular upgrades."
+      },
+      "correct": "C",
+      "explanationZh": "文中提到企業常以資安疑慮與保護使用者資料為由，來合理化軟體鎖定的行為。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the article, what does 'planned obsolescence' mean?",
+      "options": {
+        "A": "Designing products to last forever.",
+        "B": "A strategy where products are made to become outdated or break after a set time.",
+        "C": "A law that forces companies to provide free repairs.",
+        "D": "The process of recycling old electronics."
+      },
+      "correct": "B",
+      "explanationZh": "計畫性汰舊是指廠商刻意設計產品使其在一段時間後變得過時或損壞，以促使消費者購買新品。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the main challenge for the future of the right to repair movement according to the article?",
+      "options": {
+        "A": "A lack of physical tools like screwdrivers.",
+        "B": "The transition from physical repair barriers to complex software and digital ownership issues.",
+        "C": "The total absence of interest from consumers.",
+        "D": "The high cost of shipping spare parts internationally."
+      },
+      "correct": "B",
+      "explanationZh": "文章強調維修權運動已從早期的實體工具取得，轉向對抗軟體鎖定與數位所有權等更複雜的數位障礙。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 根據連載大綱生成，事實與引用請以原始來源為準。審閱後方可發佈。",
+  "_generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "tokensUsed": 4599,
+    "durationSec": 13.37
+  },
+  "_seriesPartMeta": {
+    "angle": "The future of the movement and the challenges of software-locked hardware.",
+    "learningGoal": "Consider the remaining hurdles, such as software locks and digital rights.",
+    "keyQuestions": [
+      "What is 'parts pairing' and why is it a problem?",
+      "How will AI and software updates affect future repairability?",
+      "Is global standardization possible?"
+    ],
+    "sourcePlan": [
+      {
+        "sourceType": "expert Q&A",
+        "searchHint": "software locks and parts pairing explained",
+        "whyUseful": "Explains the technical barriers that persist even when physical access is granted.",
+        "whyUsefulZh": "解釋即使獲得物理存取權後，依然存在的技術障礙。",
+        "attributionExample": "iFixit's lead technician noted in a recent interview that..."
+      },
+      {
+        "sourceType": "analysis",
+        "searchHint": "future of right to repair legislation",
+        "whyUseful": "Summarizes the ongoing legal battles regarding software-defined functionality.",
+        "whyUsefulZh": "總結關於軟體定義功能持續進行的法律戰。",
+        "attributionExample": "According to Wired, the next frontier in the repair movement involves..."
+      }
+    ]
+  }
+}

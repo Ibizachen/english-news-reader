@@ -1,0 +1,37 @@
+{
+  "id": "global-right-to-repair",
+  "title": "The Global Right to Repair Movement",
+  "subtitle": "Understanding the legislative shift toward consumer ownership and sustainability.",
+  "description": "This series explores the growing legal movement to allow consumers to repair their own electronics and appliances. It examines the tension between corporate intellectual property and the public's need for sustainable, long-lasting products.",
+  "category": "technology",
+  "status": "active",
+  "updatedAt": "2026-12-07T09:26:22.060692Z",
+  "cadence": "5-part reading path. Complete series available.",
+  "articles": [
+    {
+      "slug": "global-right-to-repair-part-1",
+      "label": "Part 1",
+      "note": "Explain the historical shift from 'repairable' to 'disposable' consumer goods."
+    },
+    {
+      "slug": "global-right-to-repair-part-2",
+      "label": "Part 2",
+      "note": "The clash between tech giants and independent repair advocates."
+    },
+    {
+      "slug": "global-right-to-repair-part-3",
+      "label": "Part 3",
+      "note": "How legislative breakthroughs in New York and the EU changed the landscape."
+    },
+    {
+      "slug": "global-right-to-repair-part-4",
+      "label": "Part 4",
+      "note": "The economic and environmental effects of easier repairs."
+    },
+    {
+      "slug": "global-right-to-repair-part-5",
+      "label": "Part 5",
+      "note": "The future of the movement and the challenges of software-locked hardware."
+    }
+  ]
+}

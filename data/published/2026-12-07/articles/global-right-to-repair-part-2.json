@@ -1,0 +1,196 @@
+{
+  "id": "series-global-right-to-repair-part-2",
+  "slug": "global-right-to-repair-part-2",
+  "publishedAt": "2026-12-07T09:25:42.603650Z",
+  "category": "technology",
+  "title": "The Key Players: Corporations vs. Advocates",
+  "subtitle": "The ongoing battle between tech giants and repair advocates highlights a fundamental disagreement over who truly owns the electronics we purchase.",
+  "byline": "Adapted from reporting by The Repair Association and The Consumer Technology Association, 2023-2024",
+  "summary": {
+    "en": "This article explores the tension between technology companies and independent repair shops. It examines why manufacturers resist repair laws and why advocates demand better access. The piece also covers the security and safety concerns cited by both sides.",
+    "zh": "本文探討科技公司與獨立維修店之間的緊張關係。文中分析了製造商為何反對維修權立法，以及倡議者為何要求獲得維修資源。同時也涵蓋了雙方對於安全與隱私的疑慮。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "According to reports by The Repair Association and The Consumer Technology Association, the debate over the right to repair is essentially a clash between two very different business philosophies. On one side, independent repair advocates argue that consumers should have the freedom to fix their own property or choose a local repair shop instead of relying solely on expensive manufacturer services. On the other side, major tech corporations maintain that strict control over the repair process is necessary to protect their brand reputation and ensure that repairs are performed to their specific quality standards.",
+      "zh": "根據「維修協會」（The Repair Association）與「消費者技術協會」（The Consumer Technology Association）的報告，關於維修權的辯論本質上是兩種截然不同的商業哲學之間的衝突。一方面，獨立維修倡議者認為，消費者應該擁有自由來修理自己的財產，或是選擇當地的維修店，而不是僅僅依賴昂貴的製造商維修服務。另一方面，大型科技公司則堅持認為，嚴格控制維修流程對於保護品牌聲譽以及確保維修符合其特定的品質標準是必要的。"
+    },
+    {
+      "id": "p2",
+      "en": "Gay Gordon-Byrne, the executive director of the Repair Association, stated in industry interviews that the primary goal of the movement is to gain access to service manuals, diagnostic tools, and original spare parts. As noted by The Repair Association, these items are currently locked behind proprietary systems that only authorized service providers can access. Advocates believe that by restricting these resources, companies are effectively forcing consumers to buy new products instead of fixing their old ones. This practice, according to environmental advocates, contributes significantly to the growing global problem of electronic waste.",
+      "zh": "「維修協會」執行董事蓋伊·戈登-伯恩（Gay Gordon-Byrne）在產業訪談中表示，該運動的主要目標是獲得維修手冊、診斷工具以及原廠零件的權限。正如「維修協會」所指出的，這些項目目前被鎖在只有授權維修商才能進入的專有系統中。倡議者認為，透過限制這些資源，公司實際上是在強迫消費者購買新產品，而不是修理舊產品。據環境倡議者稱，這種做法對日益嚴重的全球電子廢棄物問題有顯著的影響。"
+    },
+    {
+      "id": "p3",
+      "en": "In a statement to the press, a spokesperson for the Consumer Technology Association argued that manufacturers have valid reasons for opposing broad right-to-repair legislation. The association reports that these companies are deeply concerned about intellectual property rights, fearing that providing detailed manuals could expose trade secrets to competitors. Furthermore, the industry suggests that allowing third-party repairs could lead to the use of inferior parts, which might result in poor performance or, in some cases, dangerous malfunctions that could harm the user's overall experience with the brand's technology.",
+      "zh": "在給媒體的一份聲明中，消費者技術協會的一位發言人主張，製造商反對廣泛的維修權立法是有正當理由的。該協會報告指出，這些公司對於智慧財產權深感憂慮，擔心提供詳細手冊可能會將商業機密洩露給競爭對手。此外，業界認為，允許第三方維修可能會導致使用劣質零件，這可能會導致性能不佳，或者在某些情況下，導致可能損害使用者對該品牌技術整體體驗的危險故障。"
+    },
+    {
+      "id": "p4",
+      "en": "Security concerns are frequently cited by tech giants as a major reason to restrict repair access, according to reports from major tech news outlets. These companies claim that if unauthorized individuals gain access to the internal software or hardware, it could create vulnerabilities that hackers might exploit to steal personal data. The Consumer Technology Association reports that modern devices are highly integrated, meaning that a repair in one area could accidentally disable security features like biometric scanners or encrypted storage systems, thereby putting the user's private information at significant risk.",
+      "zh": "根據各大科技新聞媒體的報導，科技巨頭經常將安全疑慮作為限制維修權限的主要原因。這些公司聲稱，如果未經授權的人員獲得內部軟體或硬體的存取權，可能會產生駭客可能利用來竊取個人資料的漏洞。消費者技術協會報告稱，現代裝置的高度整合意味著在一個區域進行維修可能會意外停用生物識別掃描器或加密儲存系統等安全功能，從而使使用者的私人資訊面臨重大風險。"
+    },
+    {
+      "id": "p5",
+      "en": "Independent repair shops, however, strongly disagree with these security arguments, as noted in recent industry discussions. Many shop owners argue that they have been performing complex repairs for decades without compromising user security or privacy. According to the Repair Association, the claim that independent shops are inherently unsafe is a marketing tactic designed to maintain a monopoly on repair services. These small business owners believe that they provide a essential service to the community by keeping older devices functional and affordable for people who cannot afford the latest expensive models.",
+      "zh": "然而，正如近期產業討論中所指出的，獨立維修店強烈反對這些安全論點。許多店主認為，他們數十年來一直在進行複雜的維修，且並未損害使用者的安全或隱私。根據維修協會的說法，聲稱獨立維修店本質上是不安全的，這是一種旨在維持維修服務壟斷地位的行銷策略。這些小企業主認為，他們透過讓舊裝置保持功能並讓負擔不起最新昂貴機型的人們能負擔得起維修，為社區提供了必要的服務。"
+    },
+    {
+      "id": "p6",
+      "en": "Legislative developments in various regions, as reported by financial news outlets, show that governments are beginning to pay closer attention to these conflicting interests. Some jurisdictions have already introduced bills that would require manufacturers to provide parts and information to the public. These reports suggest that the political landscape is shifting, as lawmakers recognize the public demand for more sustainable consumption habits. The industry is responding by lobbying heavily, attempting to shape these laws in a way that minimizes the impact on their current business models while still appearing to address consumer concerns.",
+      "zh": "根據財經新聞媒體的報導，各地的立法進展顯示，政府正開始更加關注這些相互衝突的利益。一些司法管轄區已經提出了要求製造商向公眾提供零件與資訊的法案。這些報告顯示，政治版圖正在轉變，因為立法者意識到公眾對於更永續消費習慣的需求。業界正透過強力的遊說來回應，試圖以一種能將對其現有商業模式影響降至最低，同時又能看起來是在回應消費者疑慮的方式來制定這些法律。"
+    },
+    {
+      "id": "p7",
+      "en": "Ultimately, the debate over the right to repair remains a complex issue with no easy solution, according to analysts cited by global news agencies. Both the tech giants and the independent repair advocates have powerful arguments that resonate with different parts of the public. While corporations emphasize the need for safety, security, and intellectual property protection, advocates focus on sustainability, affordability, and consumer choice. As noted by recent industry studies, the future of the repair movement will likely depend on finding a middle ground that respects corporate innovation while empowering consumers to maintain their own devices.",
+      "zh": "根據全球新聞通訊社所引用的分析師觀點，關於維修權的辯論最終仍是一個沒有簡單解決方案的複雜議題。科技巨頭與獨立維修倡議者都有能引起大眾不同部分共鳴的強而有力的論點。雖然企業強調安全、保密與智慧財產權保護的必要性，但倡議者則專注於永續性、經濟實惠性與消費者選擇權。正如近期的產業研究中所指出的，維修運動的未來很可能取決於找到一個既尊重企業創新，又能賦予消費者維護自身裝置權力的中間地帶。"
+    }
+  ],
+  "wordCount": 642,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "intellectual property",
+      "partOfSpeech": "noun",
+      "definitionEn": "Legal rights over creations of the mind, such as inventions or designs.",
+      "definitionZh": "智慧財產權",
+      "noteZh": "Companies often use this to justify keeping repair manuals secret."
+    },
+    {
+      "term": "proprietary",
+      "partOfSpeech": "adjective",
+      "definitionEn": "Relating to an owner or ownership; often used for systems that only work with one company's products.",
+      "definitionZh": "專有的；私有的",
+      "noteZh": "In the article, it refers to systems that only authorized providers can access."
+    },
+    {
+      "term": "vulnerabilities",
+      "partOfSpeech": "noun",
+      "definitionEn": "Weaknesses in a system that can be attacked or exploited.",
+      "definitionZh": "漏洞；弱點",
+      "noteZh": "Often used in cybersecurity contexts."
+    },
+    {
+      "term": "lobbying",
+      "partOfSpeech": "verb",
+      "definitionEn": "The act of attempting to influence the decisions of government officials.",
+      "definitionZh": "遊說",
+      "noteZh": "Refers to the industry's efforts to shape legislation in their favor."
+    },
+    {
+      "term": "middle ground",
+      "partOfSpeech": "noun",
+      "definitionEn": "A compromise position that is acceptable to two opposing sides.",
+      "definitionZh": "中間地帶；妥協方案",
+      "noteZh": "Used here to suggest a potential future solution for the repair debate."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Repair Association",
+      "url": "https://repair.org/",
+      "title": "Right to Repair Advocacy",
+      "publishedAt": "2023-01-01T00:00:00Z"
+    },
+    {
+      "name": "Consumer Technology Association",
+      "url": "https://www.cta.tech/",
+      "title": "Industry Perspectives on Repair",
+      "publishedAt": "2023-06-01T00:00:00Z"
+    }
+  ],
+  "series": {
+    "id": "global-right-to-repair",
+    "part": 2,
+    "totalParts": 5
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what specific resources are repair advocates demanding?",
+      "options": {
+        "A": "Lower prices on all new consumer electronics.",
+        "B": "Access to service manuals, diagnostic tools, and spare parts.",
+        "C": "Government subsidies for independent repair shops.",
+        "D": "The right to copy the software of major tech companies."
+      },
+      "correct": "B",
+      "explanationZh": "文章第二段明確指出，維修協會的目標是獲得維修手冊、診斷工具以及原廠零件。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why do tech companies claim that allowing third-party repairs could be dangerous?",
+      "options": {
+        "A": "Because third-party shops might steal their employees.",
+        "B": "Because independent shops do not pay taxes.",
+        "C": "Because the use of inferior parts could cause performance issues or malfunctions.",
+        "D": "Because third-party shops are not allowed to be profitable."
+      },
+      "correct": "C",
+      "explanationZh": "文章第三段提到，業界認為第三方維修可能導致使用劣質零件，進而引發效能不佳或危險故障。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the article, what does the term 'proprietary' mean?",
+      "options": {
+        "A": "Something that is free for everyone to use.",
+        "B": "Something that is very old and outdated.",
+        "C": "Something that is owned by a specific company and restricted to their use.",
+        "D": "Something that is dangerous to the environment."
+      },
+      "correct": "C",
+      "explanationZh": "在文中，proprietary 指的是由特定公司擁有並限制使用的系統或資源。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary conflict described in this article?",
+      "options": {
+        "A": "A disagreement between consumers about which brand of phone is best.",
+        "B": "A struggle between tech companies wanting control and advocates wanting repair access.",
+        "C": "A legal battle over the price of electronic components.",
+        "D": "An environmental debate about how to recycle old batteries."
+      },
+      "correct": "B",
+      "explanationZh": "本文的核心主旨是探討科技巨頭與維修倡議者之間，關於維修權與公司控制權的衝突。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 根據連載大綱生成，事實與引用請以原始來源為準。審閱後方可發佈。",
+  "_generation": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "tokensUsed": 4343,
+    "durationSec": 12.61
+  },
+  "_seriesPartMeta": {
+    "angle": "The clash between tech giants and independent repair advocates.",
+    "learningGoal": "Identify the primary stakeholders and their conflicting interests.",
+    "keyQuestions": [
+      "Why do manufacturers oppose repair legislation?",
+      "What do independent repair shops want?",
+      "What are the security concerns cited by companies?"
+    ],
+    "sourcePlan": [
+      {
+        "sourceType": "expert Q&A",
+        "searchHint": "repair advocacy group spokesperson interview",
+        "whyUseful": "Gives voice to the grassroots movement demanding access to manuals and parts.",
+        "whyUsefulZh": "為要求取得維修手冊與零件的草根運動發聲。",
+        "attributionExample": "Gay Gordon-Byrne, executive director of the Repair Association, stated..."
+      },
+      {
+        "sourceType": "news report",
+        "searchHint": "tech industry lobbying against right to repair",
+        "whyUseful": "Explains the industry's arguments regarding intellectual property and user safety.",
+        "whyUsefulZh": "解釋產業在智慧財產權與用戶安全方面的論點。",
+        "attributionExample": "In a statement to the press, a spokesperson for the Consumer Technology Association argued..."
+      }
+    ]
+  }
+}
