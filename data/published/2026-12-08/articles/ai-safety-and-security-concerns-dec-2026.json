@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-08-ai-safety-and-security-concerns",
+  "slug": "ai-safety-and-security-concerns-dec-2026",
+  "publishedAt": "2026-12-08T22:13:55.851296Z",
+  "category": "technology",
+  "title": "Microsoft Warns Humanity is Losing Control of AI",
+  "subtitle": "The tech giant calls for urgent government action to prevent catastrophic risks by 2027.",
+  "summary": {
+    "en": "Microsoft President Brad Smith has issued a serious warning about the dangers of artificial intelligence. He claims that humanity is losing control over the technology as it becomes more powerful. The company is now calling for new, legally binding rules to manage AI safety. These concerns include risks to essential services like electricity and water supplies. Despite these warnings, international progress remains slow due to global competition.",
+    "zh": "微軟總裁布萊德·史密斯針對人工智慧的危險發出了嚴正警告。他聲稱，隨著這項技術變得愈發強大，人類正逐漸失去對其控制。該公司目前呼籲制定新的法律約束規則來管理人工智慧安全。這些擔憂包括電力與供水等基礎服務面臨的風險。儘管有這些警告，但由於全球競爭，國際間的進展依然緩慢。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Artificial intelligence (AI) is developing at a speed that is starting to worry even the people who build it. Microsoft President Brad Smith recently shared a stark warning, stating that humanity has lost control over the AI systems it has created. According to BBC News, Smith believes the world is living on \"borrowed time\" and that without urgent action, AI could cause major problems as early as 2027. These potential dangers include cyber-attacks on city water supplies, the theft of money from banks, or the loss of power across entire electricity grids.",
+      "zh": "人工智慧（AI）的發展速度已開始讓開發者感到擔憂。微軟（Microsoft）總裁布萊德·史密斯（Brad Smith）近期發出嚴正警告，指出人類已逐漸失去對自身所創造人工智慧系統的控制。根據英國廣播公司新聞網（BBC News）報導，史密斯認為世界正處於「借來的時間」中，若不採取緊急行動，人工智慧最快可能在二〇二七年引發重大問題。這些潛在威脅包括針對城市供水系統的網路攻擊、銀行存款遭竊，或是導致整個電網癱瘓。"
+    },
+    {
+      "id": "p2",
+      "en": "This is not the first time experts have raised concerns about the rapid growth of technology. As reported by The Verge, cyber-attacks have essentially doubled in the last six months. Hacks that were once only possible for powerful nations are now being carried out by individuals. These attacks threaten the encryption—the digital security codes that protect our online bank accounts and private data. Smith noted that IT teams in universities and public services are becoming exhausted as they try to keep up with these new threats.",
+      "zh": "這並非專家首次對科技的快速成長提出疑慮。據科技新聞網站「邊緣」（The Verge）報導，網路攻擊在過去六個月內幾乎翻倍。過去僅有強大國家才有能力執行的駭客攻擊，如今已能由個人發動。這些攻擊威脅到加密技術，也就是保護我們網路銀行帳戶與私人資料的數位安全碼。史密斯指出，大學與公共服務部門的資訊科技團隊在應對這些新威脅時，已感到精疲力竭。"
+    },
+    {
+      "id": "p3",
+      "en": "Microsoft has proposed a five-step plan to help manage these risks. The company suggests that governments should place legal limits on the most dangerous AI capabilities and require \"real evaluation\" of advanced models. Another key idea is to adopt \"know your customer\" (KYC) standards for cloud service providers. This would mean companies must identify who is using their powerful computing systems to prevent misuse. Smith also suggested that some of the most dangerous development steps should be handled by government agencies, similar to how nuclear technology was managed in the past.",
+      "zh": "微軟提出了一項五步驟計畫以協助管理這些風險。該公司建議政府應對最危險的人工智慧功能設定法律限制，並要求對先進模型進行「實質評估」。另一項關鍵構想是針對雲端服務供應商採用「認識你的客戶」（KYC）標準。這意味著企業必須確認是誰在使用其強大的運算系統，以防止遭到濫用。史密斯也建議，部分最危險的開發階段應由政府機構主導，類似於過去管理核能技術的方式。"
+    },
+    {
+      "id": "p4",
+      "en": "However, putting these rules into practice is difficult. While industry leaders have met with officials at places like Buckingham Palace to agree on safety principles, international progress is slow. A major challenge is the competition between the world’s two AI superpowers, the United States and China. According to BBC News, US President Donald Trump has been hesitant to support strict regulation, arguing that the US must stay ahead of China in the AI race. Smith disagreed with this view, stating that the race has no clear finish line and is currently being run without any rules at all.",
+      "zh": "然而，將這些規則付諸實踐相當困難。儘管業界領袖已與白金漢宮（Buckingham Palace）等地的官員會面並同意安全原則，但國際間的進展依然緩慢。一項主要挑戰在於全球兩大人工智慧超級強權——美國與中國之間的競爭。根據英國廣播公司新聞網報導，美國總統川普（Donald Trump）對於支持嚴格監管持保留態度，主張美國必須在人工智慧競賽中保持領先中國。史密斯則不同意此觀點，表示這場競賽沒有明確的終點線，且目前是在完全沒有規則的情況下進行。"
+    },
+    {
+      "id": "p5",
+      "en": "Critics often argue that big tech companies only support regulation to protect their own market power and stop smaller competitors from growing. Smith dismissed these claims, telling The Verge that Microsoft is focused on building long-term economic value rather than \"getting rich quick.\" He argued that the industry needs an external force—like government law—to slow down development because companies are currently locked in a heated competition that makes them ignore safety for the sake of speed.",
+      "zh": "批評者常認為，大型科技公司支持監管只是為了保護自身的市場影響力，並阻止小型競爭對手成長。史密斯駁斥了這些說法，並告訴「邊緣」網站，微軟專注於建立長期的經濟價值，而非「快速致富」。他主張，業界需要一股外部力量（例如政府法律）來放慢開發速度，因為企業目前陷入激烈的競爭，導致它們為了追求速度而忽視安全。"
+    },
+    {
+      "id": "p6",
+      "en": "Looking ahead, the pressure for new laws is expected to increase as the balance of power in the US Congress shifts. Microsoft is hopeful that the new Congress will take bolder, legally binding action. Prime Minister Andy Burnham has also stated that he plans to use the UK’s presidency of the G20 in 2027 to push for new international rules. The fundamental question, as Smith told BBC News, is whether the world will wait for a truly catastrophic accident to happen before acting, or if leaders will choose to set safety rules now.",
+      "zh": "展望未來，隨著美國國會權力平衡的轉變，制定新法的壓力預計將會增加。微軟期望新一屆國會能採取更果斷、具法律約束力的行動。英國首相安迪·伯納姆（Andy Burnham）也表示，他計畫利用二〇二七年英國擔任二十國集團（G20）輪值主席國的機會，推動新的國際規則。正如史密斯告訴英國廣播公司新聞網，根本問題在於世界是要等到發生真正的災難性事故後才採取行動，還是領袖們會選擇現在就制定安全規則。"
+    },
+    {
+      "id": "p7",
+      "en": "As AI models become more powerful, the challenge of controlling them grows. Experts are particularly worried about \"recursive self-improvement,\" a process where an AI system becomes capable of developing itself further without human help. With labs already creating systems for 2027 that are more powerful than those from 2026, the window for effective regulation is closing. For now, the debate continues between those who want to race ahead for national advantage and those who believe that safety must come before commercial success.",
+      "zh": "隨著人工智慧模型變得愈發強大，控制它們的挑戰也隨之增加。專家特別擔心「遞迴自我改進」，這是一個讓人工智慧系統在沒有人類協助下，具備進一步自我開發能力的過程。由於實驗室已經在開發比二〇二六年更強大的二〇二七年系統，有效監管的時機窗口正在關閉。目前，在追求國家優勢與認為安全必須優先於商業成功的人士之間，爭論仍在持續。"
+    }
+  ],
+  "wordCount": 684,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "borrowed time",
+      "definitionEn": "A situation where something is expected to end or fail soon, but is continuing for a short period longer than expected.",
+      "definitionZh": "苟延殘喘；借來的時間（指某事即將結束或出問題，只是暫時還在維持）。",
+      "partOfSpeech": "idiom",
+      "noteZh": "此片語常用於形容處境危險，時間所剩無幾。文中：Smith believes the world is living on \"borrowed time\" and that without urgent action, AI could cause major problems as early as 2027."
+    },
+    {
+      "term": "keep up with",
+      "definitionEn": "To move or progress at the same speed as someone or something else.",
+      "definitionZh": "跟上；趕上（進度或變化）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "這裡指資訊安全團隊難以應對不斷增加的威脅。文中：Smith noted that IT teams in universities and public services are becoming exhausted as they try to keep up with these new threats."
+    },
+    {
+      "term": "locked in",
+      "definitionEn": "To be trapped or unable to escape from a specific situation or state.",
+      "definitionZh": "陷入；受困於（某種狀態或競爭中）。",
+      "partOfSpeech": "phrasal verb (passive)",
+      "noteZh": "這裡形容企業被困在激烈的競爭中無法脫身。文中：companies are currently locked in a heated competition that makes them ignore safety for the sake of speed."
+    },
+    {
+      "term": "window",
+      "definitionEn": "A limited period of time during which an opportunity exists.",
+      "definitionZh": "（機會的）空檔；時機；時間窗口。",
+      "partOfSpeech": "noun (metaphorical)",
+      "noteZh": "常見作名詞（窗戶），這裡指採取行動的有限時間。文中：With labs already creating systems for 2027 that are more powerful than those from 2026, the window for effective regulation is closing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "publishedAt": "2026-12-08T17:47:05Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "publishedAt": "2026-12-08T18:21:20Z"
+    }
+  ],
+  "story": {
+    "id": "the-key-players-corporations-vs-advocates",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "global-right-to-repair-part-2",
+        "title": "The Key Players: Corporations vs. Advocates",
+        "publishedAt": "2026-12-07T09:25:42.603650Z",
+        "category": "technology",
+        "summaryEn": "This article explores the tension between technology companies and independent repair shops. It examines why manufacturers resist repair laws and why advocates demand better access. The piece also covers the security and safety concerns cited by both sides."
+      },
+      {
+        "slug": "ai-integration-and-security-risks-dec-2026",
+        "title": "The Growing Debate Over AI: Security Risks and Government Rules",
+        "publishedAt": "2026-12-07T22:13:53.970761Z",
+        "category": "technology",
+        "summaryEn": "Artificial intelligence is changing how we secure data and create laws. Major tech companies are working together to make AI agents more compatible with each other. Meanwhile, the US government is seeking closer control over AI firms to prevent security threats. Lawmakers are also debating if AI should be allowed to help write government legislation. These developments highlight the balance between using new technology and keeping human judgment in control."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what specific action does Microsoft suggest for cloud service providers to help manage AI risks?",
+      "options": {
+        "A": "They should stop all development of AI models until 2027.",
+        "B": "They must implement 'know your customer' standards to identify users.",
+        "C": "They should hand over all their computing systems to government agencies.",
+        "D": "They must provide free access to their models for university researchers."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案是 B。文章第三段明確提到，Microsoft 建議雲端服務供應商採用「know your customer」(KYC) 標準，目的是確認到底是誰在使用強大的運算系統，以防止濫用。選項 A 錯誤，因為文章並未要求全面停止開發；選項 C 錯誤，因為文中提到的是將「部分危險的開發步驟」交由政府處理，而非所有系統；選項 D 文中並未提及。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why does the author suggest that the competition between the US and China is a significant obstacle to AI regulation?",
+      "options": {
+        "A": "Because both nations have already agreed on a set of international safety laws.",
+        "B": "Because the US government believes that strict rules would hinder its competitive advantage.",
+        "C": "Because China has refused to meet with industry leaders at places like Buckingham Palace.",
+        "D": "Because both countries are currently working together to develop a global AI agency."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案是 B。根據第四段，美國總統認為美國必須在 AI 競賽中保持領先，因此對嚴格監管持保留態度，這顯示了國家間的競爭意識導致監管難以落實。選項 A 錯誤，文中提到國際進展緩慢且缺乏規則；選項 C 的內容文中並未提到；選項 D 與文意相反，兩國目前處於競賽狀態而非合作。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the phrase 'humanity has lost control over the AI systems it has created... the world is living on \"borrowed time\"', what does 'borrowed time' imply?",
+      "options": {
+        "A": "A period of time where success is achieved by using someone else's resources.",
+        "B": "A temporary extension of time before an inevitable negative event occurs.",
+        "C": "A situation where human progress is moving faster than expected.",
+        "D": "A period of financial stability gained through borrowing money."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案是 B。在文中，「borrowed time」意指在災難發生前的短暫緩衝期，暗示如果不採取行動，負面後果遲早會發生。選項 A 與原意不符；選項 C 雖然提到速度快，但這不是該片語的含義；選項 D 則是將該片語誤解為字面上的財務借貸，完全錯誤。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central argument of the article regarding the development of AI?",
+      "options": {
+        "A": "AI development is primarily a technical problem that can be solved by better coding.",
+        "B": "The benefits of AI in the banking and energy sectors outweigh the potential security risks.",
+        "C": "Big tech companies are the only ones capable of establishing effective safety regulations.",
+        "D": "Urgent international regulation is necessary to manage the risks posed by rapidly advancing AI."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案是 D。整篇文章的核心在於探討 AI 發展過快帶來的危險，以及專家與 Microsoft 呼籲政府介入、制定國際法規的急迫性。選項 A 忽略了監管的重要性；選項 B 與文章強調的風險觀點背道而馳；選項 C 錯誤，因為文中提到需要政府法律等外部力量來約束企業，而非僅靠企業自身。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
