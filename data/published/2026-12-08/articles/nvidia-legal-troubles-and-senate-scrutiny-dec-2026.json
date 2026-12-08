@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-08-nvidia-legal-troubles-and-senate-scrutiny",
+  "slug": "nvidia-legal-troubles-and-senate-scrutiny-dec-2026",
+  "publishedAt": "2026-12-08T07:39:51.716374Z",
+  "category": "politics",
+  "title": "Nvidia Legal Chief Challenges CEO’s Testimony Amid Senate Investigation",
+  "subtitle": "New documents reveal a split between Nvidia’s top lawyer and CEO Jensen Huang regarding security and personal conduct.",
+  "summary": {
+    "en": "Nvidia’s top lawyer, Tim Teter, recently testified before a U.S. Congressional committee regarding the company's business practices. Teter revealed he was unaware of CEO Jensen Huang’s personal relationship with an alleged Chinese spy until media reports surfaced. The testimony highlights potential security lapses, including Huang’s failure to follow company protocols during travel to China. These revelations follow earlier hearings where Huang admitted that Nvidia chips were being smuggled into China. Lawmakers are now examining whether these events compromised national security.",
+    "zh": "輝達最高法律顧問提特近期就公司商業行為向美國國會委員會作證。提特揭露在媒體報導浮出檯面之前，他並不知曉執行長黃仁勳與一名涉嫌為中國間諜的人士之間的私人關係。這份證詞凸顯了潛在的安全疏失，包括黃仁勳在前往中國出差時未遵守公司規範。這些揭露發生在黃仁勳先前承認輝達晶片遭走私至中國的聽證會之後。國會議員目前正檢視這些事件是否損害了國家安全。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Nvidia’s legal troubles have deepened following the release of new testimony from the company’s top lawyer, Tim Teter. Teter was questioned by a Congressional committee last week, just one day after Nvidia CEO Jensen Huang appeared before the same group. The newly published transcript shows that Teter’s statements often contradicted or weakened the explanations previously given by Huang, raising new questions about the company's internal security and its business dealings.",
+      "zh": "輝達（Nvidia）的法律困境在公司最高法律顧問提特（Tim Teter）的新證詞公開後進一步加深。提特於上週接受國會委員會質詢，時間點就在輝達執行長黃仁勳（Jensen Huang）出席同一場聽證會的一天之後。新發布的逐字稿顯示，提特的說法經常與黃仁勳先前的解釋相互矛盾或削弱其可信度，這引發了外界對於該公司內部安全與商業往來的新質疑。"
+    },
+    {
+      "id": "p2",
+      "en": "At the center of the controversy is a personal relationship between Jensen Huang and Alice Huang, an executive at a Singapore-based company called Megaspeed. Megaspeed was a major buyer of Nvidia’s advanced artificial intelligence chips. However, the company is now suspected of sending these chips into China, which violates strict United States export laws—rules that limit the sale of high-tech products to certain countries. Furthermore, Alice Huang is suspected of sharing intelligence with the Chinese government.",
+      "zh": "爭議的核心在於黃仁勳與一家名為「美佳速」（Megaspeed）的新加坡公司高階主管黃愛麗絲（Alice Huang）之間的私人關係。美佳速曾是輝達高階人工智慧晶片的主要買家。然而，該公司目前被懷疑將這些晶片轉運至中國，此舉違反了美國嚴格的出口法律——這些規定限制了高科技產品對特定國家的銷售。此外，黃愛麗絲亦被懷疑曾向中國政府洩露情報。"
+    },
+    {
+      "id": "p3",
+      "en": "According to BBC News, Teter told lawmakers that he had no knowledge of this relationship until it was reported by the media. When asked how he felt upon learning the news, Teter described the situation as \"not good.\" He explained that he first learned of the affair while driving to a meeting, noting that Nvidia had chosen not to comment to the press at the time because the leadership was caught off guard. This revelation stands in contrast to the image of a tightly controlled organization that the company often presents to the public.",
+      "zh": "根據英國廣播公司新聞網（BBC News）報導，提特向國會議員表示，在媒體報導此事之前，他對這段關係毫無所悉。當被問及得知消息後的感受時，提特形容當時的情況「不太妙」。他解釋稱，自己是在開車前往會議的途中首次得知此事，並指出輝達當時選擇不對媒體發表評論，是因為公司高層對此感到措手不及。這項揭露與該公司平時向大眾展現出的嚴密控管組織形象形成了鮮明對比。"
+    },
+    {
+      "id": "p4",
+      "en": "Beyond the personal relationship, the testimony highlighted concerns about how Nvidia handles sensitive technology. Teter explained that Nvidia has a \"basic\" security program for employees traveling to China. This program requires staff to use \"loaner\" devices—temporary laptops and phones provided by the company—rather than their personal electronics. This practice is intended to prevent hackers or foreign intelligence services from stealing private information or company secrets.",
+      "zh": "除了私人關係外，這份證詞也凸顯了外界對於輝達如何處理敏感技術的擔憂。提特解釋說，輝達針對前往中國出差的員工設有一套「基礎」安全計畫。該計畫要求員工使用公司提供的「借用」設備（即臨時筆記型電腦與手機），而非使用個人電子產品。此舉旨在防止駭客或外國情報機構竊取私人資訊或公司機密。"
+    },
+    {
+      "id": "p5",
+      "en": "However, Teter admitted that Jensen Huang did not follow these rules. During his own testimony, the CEO acknowledged that he brought his personal devices on trips to China. He even admitted to leaving these devices unmonitored while in the presence of Alice Huang. When asked if he was surprised by the CEO’s actions, Teter replied, \"Maybe a little.\" He added that, in his experience, regular Nvidia engineers are much more careful about security protocols than the CEO appeared to be.",
+      "zh": "然而，提特坦承黃仁勳並未遵守這些規定。在黃仁勳自己的證詞中，這位執行長承認他在前往中國出差時攜帶了個人設備，甚至承認在黃愛麗絲在場時，曾將這些設備置於無人看管的狀態。當被問及是否對執行長的行為感到驚訝時，提特回答：「或許有一點。」他補充說，根據他的經驗，輝達的一般工程師在遵守安全規範方面，比執行長看起來要謹慎得多。"
+    },
+    {
+      "id": "p6",
+      "en": "This development follows a series of difficult hearings for the tech giant. In early December 2026, Jensen Huang faced intense questioning from the U.S. Senate regarding the smuggling of Nvidia chips into China. During that hearing, Huang admitted that his products were reaching Chinese companies, a significant reversal from his previous claims that the company had full control over its supply chain. The Senate is now investigating whether Nvidia failed to perform proper checks on its customers, such as Megaspeed, before selling them billions of dollars worth of technology.",
+      "zh": "此一事態發展接續了這家科技巨頭近期一連串艱難的聽證會。二〇二六年十二月初，黃仁勳曾就輝達晶片被走私至中國一事，面臨美國參議院的嚴厲質詢。在該場聽證會上，黃仁勳承認其產品確實流入了中國企業手中，這與他先前聲稱公司完全掌控供應鏈的說法有顯著出入。參議院目前正在調查輝達在向美佳速等客戶銷售價值數十億美元的技術前，是否未盡到適當的審查責任。"
+    },
+    {
+      "id": "p7",
+      "en": "Lawmakers have expressed frustration over the company's vetting process. Teter claimed that Nvidia did not see any \"red flags\"—or warning signs of danger—when they first began working with Megaspeed. However, members of the committee have pointed out that Megaspeed may have been a shell company, which is a business that exists only on paper and is often used to hide the true owners or illegal activities. The fact that Nvidia’s legal team missed these potential issues has led to further scrutiny from the government.",
+      "zh": "國會議員對於該公司的審查流程表示不滿。提特聲稱，輝達在與美佳速剛開始合作時，並未發現任何「危險訊號」（即危險的警示跡象）。然而，委員會成員指出，美佳速可能是一家空殼公司，即僅存在於紙面上、常用於隱匿真實所有者或非法活動的商業實體。輝達法律團隊未能察覺這些潛在問題，導致該公司面臨政府更嚴格的審視。"
+    },
+    {
+      "id": "p8",
+      "en": "As the investigation continues, the gap between the CEO’s statements and the legal team’s testimony remains a major concern for regulators. The U.S. government is increasingly worried about how advanced AI chips could be used to improve military technology in China. For Nvidia, the challenge is no longer just about business competition; it is about proving to the government that it can keep its technology safe and follow the law. With the Congressional committee still reviewing the evidence, it is unclear what legal consequences the company or its leadership might face in the coming months.",
+      "zh": "隨著調查持續進行，執行長的說法與法律團隊證詞之間的落差，仍是監管機構的一大隱憂。美國政府日益擔憂先進人工智慧晶片可能被用於提升中國的軍事技術。對輝達而言，挑戰已不再僅是商業競爭，而是必須向政府證明其有能力確保技術安全並遵守法律。由於國會委員會仍在審閱證據，該公司或其領導層在未來幾個月內將面臨何種法律後果，目前尚不明朗。"
+    }
+  ],
+  "wordCount": 728,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "caught off guard",
+      "definitionEn": "To be surprised by something because you were not prepared for it.",
+      "definitionZh": "措手不及、感到驚訝。",
+      "partOfSpeech": "idiom",
+      "noteZh": "這是一個常見的慣用語，形容因為沒有準備而感到驚訝。文中：He explained that he first learned of the affair while driving to a meeting, noting that Nvidia had chosen not to comment to the press at the time because the leadership was caught off guard."
+    },
+    {
+      "term": "stands",
+      "definitionEn": "To be in a specific state or condition.",
+      "definitionZh": "處於（某種狀態或情況）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（攤位）或動詞（站立），這裡用來描述情況的對比。文中：This revelation stands in contrast to the image of a tightly controlled organization that the company often presents to the public."
+    },
+    {
+      "term": "shell company",
+      "definitionEn": "A company that exists only on paper and has no active business operations or significant assets.",
+      "definitionZh": "空殼公司。",
+      "partOfSpeech": "noun",
+      "noteZh": "這是一個商業術語，指名義上存在但無實際業務的公司。文中：However, members of the committee have pointed out that Megaspeed may have been a shell company, which is a business that exists only on paper and is often used to hide the true owners or illegal activities."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "publishedAt": "2026-12-08T01:09:29Z"
+    }
+  ],
+  "story": {
+    "id": "spain-faces-pivotal-right-wing-election",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "nvidia-ceo-senate-testimony-on-chip-smuggling-dec-2026",
+        "title": "Nvidia CEO Faces Tough Questions Over China Chip Smuggling",
+        "publishedAt": "2026-12-05T03:37:59.536519Z",
+        "category": "politics",
+        "summaryEn": "Nvidia CEO Jensen Huang recently appeared before the U.S. Senate to address concerns about his company's chips reaching China. During the hearing, Huang admitted that his products are being smuggled into the country, reversing his earlier claims. Senators questioned his leadership and potential security risks related to his business dealings. The CEO faced intense pressure regarding how his company manages its complex supply chain. Lawmakers remain unsatisfied with his explanations and continue to investigate the matter."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the testimony, what specific security protocol did Jensen Huang fail to follow during his travels to China?",
+      "options": {
+        "A": "He failed to inform the legal team about his meetings with Alice Huang.",
+        "B": "He used his personal electronic devices instead of company-provided loaner devices.",
+        "C": "He did not report the loss of his company laptop to the security department.",
+        "D": "He allowed unauthorized personnel to access the company's internal servers."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第四段與第五段，Teter 指出 Nvidia 要求員工前往中國時必須使用公司提供的「借用設備」（loaner devices）以防資訊外洩，而第五段明確提到 Jensen Huang 承認他在前往中國時攜帶了個人設備，違反了此規定。選項 A 雖然是事實，但不是關於「設備安全協議」的細節；選項 C 與 D 文中並未提及。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the relationship between Nvidia's leadership and its legal team based on the provided text?",
+      "options": {
+        "A": "The legal team and the CEO work in perfect harmony to handle government regulations.",
+        "B": "The legal team is actively trying to remove the CEO from his position.",
+        "C": "There is a significant lack of communication and consistency between the CEO and his legal counsel.",
+        "D": "The legal team was fully aware of the CEO's personal relationship with the executive at Megaspeed."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章第一段提到 Teter 的證詞與 Huang 的說法相互矛盾，第三段提到 Teter 對於 CEO 的關係毫不知情，且第五段顯示 Teter 對 CEO 不遵守安全規範感到驚訝。綜合這些資訊，可以推論出公司的領導層與法務團隊之間存在溝通落差，且說法不一致。選項 A 與事實相反；選項 B 文中未提及；選項 D 與第三段內容直接矛盾。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the seventh paragraph, what is the best meaning of the term 'red flags' as used in the context of Nvidia's vetting process?",
+      "options": {
+        "A": "Physical warning signs placed on company products.",
+        "B": "Indicators of potential danger or suspicious activity.",
+        "C": "Official documents required for international trade.",
+        "D": "Specific types of software used to track shipments."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。在文中，Teter 表示 Nvidia 在與 Megaspeed 合作時沒有看到任何「red flags」，意指沒有察覺到任何警訊或可疑之處。這是一個慣用語，用來形容潛在的危險或問題。選項 A 是字面上的誤解；選項 C 與 D 與文中描述的「審核過程中的警示」無關。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of the article regarding Nvidia's current situation?",
+      "options": {
+        "A": "Nvidia is successfully expanding its market share in China despite legal challenges.",
+        "B": "The company's internal security protocols are considered the gold standard in the tech industry.",
+        "C": "Nvidia faces growing government scrutiny due to inconsistent leadership statements and potential security failures.",
+        "D": "The CEO's personal relationship with an executive is the only reason for the government investigation."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。全文主要探討 Nvidia 因高層證詞矛盾、未落實安全規範以及晶片出口合規性問題，導致美國政府對其進行調查。這涵蓋了文章的核心衝突。選項 A 與文章強調的法律困境不符；選項 B 與文中提到的安全漏洞矛盾；選項 D 過於狹隘，因為調查還涉及供應鏈控制與審核流程等問題。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
