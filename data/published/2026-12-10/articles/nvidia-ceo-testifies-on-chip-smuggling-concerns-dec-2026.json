@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-10-nvidia-ceo-testifies-on-chip-smuggling-concerns",
+  "slug": "nvidia-ceo-testifies-on-chip-smuggling-concerns-dec-2026",
+  "publishedAt": "2026-12-10T22:14:02.691728Z",
+  "category": "economics",
+  "title": "Nvidia CEO Announces Major Changes to Prevent Chip Smuggling",
+  "subtitle": "Jensen Huang pledges new security measures following concerns over technology reaching China",
+  "summary": {
+    "en": "Nvidia CEO Jensen Huang has announced a major shift in how the company sells its artificial intelligence chips overseas. The company plans to retain ownership of its computer systems to better monitor where they are used. This change follows reports that Nvidia chips were smuggled into China, violating U.S. export controls. Huang also apologized to lawmakers for personal conduct that raised security concerns. The move aims to protect national security and prevent unauthorized access to advanced technology.",
+    "zh": "輝達執行長黃仁勳宣布，該公司將大幅調整海外人工智慧晶片的銷售模式。輝達計畫保留電腦系統的所有權，以便更有效地監控其使用地點。此舉是在有報導指出輝達晶片遭走私至中國、違反美國出口管制規定後所做出的調整。黃仁勳也針對引發安全疑慮的個人行為向立法者致歉。此舉旨在維護國家安全，並防止先進技術遭到未經授權的使用。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Nvidia CEO Jensen Huang has announced a significant change to the company’s business model in an effort to stop its advanced artificial intelligence chips from being smuggled into China. During a closed-door hearing with the U.S. House Intelligence Committee, Huang explained that Nvidia will no longer simply sell chips to regional cloud providers. Instead, the company will supply complete, integrated computer systems and keep ownership of them for their entire useful life. This new strategy is designed to give Nvidia full visibility into where every system is located and who is using it.",
+      "zh": "輝達（Nvidia）執行長黃仁勳宣布，該公司將大幅調整商業模式，以阻止其先進人工智慧晶片被走私至中國。在美國眾議院情報委員會的一場閉門聽證會中，黃仁勳解釋，輝達未來將不再單純將晶片販售給區域雲端服務供應商。取而代之的是，該公司將提供完整的整合式電腦系統，並在這些系統的整個使用壽命期間保留所有權。這項新策略旨在讓輝達能全面掌握每套系統的確切位置以及使用者身分。"
+    },
+    {
+      "id": "p2",
+      "en": "This decision comes after reports confirmed that Nvidia chips have been diverted to China, despite U.S. government rules that ban the sale of the most advanced technology to the country. According to BBC Business, Huang admitted that the supply chain for these chips is very complex, which has made it difficult to track how the technology moves from one company to another. However, he stated that this complexity does not excuse the diversion, noting that it puts America’s most advanced technology in the hands of those who might use it against the U.S. national interest.",
+      "zh": "此項決定是在有報導證實輝達晶片遭到轉運至中國後所做出的，儘管美國政府已明文禁止將最先進的技術販售至該國。根據英國廣播公司商業新聞（BBC Business）報導，黃仁勳坦言這些晶片的供應鏈極為複雜，導致難以追蹤技術在不同公司間的流向。然而他表示，這種複雜性並不能作為技術外流的藉口，並指出這會讓美國最先進的技術落入可能損害美國國家利益的人手中。"
+    },
+    {
+      "id": "p3",
+      "en": "The scandal has centered on Megaspeed, a Singapore-based cloud computing company that is currently under investigation by the U.S. Justice and Commerce Departments. Authorities suspect that Megaspeed helped move Nvidia’s chips into China. While Megaspeed has denied any wrongdoing, NPR reports that the new ownership model would prevent such problems in the future, as a cloud provider cannot resell systems that it does not own. Nvidia also plans to share intelligence with the U.S. government to detect any unauthorized use of its products.",
+      "zh": "這起醜聞的核心指向一家總部位於新加坡的雲端運算公司「美加速」（Megaspeed），該公司目前正接受美國司法部與商務部的調查。當局懷疑美加速協助將輝達的晶片轉運至中國。儘管美加速否認有任何不法行為，但美國公共廣播電台（NPR）報導指出，新的所有權模式將能預防未來發生類似問題，因為雲端服務供應商無法轉售其不擁有的系統。輝達也計畫與美國政府分享情資，以偵測任何未經授權的產品使用行為。"
+    },
+    {
+      "id": "p4",
+      "en": "Beyond the technical challenges, Jensen Huang has faced intense questioning regarding his personal life and leadership. He recently returned to his role as CEO after a brief resignation following reports of an affair with a former Megaspeed executive, Alice Huang, who is suspected by some U.S. officials of having ties to a Chinese spy agency. China has denied these allegations. During his testimony, the CEO apologized for what he called his \"poor judgment\" in his personal life and for leaving his electronic devices unmonitored while in China. Although he stated he has seen no evidence that his devices were compromised, he acknowledged that he failed to meet the high security standards required of a company leader.",
+      "zh": "除了技術層面的挑戰外，黃仁勳也面臨關於其個人生活與領導能力的嚴厲質詢。在與前美加速高階主管愛麗絲．黃（Alice Huang）傳出婚外情，並短暫辭去執行長職務後，他近期已重返崗位。部分美國官員懷疑愛麗絲．黃與中國情報機構有關聯，中國方面則否認了這些指控。在作證期間，這位執行長為他所謂的個人生活「判斷失誤」，以及在中國期間未妥善監管電子設備一事致歉。雖然他表示並未發現設備遭駭的證據，但他承認自己未能達到公司領導人所應具備的高安全標準。"
+    },
+    {
+      "id": "p5",
+      "en": "Industry experts suggest that these changes will have a financial impact on Nvidia. Gaurav Gupta, a researcher at the consultancy Gartner, told NPR that the shift to supplying complete computer systems could affect billions of dollars in revenue. Despite the cost, the company appears determined to avoid further scrutiny. Huang emphasized that Nvidia is committed to ensuring it does not do business with \"bad actors\" and is strengthening its internal security processes. This includes hiring former members of the intelligence community to lead new security and compliance teams.",
+      "zh": "產業專家認為，這些變動將對輝達的財務造成影響。顧問公司顧能（Gartner）的研究員高拉夫．古普塔（Gaurav Gupta）向美國公共廣播電台表示，轉向供應完整電腦系統的模式，可能會影響數十億美元的營收。儘管成本高昂，該公司似乎決心避免受到進一步審查。黃仁勳強調，輝達致力於確保不與「惡意行為者」進行商業往來，並正在強化內部的安全流程，包括聘請情報界的前成員來領導新的安全與合規團隊。"
+    },
+    {
+      "id": "p6",
+      "en": "As Nvidia moves forward, the company is also limiting access to its newest technology, the Vera Rubin chip, under this stricter framework. The situation highlights the growing tension between the global demand for AI technology and the strict export controls imposed by the U.S. government. As the chip industry watches closely, other companies may also feel pressure to increase their caution regarding their international supply chains. For now, Nvidia’s focus remains on proving to lawmakers that it can secure its technology and prevent it from falling into the wrong hands.",
+      "zh": "隨著輝達持續推進，該公司也將在更嚴格的框架下，限制其最新技術「薇拉．魯賓」（Vera Rubin）晶片的取得管道。此情況凸顯了全球對人工智慧技術的需求，與美國政府實施嚴格出口管制之間日益緊張的關係。隨著晶片產業密切關注，其他公司也可能感受到壓力，必須對其國際供應鏈採取更謹慎的態度。目前，輝達的重點仍放在向立法者證明，該公司有能力確保其技術安全，並防止其落入不當之手。"
+    }
+  ],
+  "wordCount": 632,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "diverted",
+      "definitionEn": "To change the route or destination of something to a different place.",
+      "definitionZh": "轉移、改道（指貨物被送到非原定目的地）。",
+      "partOfSpeech": "verb (past participle)",
+      "noteZh": "此詞常指交通改道，這裡指貨物被非法轉運。文中：This decision comes after reports confirmed that Nvidia chips have been diverted to China, despite U.S. government rules that ban the sale of the most advanced technology to the country."
+    },
+    {
+      "term": "compromised",
+      "definitionEn": "To have been accessed or exposed by unauthorized people, making it no longer secure.",
+      "definitionZh": "（資安）遭洩漏、被入侵、安全性受損。",
+      "partOfSpeech": "verb (past participle)",
+      "noteZh": "常見作「妥協」，但在資安語境下指裝置被駭。文中：Although he stated he has seen no evidence that his devices were compromised, he acknowledged that he failed to meet the high security standards required of a company leader."
+    },
+    {
+      "term": "scrutiny",
+      "definitionEn": "Critical observation or examination.",
+      "definitionZh": "嚴格審查、密切監督。",
+      "partOfSpeech": "noun",
+      "noteZh": "這是一個正式用語，常與政府或法律調查連結。文中：Despite the cost, the company appears determined to avoid further scrutiny."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "publishedAt": "2026-12-10T21:17:19Z"
+    },
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+      "publishedAt": "2026-12-10T20:19:00Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "publishedAt": "2026-12-10T21:28:16Z"
+    }
+  ],
+  "story": {
+    "id": "nvidia-ceo-testifies-on-chip-smuggling-concerns",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific change is Nvidia making to its business model to ensure better tracking of its AI chips?",
+      "options": {
+        "A": "It will stop selling chips to all regional cloud providers entirely.",
+        "B": "It will provide complete computer systems and retain ownership of them.",
+        "C": "It will partner with the U.S. government to monitor Chinese factories.",
+        "D": "It will require all clients to sign a contract banning the resale of chips."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第一段，Jensen Huang 明確指出 Nvidia 將不再單純販售晶片，而是提供完整的整合系統，並在這些系統的整個生命週期內保留所有權。選項 A 錯誤，因為公司只是改變銷售模式，並非完全停止供應。選項 C 是錯誤的，因為文章提到的是與政府分享情報，而非監控工廠。選項 D 雖然提到所有權，但文章強調的是 Nvidia 保留所有權，而非僅要求客戶簽署禁止轉售的合約。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the text, why is the new ownership model expected to be effective in preventing chips from being diverted to China?",
+      "options": {
+        "A": "Because it forces cloud providers to pay higher taxes to the U.S. government.",
+        "B": "Because it makes it illegal for Chinese companies to purchase any computer parts.",
+        "C": "Because cloud providers cannot legally resell hardware that they do not own.",
+        "D": "Because Nvidia will physically install the chips inside its own headquarters."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第三段內容，NPR 的報導指出，新的所有權模式能防止未來發生類似問題，因為雲端服務供應商無法轉售他們並不擁有的系統。這是一個邏輯推論，即所有權的保留直接限制了轉售的可能性。選項 A 與稅務無關。選項 B 誇大了法律效力，文章並未提到禁止所有零件購買。選項 D 在文中未提及，且不符合雲端服務的運作邏輯。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fourth paragraph, what does the word 'compromised' mean as used in the context of the CEO's electronic devices?",
+      "options": {
+        "A": "Exposed to unauthorized access or security breaches.",
+        "B": "Physically broken or damaged during travel.",
+        "C": "Shared with business partners for collaborative work.",
+        "D": "Upgraded with the latest security software patches."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在文中，CEO 提到擔心他的電子設備在中國時未受監控，並討論了是否被「compromised」。在此語境下，compromised 指的是設備的安全遭到破壞，導致資訊外洩或被第三方入侵。選項 B 雖然是指設備出問題，但不是指安全層面的破壞。選項 C 與文章提到的「間諜活動」疑慮背道而馳。選項 D 是正面含義，與 CEO 承認自己判斷力不足的負面語境不符。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary focus of the article?",
+      "options": {
+        "A": "The personal scandals and resignation of Nvidia's CEO.",
+        "B": "The technical specifications of the new Vera Rubin AI chip.",
+        "C": "The legal battle between Nvidia and the Singaporean firm Megaspeed.",
+        "D": "Nvidia's efforts to secure its supply chain amid U.S. export controls."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。文章整體主旨圍繞在 Nvidia 如何應對晶片被非法轉運至中國的問題，並透過改變商業模式與加強安全措施來符合美國出口管制。選項 A 只是文章的一部分，並非核心議題。選項 B 僅在最後一段簡短提及，非文章重點。選項 C 雖是事件背景，但文章重點在於 Nvidia 的策略轉變與合規性，而非僅限於與 Megaspeed 的法律糾紛。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}

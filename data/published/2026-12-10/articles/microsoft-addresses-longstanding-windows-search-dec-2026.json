@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-10-microsoft-addresses-longstanding-windows-search",
+  "slug": "microsoft-addresses-longstanding-windows-search-dec-2026",
+  "publishedAt": "2026-12-10T22:14:02.691728Z",
+  "category": "technology",
+  "title": "Microsoft Finally Fixes Long-Standing Windows Search Issues",
+  "subtitle": "After years of user complaints, a new update aims to make searching for files and apps on Windows 11 faster and more reliable.",
+  "summary": {
+    "en": "Microsoft has released a major update to fix long-standing problems with the Windows 11 search feature. For years, users complained that the search bar was slow and often showed irrelevant web results instead of local files. The new update, KB5135566, makes permanent changes to improve the speed and accuracy of the tool. This move marks a significant change in direction for the company after more than a decade of criticism. Many users had previously relied on third-party software to bypass the official search experience.",
+    "zh": "微軟發布了一項重大更新，旨在修復 Windows 11 搜尋功能長期存在的問題。多年來，使用者抱怨搜尋列反應緩慢，且經常顯示不相關的網頁結果而非本機檔案。新的 KB5135566 更新進行了永久性調整，以提升搜尋工具的速度與準確性。此舉標誌著該公司在經歷十多年的批評後，策略方向有了顯著改變。許多使用者先前曾依賴第三方軟體來繞過官方的搜尋體驗。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "For many years, Windows users have shared a common frustration: the search function built into their computers. Whether they were trying to open a simple program or find a specific document, the search bar often felt slow, unreliable, or confusing. Now, Microsoft has finally taken action. According to Ars Technica, the company has officially rebuilt the Windows 11 search experience to address complaints that have existed for more than a decade.",
+      "zh": "多年來，Windows 使用者一直有個共同的困擾：電腦內建的搜尋功能。無論是想開啟簡單的程式還是尋找特定文件，搜尋列往往給人反應遲鈍、不可靠或令人困惑的感覺。如今，微軟 (Microsoft) 終於採取行動。根據科技媒體 Ars Technica 報導，該公司已正式重構 Windows 11 的搜尋體驗，以解決長達十多年來的抱怨。"
+    },
+    {
+      "id": "p2",
+      "en": "The recent update, known as KB5135566, was released on December 8. It makes permanent improvements to the system that were previously only available as an optional test version in November. This update is a direct response to years of negative feedback from the Windows community. For a long time, users have used online forums to complain about the search tool, which often struggled to perform its most basic tasks.",
+      "zh": "這項編號為 KB5135566 的最新更新於 12 月 8 日發布。它對系統進行了永久性的改良，這些功能先前僅在 11 月作為測試版本供使用者選擇性安裝。此次更新是針對 Windows 社群多年來負面回饋的直接回應。長期以來，使用者經常在網路論壇上抱怨搜尋工具表現不佳，甚至連最基本的任務都難以完成。"
+    },
+    {
+      "id": "p3",
+      "en": "To understand why this change is important, it helps to look at the history of the problem. Ars Technica reports that the issues began long before the launch of Windows 11. In 2013, with the release of Windows 8.1, Microsoft introduced a new vision for search. The company wanted the search bar to be a universal tool that could find anything, whether it was a file on the computer, a photo in the cloud, a setting, or a website. While this sounded useful in theory, it created a major headache for everyday users.",
+      "zh": "要了解這項變更為何重要，必須回顧問題的歷史。Ars Technica 報導指出，這些問題早在 Windows 11 推出前就已存在。2013 年，隨著 Windows 8.1 的發布，微軟引入了全新的搜尋願景。該公司希望搜尋列能成為一種萬用工具，無論是電腦內的檔案、雲端照片、系統設定還是網頁內容，都能一網打盡。雖然這在理論上聽起來很實用，但卻為一般使用者帶來了極大的困擾。"
+    },
+    {
+      "id": "p4",
+      "en": "Over the years, the search experience became increasingly difficult. Users frequently reported that clicking the search bar would result in a blank window that stayed open for several seconds before showing anything. Even worse, when people tried to open a program by typing its name, the computer would often ignore the local file and instead open a web browser window. This happened because Microsoft prioritized results from its own search engine, Bing, over the files stored on the user's actual computer.",
+      "zh": "多年來，搜尋體驗變得越來越難用。使用者經常回報，點擊搜尋列後會出現一個空白視窗，需要等待數秒才會顯示內容。更糟糕的是，當使用者嘗試輸入程式名稱來開啟軟體時，電腦往往會忽略本機檔案，反而開啟網頁瀏覽器。這是因為微軟將自家搜尋引擎 Bing 的結果優先於使用者電腦中實際儲存的檔案。"
+    },
+    {
+      "id": "p5",
+      "en": "Beyond these issues, users faced other problems. The search tool often suffered from high latency, which is a delay between typing a command and seeing the result. This made the act of searching feel like a slow, difficult process. Additionally, the interface was often filled with visual clutter, making it hard to see the information that really mattered. These problems were so common that a small industry of third-party tools and \"workarounds\"—special tricks to change system settings—appeared. These tools helped users strip away the extra features and make the search bar usable again, though Microsoft often blocked these fixes in later updates.",
+      "zh": "除了這些問題，使用者還面臨其他挑戰。搜尋工具經常出現高延遲，也就是輸入指令與看到結果之間存在延遲。這讓搜尋過程顯得緩慢且困難。此外，介面往往充斥著視覺雜訊，讓人難以看清真正重要的資訊。這些問題相當普遍，以至於出現了專門提供第三方工具和「替代方案」（即透過特殊技巧更改系統設定）的小型產業。這些工具能協助使用者移除多餘功能，讓搜尋列恢復可用性，儘管微軟常在後續更新中封鎖這些修正方式。"
+    },
+    {
+      "id": "p6",
+      "en": "This new update represents a major change in how Microsoft handles its software. By focusing on speed and accuracy for local files, the company is finally listening to the people who use its operating system every day. For users who just want to quickly type a program name and hit Enter to get to work, these changes are a welcome relief. The update effectively admits that the previous strategy, which pushed web results above everything else, was not working for the people who rely on Windows for their daily tasks.",
+      "zh": "這項新更新代表微軟在處理軟體方式上的重大轉變。透過專注於本機檔案的搜尋速度與準確性，該公司終於傾聽了每天使用其作業系統的人們的心聲。對於只想快速輸入程式名稱並按下 Enter 鍵開始工作的使用者來說，這些變更是一項令人欣慰的改進。此次更新實質上承認了先前將網頁搜尋結果置於一切之上的策略，對於依賴 Windows 處理日常事務的使用者而言是行不通的。"
+    },
+    {
+      "id": "p7",
+      "en": "Looking ahead, it remains to be seen how these changes will affect the overall Windows experience. While the update is a positive step, it comes after years of complaints that forced many users to look for alternatives. For now, the focus is on making the search bar a simple, fast, and helpful tool once again. By removing the unnecessary web results and fixing the technical delays, Microsoft hopes to restore trust in one of the most important features of the Windows operating system. For the millions of people who use Windows, this update is a long-awaited improvement that makes their daily computer use much easier.",
+      "zh": "展望未來，這些變更將如何影響整體 Windows 體驗仍有待觀察。雖然這次更新是正面的一步，但它是在多年抱怨迫使許多使用者尋求替代方案後才出現的。目前，重點在於讓搜尋列再次成為一個簡單、快速且實用的工具。透過移除不必要的網頁結果並修復技術延遲，微軟希望恢復使用者對 Windows 作業系統最重要功能之一的信任。對於數以百萬計的 Windows 使用者來說，這項更新是期待已久的改進，讓他們的日常電腦使用變得輕鬆許多。"
+    }
+  ],
+  "wordCount": 685,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "headache",
+      "definitionEn": "A situation or problem that causes a lot of trouble or annoyance.",
+      "definitionZh": "令人頭痛、麻煩的事物。",
+      "partOfSpeech": "noun (metaphorical)",
+      "noteZh": "常見作生理上的「頭痛」，這裡比喻為令人困擾的問題。文中：While this sounded useful in theory, it created a major headache for everyday users."
+    },
+    {
+      "term": "strip away",
+      "definitionEn": "To remove something that is unnecessary or unwanted.",
+      "definitionZh": "剝除、去除（不必要的東西）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "由 strip（剝掉）與 away（離開）組成，非字面意思。文中：These tools helped users strip away the extra features and make the search bar usable again, though Microsoft often blocked these fixes in later updates."
+    },
+    {
+      "term": "hit",
+      "definitionEn": "To press a button or key on a computer keyboard.",
+      "definitionZh": "按下（鍵盤上的鍵）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「打擊、碰撞」，這裡指按下鍵盤按鍵。文中：For users who just want to quickly type a program name and hit Enter to get to work, these changes are a welcome relief."
+    },
+    {
+      "term": "relies on",
+      "definitionEn": "To depend on something or someone to do a job or function.",
+      "definitionZh": "依賴、依靠。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "此處指使用者對作業系統的依賴。文中：The update effectively admits that the previous strategy, which pushed web results above everything else, was not working for the people who rely on Windows for their daily tasks."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "publishedAt": "2026-12-09T22:18:23Z"
+    }
+  ],
+  "story": {
+    "id": "microsoft-addresses-longstanding-windows-search-complaints",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, when did the specific technical issues with the Windows search function first begin to manifest?",
+      "options": {
+        "A": "With the release of Windows 11 in the current year.",
+        "B": "Following the introduction of a new search vision in 2013.",
+        "C": "When the KB5135566 update was released in December.",
+        "D": "During the initial development of the optional test version in November."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。文章第三段明確指出，這些搜尋問題早在 Windows 8.1 於 2013 年發布時就開始了，當時微軟引入了新的搜尋願景。選項 A 錯誤，因為文章提到搜尋問題存在已超過十年，遠早於 Windows 11。選項 C 是錯誤的，因為該更新是為了「解決」問題，而非問題的起點。選項 D 的測試版本僅是修復過程的一部分，並非問題發生的時間點。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about Microsoft's previous strategy regarding the Windows search bar?",
+      "options": {
+        "A": "It was designed to prioritize user privacy over internet connectivity.",
+        "B": "It aimed to make local files more secure by hiding them from search results.",
+        "C": "It prioritized corporate interests by pushing web-based content over local file accessibility.",
+        "D": "It was intentionally slow to encourage users to purchase newer computer hardware."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第四段與第六段，文章提到微軟過去傾向於顯示 Bing 的搜尋結果，即便使用者只想找本地檔案。這顯示微軟為了推廣自家網路服務，犧牲了使用者尋找本地檔案的效率。選項 A 與文章內容無關；選項 B 與事實相反，因為這造成了使用者的困擾，而非安全保護；選項 D 則是過度推論，文章並未提到微軟有此意圖。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fifth paragraph, what does the word 'workarounds' refer to?",
+      "options": {
+        "A": "Official software updates provided by Microsoft to fix bugs.",
+        "B": "Technical tricks used by users to bypass system limitations.",
+        "C": "High-latency tools that cause the search bar to run slowly.",
+        "D": "Visual clutter that makes the interface difficult to navigate."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據第五段，當搜尋功能出現問題時，出現了一種小型的第三方工具與「workarounds」，用來移除多餘功能並讓搜尋列恢復可用。這裡的 workarounds 指的是繞過官方限制的替代方案或技巧。選項 A 錯誤，因為這是使用者自發的行為，而非官方更新；選項 C 與 D 則是導致問題的成因，而非用來解決問題的工具。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of this article?",
+      "options": {
+        "A": "Microsoft is planning to discontinue the Windows search function entirely.",
+        "B": "Third-party software developers are now responsible for maintaining Windows search.",
+        "C": "Windows users should avoid using the new KB5135566 update due to potential bugs.",
+        "D": "Microsoft has finally updated its search system to prioritize user needs and performance."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。本文主旨旨在報導微軟針對長年遭詬病的搜尋功能進行了重大更新，目的是提升速度與準確度，並回應使用者的需求。選項 A 與文章事實不符；選項 B 錯誤，因為這是微軟官方的更新；選項 C 與文章態度相反，文章將此更新視為「歡迎的緩解」與正面的改善，並未提及建議避免使用。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
