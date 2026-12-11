@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-11-global-passport-data-breach",
+  "slug": "global-passport-data-breach-dec-2026",
+  "publishedAt": "2026-12-11T22:14:06.136267Z",
+  "category": "technology",
+  "title": "Global Security Flaws Expose Sensitive Passport Data of World Leaders",
+  "subtitle": "Researchers find that simple technical mistakes left millions of travelers, including heads of state, open to identity theft.",
+  "summary": {
+    "en": "Security researcher Eaton Zveare discovered major flaws in the immigration systems of six different countries. These vulnerabilities allowed unauthorized access to the private passport and visa data of millions of people. High-profile individuals, including government leaders and top business executives, were among those affected. While the systems have now been secured, experts warn that these basic mistakes represent a serious global problem. The incident highlights the urgent need for better security practices in government digital infrastructure.",
+    "zh": "安全研究人員伊頓·茲維爾發現六個國家的移民系統存在重大漏洞。這些弱點導致數百萬人的私人護照與簽證資料遭到未經授權的存取。受影響者包括政府領導人與頂尖企業主管等知名人士。雖然這些系統現已完成修復，但專家警告，這些基本錯誤代表了一個嚴重的全球性問題。此事件凸顯了政府數位基礎設施迫切需要改善安全實務。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "In a discovery that has raised alarms about global digital security, an independent researcher has found that the passport and visa systems of six nations were left open to hackers for years. The affected countries include Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia. According to Ars Technica, these systems contained technical flaws that allowed people to access, change, or even delete sensitive traveler information. In some cases, attackers could have potentially approved or denied visa requests, or changed how long a visitor was allowed to stay in a country.",
+      "zh": "一項發現引發了全球數位安全的警報，一位獨立研究人員發現，六個國家的護照與簽證系統多年來對駭客門戶大開。受影響的國家包括衣索比亞、斐濟、迦納、奈及利亞、斯里蘭卡與尚比亞。根據科技新聞網站 Ars Technica 報導，這些系統存在技術漏洞，允許他人存取、修改甚至刪除敏感的旅客資訊。在某些情況下，攻擊者甚至可能核准或拒絕簽證申請，或是更改旅客在該國的獲准停留時間。"
+    },
+    {
+      "id": "p2",
+      "en": "The findings were shared by researcher Eaton Zveare at the Black Hat Europe security conference in London. Zveare explained that the problems were not caused by complex, hidden hacking tools. Instead, they were the result of basic technical oversights. Specifically, many of these government portals lacked proper authentication checks—a security process that verifies the identity of a user before allowing them to see or change data. Because these checks were missing, the systems were left exposed to the open internet, making them easy targets for anyone looking for private information.",
+      "zh": "這些發現是由研究人員伊頓·茲維爾（Eaton Zveare）在倫敦舉行的黑帽歐洲（Black Hat Europe）安全會議上所分享。茲維爾解釋說，這些問題並非由複雜且隱蔽的駭客工具所引起，而是源於基本的技術疏失。具體而言，許多政府入口網站缺乏適當的身份驗證檢查，這是一種在允許使用者查看或修改資料前，先確認其身份的安全程序。由於缺乏這些檢查，系統直接暴露在公開的網際網路上，成為任何尋找私人資訊者的輕易目標。"
+    },
+    {
+      "id": "p3",
+      "en": "The scale of the exposure is significant, affecting millions of travelers from around the world. Among the personal information found in these systems were the travel documents of high-profile government officials, members of royal families, and top executives from the technology and finance industries. Ars Technica reports that leaders and officials from the United States, the United Kingdom, Germany, France, Denmark, and Sweden were all impacted. Additionally, the data of employees from major companies, including OpenAI CEO Sam Altman, were also found within the exposed systems.",
+      "zh": "此次暴露的規模相當龐大，影響了全球數百萬名旅客。在這些系統中發現的個人資訊，包含了高階政府官員、王室成員，以及科技與金融產業頂尖主管的旅遊文件。Ars Technica 報導指出，來自美國、英國、德國、法國、丹麥與瑞典的領導人及官員皆受到波及。此外，包括人工智慧公司 OpenAI 執行長奧特曼（Sam Altman）在內的多家大型企業員工資料，也都在這些暴露的系統中被發現。"
+    },
+    {
+      "id": "p4",
+      "en": "Following the discovery, OpenAI confirmed that Sam Altman’s information was affected. The company noted that he has already taken steps to replace his passport to prevent potential misuse of his identity. Other organizations, such as Mastercard, were contacted for comment regarding their executives whose data was exposed, but they did not provide a response. While the systems in all six countries have now been secured, the incident has sparked a wider conversation about the safety of government digital infrastructure.",
+      "zh": "事件曝光後，OpenAI 確認奧特曼的資訊確實受到影響。該公司表示，他已採取行動更換護照，以防止身份遭潛在濫用。其他組織如萬事達卡（Mastercard）在被聯繫詢問其主管資料外洩一事時，並未做出回應。雖然這六個國家的系統現已完成修復，但此事件已引發關於政府數位基礎設施安全性的廣泛討論。"
+    },
+    {
+      "id": "p5",
+      "en": "Zveare expressed deep concern about the nature of these vulnerabilities. He noted that these were not new or unknown problems, but rather \"classic, well-known\" bugs that developers should have easily identified and fixed. He told WIRED that the fact that these errors existed in six different countries suggests a \"systemic worldwide issue\"—a problem that affects the entire system rather than just one part. He added that it is highly likely that foreign intelligence services—government agencies that collect information on other countries—may have discovered these flaws long ago.",
+      "zh": "茲維爾對這些漏洞的本質表達了深切擔憂。他指出，這些並非新穎或未知的問題，而是開發人員本應輕易識別並修復的「經典且眾所周知」的錯誤。他告訴《連線》（WIRED）雜誌，這些錯誤存在於六個不同的國家，顯示這是一個「全球性的系統問題」，即影響整個體系而非僅是單一部份的問題。他補充說，外國情報機構（即負責蒐集他國資訊的政府單位）很可能早已發現這些漏洞。"
+    },
+    {
+      "id": "p6",
+      "en": "This event highlights the risks associated with moving government services online. While digital systems make travel and immigration faster and more convenient, they also create a single point of failure. If a government fails to implement basic security measures, the private information of millions of citizens and international visitors can be put at risk. Security experts often warn that when sensitive systems are connected to the internet, they must be protected by multiple layers of security to prevent unauthorized access.",
+      "zh": "此事件凸顯了將政府服務轉移至網路所帶來的風險。雖然數位系統使旅遊與移民流程更快速、更便利，但也創造了單點故障的風險。如果政府未能落實基本的安全措施，數百萬公民與國際旅客的私人資訊就可能陷入危險。安全專家經常警告，當敏感系統連接至網際網路時，必須透過多層次的安全防護來防止未經授權的存取。"
+    },
+    {
+      "id": "p7",
+      "en": "Looking ahead, the incident serves as a warning for governments everywhere. As more nations digitize their immigration and border control processes, the need for regular security testing becomes more important. The fact that these exposures existed for years without being noticed suggests that many governments may not be doing enough to check their systems for weaknesses. For now, the immediate danger has been removed, but the event remains a reminder of how easily personal data can be compromised when basic security standards are ignored. As Zveare pointed out, these are not secret, high-tech attacks, but simple mistakes that can have massive, real-world consequences for individuals and national security alike.",
+      "zh": "展望未來，此事件對各國政府而言是一項警訊。隨著越來越多國家將移民與邊境管制流程數位化，定期進行安全測試的需求變得更加重要。這些漏洞在多年間未被察覺，顯示許多政府在檢查系統弱點方面可能做得還不夠。目前，直接的危險已經排除，但此事件仍提醒人們，當基本安全標準被忽視時，個人資料是多麼容易遭到侵害。正如茲維爾所指出的，這些並非秘密的高科技攻擊，而是簡單的錯誤，卻可能對個人與國家安全造成巨大的現實後果。"
+    }
+  ],
+  "wordCount": 724,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "raised",
+      "definitionEn": "To cause something to be felt or considered; to bring attention to a problem.",
+      "definitionZh": "引起（注意、疑慮、問題等）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「舉起」或「養育」，這裡指引起大眾關注。文中：In a discovery that has raised alarms about global digital security, an independent researcher has found that the passport and visa systems of six nations were left open to hackers for years."
+    },
+    {
+      "term": "exposed",
+      "definitionEn": "Not protected; left in a state where something can be easily reached or harmed.",
+      "definitionZh": "暴露的、無防護的。",
+      "partOfSpeech": "adjective",
+      "noteZh": "常見作動詞（揭露），這裡作形容詞描述系統缺乏防護。文中：Because these checks were missing, the systems were left exposed to the open internet, making them easy targets for anyone looking for private information."
+    },
+    {
+      "term": "compromised",
+      "definitionEn": "To have been made less secure or put at risk of being accessed by unauthorized people.",
+      "definitionZh": "（資料等）遭洩漏、受損、陷入危險。",
+      "partOfSpeech": "verb (past participle)",
+      "noteZh": "常見作「妥協」，在資安領域指資料外洩或系統被入侵。文中：For now, the immediate danger has been removed, but the event remains a reminder of how easily personal data can be compromised when basic security standards are ignored."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "publishedAt": "2026-12-11T11:00:59Z"
+    }
+  ],
+  "story": {
+    "id": "global-passport-data-breach",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what was the primary technical reason that the passport and visa systems were vulnerable to unauthorized access?",
+      "options": {
+        "A": "They were targeted by complex, high-tech hacking tools.",
+        "B": "They lacked proper authentication checks to verify user identity.",
+        "C": "They were intentionally left open for foreign intelligence services.",
+        "D": "They relied on outdated software that could not be updated."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第二段，作者明確指出這些系統的問題並非源於複雜的駭客工具，而是因為缺乏適當的「身分驗證機制」（authentication checks），導致系統無法在使用者存取數據前確認其身分。選項 A 與原文第二段提到的「並非複雜工具」矛盾；選項 C 原文並未提到系統是故意開放的；選項 D 原文僅提到是基礎技術疏忽，並未提及軟體無法更新的問題。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the potential impact of these security flaws on national security?",
+      "options": {
+        "A": "Only the personal data of private citizens was at risk, not government secrets.",
+        "B": "The flaws were likely exploited by foreign intelligence agencies before they were discovered.",
+        "C": "The affected nations have already started a joint investigation into the hackers.",
+        "D": "The security breaches were limited to a single region, preventing a global crisis."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第五段，Zveare 提到這些錯誤存在多年且屬於「系統性全球問題」，他推測外國情報機構很可能早已發現這些漏洞。選項 A 錯誤，因為文章第三段提到政府官員與皇室成員的資料也遭外洩；選項 C 文章並未提及有聯合調查；選項 D 原文提到這些國家分布在不同區域（如衣索比亞、斐濟、斯里蘭卡等），並非單一區域。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, the author writes that personal data can be 'compromised' when basic security standards are ignored. What does 'compromised' mean in this context?",
+      "options": {
+        "A": "Exposed to risk or unauthorized access.",
+        "B": "Improved through better security measures.",
+        "C": "Deleted permanently from all government records.",
+        "D": "Agreed upon by multiple international parties."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在資安語境中，compromised 指的是系統或資料的安全受到威脅或被未經授權者存取。選項 B 與文意相反，忽略安全標準會導致資料變危險而非變好；選項 C 雖然資料可能被刪除，但 compromised 本身意指「受損或洩漏」，不等於刪除；選項 D 則完全偏離了資安術語的意義。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central message of the article regarding government digital infrastructure?",
+      "options": {
+        "A": "Digital immigration systems should be abandoned to ensure complete privacy.",
+        "B": "Private companies like OpenAI are responsible for securing government data.",
+        "C": "The convenience of digital services outweighs the risks of potential data breaches.",
+        "D": "Governments must prioritize and regularly test basic security measures to protect sensitive data."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。文章透過這起事件強調，隨著政府服務數位化，若缺乏基本的安全檢測與防護，將導致嚴重的資安風險，因此定期進行安全測試至關重要。選項 A 過於極端，文章並未提倡放棄數位化；選項 B 錯誤，保護政府資料是政府自身的責任；選項 C 與文章主旨不符，文章旨在提醒風險而非比較利弊。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
