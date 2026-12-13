@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-13-environmental-impact-of-ai-data-centers",
+  "slug": "environmental-impact-of-ai-data-centers-dec-2026",
+  "publishedAt": "2026-12-13T09:38:46.783671Z",
+  "category": "technology",
+  "title": "The Hidden Cost of AI: What Data Centers Mean for Our Communities",
+  "subtitle": "As artificial intelligence grows, the massive buildings that power it are changing our landscapes and using more resources than we realize.",
+  "summary": {
+    "en": "Artificial intelligence requires massive data centers that consume significant amounts of electricity and water. While companies like OpenAI are sharing data on individual AI queries, critics argue this hides the true impact on local communities. These facilities are often built quickly, leading to large, unattractive structures that some experts call architectural failures. The rapid growth of the AI industry has created a tension between the need for speed and the desire for better community planning. Ultimately, the environmental and visual footprint of these centers remains a growing concern for residents near these sites.",
+    "zh": "人工智慧需要龐大的資料中心，這些中心會消耗大量的電力與水資源。雖然像 OpenAI 這樣的公司正在分享個別人工智慧查詢的數據，但批評者認為這掩蓋了對當地社區的真實影響。這些設施往往被快速興建，導致出現體積龐大且不美觀的結構，一些專家稱之為建築上的失敗。人工智慧產業的快速成長，在追求速度的需求與渴望更好的社區規劃之間產生了緊張關係。最終，這些中心的環境與視覺足跡，對於居住在附近的居民而言，仍是一個日益嚴重的隱憂。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "When we use artificial intelligence tools like ChatGPT, it is easy to think of them as invisible services living in the cloud. However, these tools rely on massive physical buildings known as data centers. These facilities are filled with thousands of powerful computers that run day and night. As the demand for AI grows, these centers are becoming more common, leading to new questions about how they affect our environment and the communities where they are built.",
+      "zh": "當我們使用像 ChatGPT 這類人工智慧工具時，很容易將其視為存在於雲端中的隱形服務。然而，這些工具依賴的是被稱為資料中心的龐大實體建築。這些設施中裝滿了數以千計日夜運作的高效能電腦。隨著人工智慧的需求成長，這些中心變得越來越普遍，也引發了關於它們如何影響環境以及周邊社區的新問題。"
+    },
+    {
+      "id": "p2",
+      "en": "Recently, OpenAI released a report sharing information about the energy and water used by its AI models. According to The Verge, the company found that a single query—a question or command given to the AI—uses a very small amount of electricity and a tiny drop of water. The report compared this energy use to watching a few seconds of television. However, critics argue that these numbers do not show the full picture. By focusing on individual questions, the report ignores the massive total energy needed to run the entire data center. As The Verge noted, the company’s study does not show how a specific facility affects the water supply or the electricity grid of a nearby town.",
+      "zh": "近期，OpenAI 發布了一份報告，分享了其人工智慧模型所消耗的能源與水資源資訊。根據科技媒體 The Verge 報導，該公司發現單一查詢（即對人工智慧提出的問題或指令）僅消耗極少量的電力與微量的水。報告將此能源消耗比擬為觀看幾秒鐘的電視。然而，批評者認為這些數據並未呈現全貌。報告透過聚焦於個別問題，忽略了運作整個資料中心所需的龐大總能源。正如 The Verge 所指出的，該公司的研究並未顯示特定設施如何影響鄰近城鎮的供水或電力網。"
+    },
+    {
+      "id": "p3",
+      "en": "There are other blind spots in these reports as well. The numbers provided by OpenAI do not include the energy used to build these centers, nor do they count the power needed to create the specialized computer chips inside them. According to The Verge, a single large data center can use as much electricity as several cities. Furthermore, the process of training AI models requires far more energy than simply answering a user's question, yet this is often left out of the headline figures.",
+      "zh": "這些報告中還存在其他盲點。OpenAI 提供的數據並未包含建造這些中心所消耗的能源，也沒有計算製造內部專用電腦晶片所需的電力。根據 The Verge 報導，單一座大型資料中心所消耗的電力可能相當於數座城市。此外，訓練人工智慧模型的過程所需的能源遠高於單純回答使用者的問題，但這點往往被排除在標題數據之外。"
+    },
+    {
+      "id": "p4",
+      "en": "Beyond the environmental impact, the physical presence of these buildings is also causing debate. In places like Northern Virginia, large numbers of data centers have been built near walking trails and neighborhoods. Many of these structures are plain, windowless, and massive. According to NPR, these buildings are often described as \"eyesores\" because they lack thoughtful design. They are built purely for machines, not for the people who live nearby.",
+      "zh": "除了環境影響外，這些建築的實體存在也引發了爭議。在北維吉尼亞州等地，大量的資料中心被興建在步道與住宅區附近。許多這類結構外觀單調、沒有窗戶且體積龐大。根據美國公共廣播電台（NPR）報導，這些建築常被形容為「礙眼之物」，因為它們缺乏深思熟慮的設計。它們純粹是為機器而建，而非為了居住在附近的居民。"
+    },
+    {
+      "id": "p5",
+      "en": "Architects and critics argue that these buildings are \"architectural failures.\" Kate Wagner, an architecture critic for The Nation, told NPR that these structures are inhuman and distorted in scale. She explained that because tech companies want to build these centers as fast as possible to keep up with the AI boom, they do not spend time making them look better or fit into the local environment. For these companies, the priority is speed and profit rather than good design.",
+      "zh": "建築師與評論家認為這些建築是「建築上的失敗」。《國家》（The Nation）雜誌的建築評論家凱特·華格納（Kate Wagner）告訴 NPR，這些結構非人性化且比例扭曲。她解釋說，由於科技公司為了跟上人工智慧熱潮，希望盡快建造這些中心，因此不會花時間讓它們看起來更美觀或融入當地環境。對這些公司而言，優先考量的是速度與利潤，而非良好的設計。"
+    },
+    {
+      "id": "p6",
+      "en": "Tom Kruger, a designer at the architecture firm Corgan, admitted that the speed of construction is a major factor. He explained to NPR that building these centers quickly is necessary to meet the high demand for AI technology. According to data from the publication Building Design + Construction, the amount of money earned by top architecture firms for designing data centers rose by nearly 60 percent between 2023 and 2024. This shows just how fast the industry is expanding.",
+      "zh": "建築事務所 Corgan 的設計師湯姆·克魯格（Tom Kruger）承認，施工速度是一個主要因素。他向 NPR 解釋，為了滿足對人工智慧技術的高需求，快速建造這些中心是有必要的。根據《建築設計與施工》（Building Design + Construction）雜誌的數據，頂尖建築事務所因設計資料中心而獲得的收入，在 2023 年至 2024 年間成長了近 60%。這顯示了該產業擴張的速度有多快。"
+    },
+    {
+      "id": "p7",
+      "en": "For residents living near these sites, the issues go beyond just the way the buildings look. NPR reports that these centers also create noise and can cause air pollution. While some designers are trying to improve the appearance of these facilities, the core problem remains: our digital lives require a massive physical infrastructure that is often hidden from view. As we continue to use AI, the pressure on local power grids and water supplies will likely increase.",
+      "zh": "對於居住在這些場址附近的居民來說，問題不僅止於建築的外觀。NPR 報導指出，這些中心還會產生噪音並可能造成空氣污染。雖然一些設計師正試圖改善這些設施的外觀，但核心問題依然存在：我們的數位生活需要龐大的實體基礎設施，而這些設施往往隱藏在視線之外。隨著我們持續使用人工智慧，當地電網與供水系統的壓力可能會隨之增加。"
+    },
+    {
+      "id": "p8",
+      "en": "In the end, the growth of AI is not just a technological change; it is a physical one. As companies continue to build more data centers, the conversation about their impact will likely move from simple energy statistics to broader questions about how we want our communities to look and function. Whether these facilities can become better neighbors through smarter design and more sustainable practices remains to be seen. For now, the gap between the speed of the tech industry and the needs of local communities continues to grow.",
+      "zh": "總結來說，人工智慧的成長不僅是技術上的變革，更是實體上的變革。隨著企業持續興建更多資料中心，關於其影響的討論可能會從單純的能源統計數據，轉向更廣泛的問題，即我們希望社區的外觀與功能如何呈現。這些設施是否能透過更聰明的設計與更永續的做法成為更好的鄰居，仍有待觀察。目前，科技產業的速度與當地社區需求之間的落差仍在持續擴大。"
+    }
+  ],
+  "wordCount": 752,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "run",
+      "definitionEn": "To operate or function, especially in reference to machines or computer systems.",
+      "definitionZh": "運作、運轉。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「跑步」，這裡指機器或系統的運作。文中：These facilities are filled with thousands of powerful computers that run day and night."
+    },
+    {
+      "term": "blind spots",
+      "definitionEn": "Areas or issues that are ignored or not fully understood.",
+      "definitionZh": "盲點、被忽略的問題。",
+      "noteZh": "常見於駕駛術語（視線死角），這裡指報告中未被考慮到的問題。文中：There are other blind spots in these reports as well."
+    },
+    {
+      "term": "left out",
+      "definitionEn": "Excluded or omitted from something.",
+      "definitionZh": "被遺漏、未被包含在內。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "由 leave 和 out 組成，意思並非字面上的「離開外面」。文中：Furthermore, the process of training AI models requires far more energy than simply answering a user's question, yet this is often left out of the headline figures."
+    },
+    {
+      "term": "eyesores",
+      "definitionEn": "Buildings or objects that are very ugly and unpleasant to look at.",
+      "definitionZh": "礙眼的東西、醜陋的建築。",
+      "partOfSpeech": "noun",
+      "noteZh": "由 eye（眼睛）和 sore（疼痛）組成，形容極度難看的建築。文中：According to NPR, these buildings are often described as \"eyesores\" because they lack thoughtful design."
+    },
+    {
+      "term": "fit into",
+      "definitionEn": "To be suitable for or match the environment or surroundings.",
+      "definitionZh": "融入、與周遭環境協調。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "常見作「放入」，這裡指建築與環境的協調性。文中：She explained that because tech companies want to build these centers as fast as possible to keep up with the AI boom, they do not spend time making them look better or fit into the local environment."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "publishedAt": "2026-12-12T17:24:57Z"
+    },
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "publishedAt": "2026-12-12T12:00:00Z"
+    }
+  ],
+  "story": {
+    "id": "environmental-impact-of-ai-data-centers",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what information is missing from the energy usage reports provided by companies like OpenAI?",
+      "options": {
+        "A": "The exact cost of electricity for a single query.",
+        "B": "The energy required for manufacturing computer chips and constructing the facilities.",
+        "C": "The amount of water consumed by cooling systems in a single day.",
+        "D": "The total number of data centers currently operating in Northern Virginia."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。文章第三段明確指出，OpenAI 提供的數據未包含建造資料中心所需的能源，也未計算製造內部專用電腦晶片所需的電力。選項 A 錯誤，因為文章提到報告中有計算單次查詢的電量；選項 C 錯誤，雖然報告提到水資源，但文章並未說這項資訊完全缺失；選項 D 雖然在第四段提到維吉尼亞州，但與報告內容的缺失無關。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the relationship between the tech industry's growth and local community needs?",
+      "options": {
+        "A": "Tech companies are prioritizing local architectural standards to gain community trust.",
+        "B": "The rapid expansion of AI is creating a conflict between industrial speed and local environmental/social well-being.",
+        "C": "Local residents are primarily concerned about the noise levels rather than the visual appearance of the buildings.",
+        "D": "Data centers are becoming more energy-efficient, which reduces the pressure on local power grids."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第五、六及最後一段，科技公司為了跟上 AI 的發展速度，選擇犧牲建築設計與在地環境的融合，導致與社區需求產生矛盾。選項 A 與文意相反，公司優先考慮的是速度與利潤；選項 C 不正確，文章提到居民同時關心外觀與噪音；選項 D 錯誤，文章指出對電網的壓力反而會隨著 AI 使用增加而變大。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fourth paragraph, the author uses the word 'eyesores' to describe data centers. What does this suggest about the buildings?",
+      "options": {
+        "A": "They are highly advanced and efficient structures.",
+        "B": "They are visually unpleasant and unattractive to look at.",
+        "C": "They are hidden from public view to protect security.",
+        "D": "They are designed to blend perfectly with the natural landscape."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。在文中，作者提到這些建築被描述為「eyesores」（礙眼之物），是因為它們缺乏設計感、窗戶且巨大，對當地居民而言視覺上非常不美觀。選項 A 雖然事實上它們功能強大，但這不是 eyesore 一詞的含義；選項 C 與文意矛盾，因為它們正因為顯眼才被批評；選項 D 與原文描述這些建築「缺乏周全設計」的觀點完全相反。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central message of the article regarding the rise of AI data centers?",
+      "options": {
+        "A": "AI technology is becoming more sustainable through new architectural designs.",
+        "B": "The economic benefits of building data centers outweigh the environmental costs.",
+        "C": "The rapid growth of AI has significant physical and environmental consequences that communities must address.",
+        "D": "OpenAI is the only company responsible for the environmental impact of data centers."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。本文的核心在於探討 AI 發展背後的物理基礎（資料中心），指出其對環境、能源、水資源以及當地社區景觀造成的負面影響，並強調這是一個需要被正視的議題。選項 A 過於樂觀，文章對現狀持批判態度；選項 B 文章並未進行成本效益分析；選項 D 錯誤，文章討論的是整個產業而非僅限於 OpenAI。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
