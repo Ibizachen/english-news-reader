@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-14-ai-data-center-expansion-and-energy-needs",
+  "slug": "ai-data-center-expansion-and-energy-needs-dec-2026",
+  "publishedAt": "2026-12-14T22:13:46.484677Z",
+  "category": "technology",
+  "title": "OpenAI Launches 'Skydive': A Faster Way for AI to Control Your Computer",
+  "subtitle": "The new tool promises to complete digital tasks at record speeds, but questions about energy use and data privacy remain.",
+  "summary": {
+    "en": "OpenAI has introduced a new feature called Skydive for its macOS desktop application. This tool allows the AI to control a user's computer to complete tasks much faster than before. It uses the new GPT-6.1 Terra model to interact with apps and browsers directly. While the speed is impressive, the technology raises ongoing concerns about the environmental cost of AI. These concerns follow earlier reports about how massive data centers impact local energy and water supplies.",
+    "zh": "OpenAI 為其 macOS 桌面應用程式推出了一項名為「跳傘」的新功能。此工具允許人工智慧控制使用者的電腦，以比以往快得多的速度完成任務。它利用全新的 GPT-6.1 Terra 模型直接與應用程式及瀏覽器互動。雖然速度令人印象深刻，但這項技術引發了對人工智慧環境成本的持續擔憂。這些擔憂源於先前關於大型資料中心如何影響當地能源與水資源供應的報導。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "OpenAI has announced a major update to its ChatGPT desktop application for macOS. The company calls this new feature 'Skydive.' It is designed to take control of a user’s computer to finish tasks in a fraction of the time it would take a human. According to The Verge, this tool uses the new GPT-6.1 Terra model, which allows the AI to click through applications, edit files, and browse the internet at 17 times the speed of previous versions.",
+      "zh": "OpenAI 宣布其 macOS 版 ChatGPT 桌面應用程式迎來重大更新。該公司將這項新功能命名為「跳傘」（Skydive）。其設計目的是接管使用者的電腦，以人類完成任務所需時間的一小部分來處理工作。根據科技媒體 The Verge 報導，此工具採用全新的 GPT-6.1 Terra 模型，讓人工智慧能以比過往版本快 17 倍的速度點擊應用程式、編輯檔案及瀏覽網路。"
+    },
+    {
+      "id": "p2",
+      "en": "This update marks a significant step forward in how AI interacts with our daily digital tools. While other companies like Google, Microsoft, and Anthropic have introduced similar features in recent years, OpenAI claims that its new model is much faster. Instead of just looking at static screenshots of a desktop, the new system receives a live video feed of the screen. This allows the AI to understand what is happening in real-time and react much more quickly to user requests.",
+      "zh": "此次更新標誌著人工智慧與我們日常數位工具互動方式的一大進步。儘管 Google、微軟（Microsoft）與 Anthropic 等其他公司近年來也推出了類似功能，但 OpenAI 聲稱其新模型速度快得多。新系統不再僅是查看桌面的靜態截圖，而是接收螢幕的即時影像串流。這讓人工智慧能即時理解正在發生的狀況，並對使用者的請求做出更迅速的反應。"
+    },
+    {
+      "id": "p3",
+      "en": "One of the most helpful parts of Skydive is its ability to show the user what it is doing. The AI can place text or drawings on the screen to guide the user. For example, if a person needs help with a photo-editing tool, the AI can circle the exact button that needs to be clicked. Users can watch the process and provide feedback or instructions at any time. They can also adjust the speed of the AI’s cursor or stop the process immediately by hitting the escape key twice. OpenAI has also included safety measures, such as asking for permission before the AI sends a message or deletes a file.",
+      "zh": "「跳傘」最實用的功能之一，在於它能向使用者展示其運作過程。人工智慧可以在螢幕上放置文字或繪圖來引導使用者。例如，如果有人需要照片編輯工具方面的協助，人工智慧可以圈出必須點擊的確切按鈕。使用者可以隨時觀察過程並提供回饋或指令。他們也可以調整人工智慧游標的速度，或透過連續按兩次跳脫鍵（Escape key）立即停止程序。OpenAI 也納入了安全措施，例如在人工智慧發送訊息或刪除檔案前，會先請求許可。"
+    },
+    {
+      "id": "p4",
+      "en": "However, this new level of performance comes at a time when the tech industry is facing tough questions about the 'hidden cost' of artificial intelligence. As noted in previous reports, AI models require massive data centers to function. These facilities consume huge amounts of electricity and water to keep the powerful computers cool and running. While companies like OpenAI have started to share more information about how much energy individual AI queries use, critics argue that this does not show the full picture. They worry that the massive energy needs of these data centers put a heavy burden on local communities and power grids.",
+      "zh": "然而，這種效能提升正值科技產業面臨關於人工智慧「隱形成本」的嚴峻質疑之際。如先前報導所述，人工智慧模型需要龐大的資料中心才能運作。這些設施消耗巨量的電力與水資源，以維持強大電腦的冷卻與運作。雖然像 OpenAI 這樣的公司已開始分享更多關於個別人工智慧查詢所耗能源的資訊，但批評者認為這並未呈現全貌。他們擔心這些資料中心對能源的巨大需求，會對當地社區與電網造成沉重負擔。"
+    },
+    {
+      "id": "p5",
+      "en": "Privacy is another area that users are watching closely. According to The Verge, OpenAI states that the images, videos, and audio captured by Skydive are not stored or kept by the company. However, the system may save a transcript of the conversation or a text-based summary of what was on the screen if the AI’s safety systems flag a potentially dangerous action. This is meant to ensure that the AI is not being used to perform harmful tasks, but it highlights the balance between convenience and data security.",
+      "zh": "隱私是使用者密切關注的另一個領域。根據 The Verge 報導，OpenAI 表示「跳傘」所擷取的影像、影片與音訊並不會被該公司儲存或保留。不過，若人工智慧的安全系統標記了潛在的危險行為，系統可能會保存對話紀錄或螢幕內容的文字摘要。此舉旨在確保人工智慧未被用於執行有害任務，但也凸顯了便利性與資料安全之間的權衡。"
+    },
+    {
+      "id": "p6",
+      "en": "Looking ahead, OpenAI plans to bring Skydive to Windows computers as well, according to reports from Bloomberg. For now, the feature is available to all Pro and business premium users on macOS, though it is not yet available in the European Economic Area, Switzerland, or the UK. While the speed of Skydive is a major technical achievement, it also reminds us that AI is becoming more deeply connected to our personal work environments. As these tools become faster and more capable, the debate over their environmental impact and the amount of data they process will likely continue to grow.",
+      "zh": "展望未來，根據彭博社（Bloomberg）報導，OpenAI 計畫將「跳傘」功能帶到 Windows 電腦上。目前，該功能已開放給 macOS 上的所有專業版（Pro）與企業進階版使用者，但尚未在歐洲經濟區、瑞士或英國推出。雖然「跳傘」的速度是一項重大的技術成就，但也提醒我們，人工智慧正與我們的個人工作環境連結得更加緊密。隨著這些工具變得更快、功能更強大，關於其環境影響及處理資料量的爭論可能會持續升溫。"
+    },
+    {
+      "id": "p7",
+      "en": "Ultimately, Skydive represents a shift toward AI that does not just answer questions, but actually performs work. Whether this leads to a more efficient future or simply creates more pressure on our energy resources remains to be seen. As users begin to test these new capabilities, the tech industry will be under pressure to prove that such speed does not come at an unacceptable cost to the environment or personal privacy.",
+      "zh": "歸根究柢，「跳傘」代表了一種轉向，即人工智慧不再只是回答問題，而是實際執行工作。這究竟會引領我們走向更有效率的未來，還是僅會對我們的能源資源造成更大壓力，仍有待觀察。隨著使用者開始測試這些新功能，科技產業將面臨壓力，必須證明這種速度並非以環境或個人隱私作為無法接受的代價換來的。"
+    }
+  ],
+  "wordCount": 712,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "take control of",
+      "definitionEn": "To gain authority over or command of something.",
+      "definitionZh": "接管、控制。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "這裡指 AI 接管電腦的操作權限。文中：It is designed to take control of a user’s computer to finish tasks in a fraction of the time it would take a human."
+    },
+    {
+      "term": "fraction",
+      "definitionEn": "A small part or amount of something.",
+      "definitionZh": "一小部分。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見於數學（分數），這裡指極短的時間。文中：It is designed to take control of a user’s computer to finish tasks in a fraction of the time it would take a human."
+    },
+    {
+      "term": "flag",
+      "definitionEn": "To mark or identify something as important or requiring attention.",
+      "definitionZh": "標記、標示。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（旗幟），這裡指系統標記出有問題的行為。文中：However, the system may save a transcript of the conversation or a text-based summary of what was on the screen if the AI’s safety systems flag a potentially dangerous action."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "publishedAt": "2026-12-14T19:00:00Z"
+    }
+  ],
+  "story": {
+    "id": "environmental-impact-of-ai-data-centers",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "environmental-impact-of-ai-data-centers-dec-2026",
+        "title": "The Hidden Cost of AI: What Data Centers Mean for Our Communities",
+        "publishedAt": "2026-12-13T09:38:46.783671Z",
+        "category": "technology",
+        "summaryEn": "Artificial intelligence requires massive data centers that consume significant amounts of electricity and water. While companies like OpenAI are sharing data on individual AI queries, critics argue this hides the true impact on local communities. These facilities are often built quickly, leading to large, unattractive structures that some experts call architectural failures. The rapid growth of the AI industry has created a tension between the need for speed and the desire for better community planning. Ultimately, the environmental and visual footprint of these centers remains a growing concern for residents near these sites."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific safety mechanism does the article mention for stopping the Skydive feature while it is in operation?",
+      "options": {
+        "A": "Clicking a 'stop' button on the screen",
+        "B": "Pressing the escape key twice",
+        "C": "Closing the application window",
+        "D": "Disconnecting the computer from the internet"
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段，使用者可以透過連續按兩次 Escape 鍵來立即停止 AI 的操作。選項 A 雖然提到 AI 會在螢幕上畫圈指導，但並未提及有專門的停止按鈕。選項 C 與 D 皆為錯誤的推論，文中未提及這些操作方式作為安全機制。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the information provided, why might some users be concerned about the privacy implications of the Skydive feature?",
+      "options": {
+        "A": "Because the AI stores all live video feeds of the user's screen permanently",
+        "B": "Because the AI is capable of deleting files without any user permission",
+        "C": "Because certain actions can trigger the system to record and save text-based summaries of the user's screen",
+        "D": "Because the AI is required to share all user data with the European Economic Area"
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第五段，雖然 OpenAI 表示不會儲存影像與音訊，但若系統偵測到潛在危險行為，會儲存對話紀錄或螢幕上的文字摘要，這顯示了便利性與隱私之間的權衡。選項 A 錯誤，因為公司聲明不會儲存影片；選項 B 錯誤，因為文中提到刪除檔案前會先徵求許可；選項 D 與文章內容無關。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fourth paragraph, what does the phrase 'hidden cost' refer to?",
+      "options": {
+        "A": "The subscription fee paid by Pro and business users",
+        "B": "The financial loss caused by AI errors in photo editing",
+        "C": "The environmental impact caused by the energy and resource consumption of data centers",
+        "D": "The cost of purchasing new hardware to run the GPT-6.1 model"
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文中在第四段提到 'hidden cost' 是指 AI 模型運作背後，數據中心消耗大量電力與水資源來冷卻設備，這些對環境的負擔並非直接反映在使用者體驗上。選項 A 是指付費方案，非隱藏成本；選項 B 與 D 皆為對文章內容的錯誤解讀，並非文中提到的隱藏成本。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of the article regarding the new Skydive feature?",
+      "options": {
+        "A": "It is a revolutionary tool that will make all human workers obsolete",
+        "B": "It is primarily designed to help users in the European Economic Area improve their productivity",
+        "C": "It represents a shift toward more capable AI that performs work, but it raises significant concerns about privacy and environmental impact",
+        "D": "It is the fastest AI model ever created, and its energy efficiency makes it a perfect solution for modern businesses"
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章整體架構先介紹 Skydive 的功能與速度，隨後轉向討論其帶來的環境負擔與隱私疑慮，最後總結其代表 AI 從「回答問題」轉向「執行工作」的趨勢，並強調科技發展需考量這些代價。選項 A 過於誇大；選項 B 與事實相反（文中提到歐洲目前無法使用）；選項 D 忽略了文中對於環境影響的批判。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
