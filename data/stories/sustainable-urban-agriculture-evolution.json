@@ -1,0 +1,37 @@
+{
+  "id": "sustainable-urban-agriculture-evolution",
+  "title": "The Global Evolution of Sustainable Urban Agriculture",
+  "subtitle": "Exploring how cities are transforming into productive landscapes to ensure food security and climate resilience.",
+  "description": "This series examines the rise of urban farming, from community gardens to high-tech vertical farms. It highlights how cities are addressing supply chain vulnerabilities and environmental sustainability through local food production.",
+  "category": "society",
+  "status": "active",
+  "updatedAt": "2026-12-14T15:15:26.659356Z",
+  "cadence": "5-part reading path. Complete series available.",
+  "articles": [
+    {
+      "slug": "sustainable-urban-agriculture-evolution-part-1",
+      "label": "Part 1",
+      "note": "Explain the historical shift of urban agriculture from wartime 'Victory Gardens' to modern sustainable infrastructure."
+    },
+    {
+      "slug": "sustainable-urban-agriculture-evolution-part-2",
+      "label": "Part 2",
+      "note": "Identify the stakeholders: from grassroots community groups to venture-backed vertical farming startups."
+    },
+    {
+      "slug": "sustainable-urban-agriculture-evolution-part-3",
+      "label": "Part 3",
+      "note": "Focus on the technological innovations (hydroponics, AI-controlled environments) that made urban farming scalable."
+    },
+    {
+      "slug": "sustainable-urban-agriculture-evolution-part-4",
+      "label": "Part 4",
+      "note": "Examine the socio-economic impacts, including food deserts, local job creation, and health outcomes."
+    },
+    {
+      "slug": "sustainable-urban-agriculture-evolution-part-5",
+      "label": "Part 5",
+      "note": "Discuss the future of urban agriculture, policy challenges, and the potential for integration into smart city designs."
+    }
+  ]
+}
