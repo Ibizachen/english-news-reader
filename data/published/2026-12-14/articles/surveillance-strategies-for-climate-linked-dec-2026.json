@@ -1,0 +1,166 @@
+{
+  "id": "2026-12-14-surveillance-strategies-for-climate-linked",
+  "slug": "surveillance-strategies-for-climate-linked-dec-2026",
+  "publishedAt": "2026-12-14T09:58:33.319365Z",
+  "category": "public-health",
+  "title": "Using Climate Data to Stop Disease Before It Starts",
+  "subtitle": "Scientists use weather patterns to predict and prevent outbreaks of dangerous diseases.",
+  "summary": {
+    "en": "Experts are using climate data to predict disease outbreaks linked to extreme weather. A powerful climate event known as a Super El Niño is currently raising global temperatures. This warming creates perfect conditions for mosquitoes that carry serious illnesses like Rift Valley Fever. By tracking weather patterns, scientists can provide early warnings to health officials. These warnings allow for preventative actions, such as vaccination, to save lives and protect livestock.",
+    "zh": "專家正利用氣候數據來預測與極端天氣相關的疾病爆發。目前，一種被稱為「超級聖嬰現象」的強大氣候事件正導致全球氣溫升高。這種暖化現象為攜帶裂谷熱等嚴重疾病的蚊蟲創造了完美條件。透過追蹤天氣型態，科學家能為衛生官員提供早期預警。這些預警能讓相關單位採取疫苗接種等預防措施，進而挽救生命並保護牲畜。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "As the world experiences the highest rise in sea surface temperatures ever recorded, scientists are warning of a 'Super El Niño.' This intense warm phase of the El Niño–Southern Oscillation—a natural climate cycle that moves between warm, cool, and neutral phases—is causing global concern. According to Ars Technica, this event is not just a weather problem; it is a major public health challenge. The rising temperatures and resulting heavy rainfall create perfect environments for mosquitoes and other insects that carry diseases.",
+      "zh": "隨著全球海面溫度經歷有紀錄以來的最高升幅，科學家們正針對「超級聖嬰現象」發出警告。聖嬰—南方振盪現象是一種在溫暖、涼爽與中性階段之間循環的自然氣候週期，而這次強烈的暖化階段正引起全球關注。根據科技媒體 Ars Technica 的報導，這不僅是天氣問題，更是一項重大的公共衛生挑戰。氣溫升高與隨之而來的強降雨，為蚊蟲及其他傳播疾病的昆蟲創造了完美的生存環境。"
+    },
+    {
+      "id": "p2",
+      "en": "This update follows previous reports on how climate cycles like El Niño lead to serious health risks. When Pacific sea-surface temperatures rise by 3.6 degrees Fahrenheit or more, the risk of climate-sensitive diseases, such as Rift Valley Fever (RVF), malaria, and cholera, increases significantly. RVF is a viral disease that is common in parts of sub-Saharan Africa. It can be devastating for local livestock, and humans can become infected by consuming products from sick animals or through mosquito bites.",
+      "zh": "這項最新消息延續了先前關於聖嬰現象等氣候週期如何導致嚴重健康風險的報導。當太平洋海面溫度上升華氏三點六度（約攝氏二度）或以上時，對氣候敏感的疾病風險，例如裂谷熱、瘧疾與霍亂，都會顯著增加。裂谷熱是一種在撒哈拉沙漠以南非洲部分地區常見的病毒性疾病。它對當地牲畜具有毀滅性影響，人類則可能因食用病畜產品或遭蚊蟲叮咬而受到感染。"
+    },
+    {
+      "id": "p3",
+      "en": "However, there is hope that better surveillance can help us stay ahead of these threats. Geospatial scientist Assaf Anyamba, who works at NASA, has shown that it is possible to predict these outbreaks before they happen. In 2016, Anyamba and his colleague Kenneth Linthicum visited wetlands in Kenya known as 'dambos.' These are shallow, grassy areas that fill with water during heavy rains, making them ideal places for mosquitoes to lay eggs. During their visit, they found many mosquitoes that carry the RVF virus.",
+      "zh": "然而，更好的監測機制有望幫助我們預先防範這些威脅。任職於美國國家航空暨太空總署（NASA）的地理空間科學家阿薩夫·安揚巴（Assaf Anyamba）已證實，在疫情爆發前進行預測是可行的。二〇一六年，安揚巴與同事肯尼斯·林西庫姆（Kenneth Linthicum）造訪了肯亞被稱為「丹波」的濕地。這些是淺層且長滿草的區域，在豪雨期間會積水，成為蚊蟲產卵的理想場所。在造訪期間，他們發現了許多攜帶裂谷熱病毒的蚊子。"
+    },
+    {
+      "id": "p4",
+      "en": "Despite the high number of mosquitoes, there was no outbreak of the disease that year. Ars Technica reports that this was because of a successful early warning system. Five months before the mosquitoes appeared, Anyamba analyzed weather patterns and predicted the heavy rainfall that would follow. He shared this information with Kenya’s ministries of public health and livestock. Because they had this warning, officials were able to start a vaccination program for animals early. This preventative action successfully stopped the disease from spreading to people or causing a large loss of livestock.",
+      "zh": "儘管蚊蟲數量龐大，但該年並未爆發疫情。Ars Technica 報導指出，這是因為一套成功的早期預警系統發揮了作用。在蚊蟲出現的五個月前，安揚巴分析了天氣型態，並預測隨後將出現強降雨。他將此資訊分享給肯亞的公共衛生與畜牧部門。由於獲得了這項預警，官員們得以提早啟動動物疫苗接種計畫。這種預防性措施成功阻止了疾病傳播給人類，也避免了牲畜的大量損失。"
+    },
+    {
+      "id": "p5",
+      "en": "This strategy of using satellite data and weather analysis to predict disease is becoming more important as the planet warms. By understanding how climate cycles affect the environment, health agencies can move from reacting to outbreaks to preventing them entirely. This is a shift in how we manage public health, focusing on early intervention rather than waiting for people or animals to get sick.",
+      "zh": "隨著地球暖化，這種利用衛星數據與天氣分析來預測疾病的策略正變得日益重要。透過了解氣候週期如何影響環境，衛生機構可以從「疫情爆發後才反應」轉變為「完全預防疫情」。這是公共衛生管理方式的一大轉變，重點在於早期介入，而非等待人類或動物生病後才採取行動。"
+    },
+    {
+      "id": "p6",
+      "en": "While the current Super El Niño presents a difficult challenge, the success of past efforts provides a clear path forward. Experts emphasize that the key is constant monitoring of the environment. By watching for the specific conditions that allow disease-carrying insects to thrive, governments can act quickly to protect their citizens. This includes not only vaccination but also better public education and preparation in areas that are most likely to be affected by flooding or extreme weather.",
+      "zh": "雖然目前的超級聖嬰現象帶來了艱鉅挑戰，但過去的成功經驗為未來指明了清晰的方向。專家強調，關鍵在於對環境進行持續監測。透過觀察那些有利於傳染病媒介昆蟲繁衍的特定條件，政府可以迅速採取行動以保護國民。這不僅包括疫苗接種，還包括在最容易受洪水或極端天氣影響的地區，加強公眾教育與準備工作。"
+    },
+    {
+      "id": "p7",
+      "en": "As we look to the future, the integration of climate science and public health will remain essential. The ability to forecast where and when a disease might appear gives officials the time they need to prepare. Whether it is through protecting livestock in Africa or managing the risk of malaria and cholera in other parts of the world, the goal remains the same: to use our knowledge of the earth to keep populations safe. As the climate continues to change, these surveillance strategies will be a critical tool in our global health toolkit.",
+      "zh": "展望未來，氣候科學與公共衛生的整合將持續至關重要。預測疾病可能出現的時間與地點的能力，為官員爭取了必要的準備時間。無論是保護非洲的牲畜，還是管理世界其他地區的瘧疾與霍亂風險，目標始終如一：利用我們對地球的了解來確保人類安全。隨著氣候持續變遷，這些監測策略將成為我們全球衛生工具箱中不可或缺的關鍵工具。"
+    }
+  ],
+  "wordCount": 668,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "stay ahead of",
+      "definitionEn": "To prevent something from happening or to be prepared for something before it becomes a problem.",
+      "definitionZh": "預先防範；領先於（問題或威脅）",
+      "partOfSpeech": "idiom",
+      "noteZh": "常見於競賽語境，這裡指在威脅發生前做好準備。文中：However, there is hope that better surveillance can help us stay ahead of these threats."
+    },
+    {
+      "term": "carry",
+      "definitionEn": "To be infected with or have the ability to transmit a disease.",
+      "definitionZh": "攜帶（病菌或病毒）",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「搬運、攜帶物品」，這裡指生物體內帶有病原體。文中：The rising temperatures and resulting heavy rainfall create perfect environments for mosquitoes and other insects that carry diseases."
+    },
+    {
+      "term": "shift",
+      "definitionEn": "A change in position, direction, or tendency.",
+      "definitionZh": "轉變；改變",
+      "partOfSpeech": "noun",
+      "noteZh": "常見作動詞（移動），這裡作名詞使用，指觀念或策略的改變。文中：This is a shift in how we manage public health, focusing on early intervention rather than waiting for people or animals to get sick."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "publishedAt": "2026-12-13T12:05:14Z"
+    }
+  ],
+  "story": {
+    "id": "public-health-risks-of-el-ni-o-events",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "public-health-risks-of-el-ni-o-events-dec-2026",
+        "title": "Why El Niño Weather Patterns Can Lead to Serious Health Risks",
+        "publishedAt": "2026-12-13T22:14:00.265060Z",
+        "category": "public-health",
+        "summaryEn": "El Niño is a natural climate cycle that causes Pacific Ocean temperatures to rise. This change in weather often leads to heavy rainfall and flooding in many parts of the world. These conditions create perfect environments for mosquitoes and other insects to breed. Experts use satellite data to track these patterns and warn governments about potential disease outbreaks. By acting early with vaccinations, health officials can protect both animals and people from serious illness."
+      },
+      {
+        "slug": "cdc-updates-official-measles-death-count-dec-2026",
+        "title": "US Health Agency Updates Official Measles Death Count",
+        "publishedAt": "2026-12-12T11:50:38.329211Z",
+        "category": "public-health",
+        "summaryEn": "The Centers for Disease Control and Prevention has updated its official measles death count to 17. This change follows months of disagreement between state and federal officials. Previously, the agency had removed several deaths from its records under orders from Health Secretary Robert F. Kennedy Jr. A new, standardized definition for measles deaths has now been adopted to ensure consistency across the country. Public health experts hope this move will provide more accurate information during the ongoing outbreak."
+      },
+      {
+        "slug": "us-healthcare-costs-and-measles-risk-dec-2026",
+        "title": "Public Health Updates: Measles Deaths and Rising Healthcare Costs",
+        "publishedAt": "2026-12-12T22:14:03.723333Z",
+        "category": "public-health",
+        "summaryEn": "The CDC has officially updated its measles death count to 17, ending a period of disagreement between state and federal officials. This change follows the creation of a new national definition for measles-related deaths. Meanwhile, healthcare experts are raising concerns about the high cost of medical care in the United States. Public health leaders are also focusing on the risks of measles in adults. These developments highlight the complex challenges facing the American healthcare system today."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific action was taken in Kenya in 2016 that successfully prevented an outbreak of Rift Valley Fever?",
+      "options": {
+        "A": "They drained the 'dambos' wetlands to prevent mosquitoes from laying eggs.",
+        "B": "They implemented an early vaccination program for local livestock.",
+        "C": "They increased public education regarding the consumption of animal products.",
+        "D": "They used satellite data to spray insecticides in areas predicted to have heavy rainfall."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據第四段，Assaf Anyamba 預測到降雨後，將資訊分享給肯亞政府，政府隨即啟動了動物疫苗接種計畫，成功阻止疫情擴散。選項 A 錯誤，文中提到 dambos 是濕地，但並未說將其排乾。選項 C 錯誤，文中雖提到感染途徑，但並未說明 2016 年採取了公衛教育。選項 D 錯誤，文中並未提及噴灑殺蟲劑的行動。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the article, what can be inferred about the relationship between climate cycles and public health?",
+      "options": {
+        "A": "Climate cycles are the primary cause of all global viral disease outbreaks.",
+        "B": "Public health agencies are currently unable to influence the impact of climate-sensitive diseases.",
+        "C": "Proactive environmental monitoring can mitigate the health risks associated with climate-driven weather changes.",
+        "D": "The 'Super El Niño' is primarily a concern for livestock rather than human populations."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章第五段與第七段指出，透過衛星數據與天氣分析，公共衛生機構可以從「被動反應」轉向「主動預防」，顯示環境監測能有效降低氣候變遷帶來的健康風險。選項 A 太過絕對，文中僅提到氣候敏感疾病。選項 B 錯誤，文章強調透過預測是可以影響結果的。選項 D 錯誤，文章明確指出這對人類健康也是重大挑戰。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what does the word 'toolkit' mean as used in the phrase 'a critical tool in our global health toolkit'?",
+      "options": {
+        "A": "A collection of methods and resources available to address a specific problem.",
+        "B": "A physical container holding medical instruments for doctors.",
+        "C": "A digital software program used for calculating climate data.",
+        "D": "A set of physical tools used by scientists to collect mosquito samples."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在此語境下，'toolkit' 是比喻用法，指為了達成某種目標（全球健康）所能運用的一系列策略、技術與資源。選項 B 是字面上的誤解，非文中含義。選項 C 雖然提到數據，但 toolkit 範圍更廣，不限於軟體。選項 D 錯誤，文中並未提到實體工具箱，這是對詞彙的過度具象化解讀。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of the article?",
+      "options": {
+        "A": "The Super El Niño is the most dangerous climate event in recorded history.",
+        "B": "Mosquitoes are the only major threat to human health during climate-related disasters.",
+        "C": "Scientists are struggling to find ways to predict the impact of climate change on health.",
+        "D": "Integrating climate science and surveillance can help prevent disease outbreaks before they occur."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。文章核心在於探討如何利用氣候預測技術來預防疾病，從肯亞的案例到未來的展望，皆強調「預防勝於治療」的策略。選項 A 雖然文中提到氣溫高，但並非文章主旨。選項 B 錯誤，文中提到多種疾病，且未稱蚊子是唯一威脅。選項 C 與文意相反，科學家已證明預測是可行的，並非在掙扎。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
