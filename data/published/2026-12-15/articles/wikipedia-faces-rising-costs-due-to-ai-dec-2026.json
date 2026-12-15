@@ -1,0 +1,151 @@
+{
+  "id": "2026-12-15-wikipedia-faces-rising-costs-due-to-ai",
+  "slug": "wikipedia-faces-rising-costs-due-to-ai-dec-2026",
+  "publishedAt": "2026-12-15T22:13:44.159224Z",
+  "category": "technology",
+  "title": "Wikipedia Faces Rising Costs as AI Demand Changes the Tech World",
+  "subtitle": "The organization behind the world's largest encyclopedia is struggling with a massive increase in hardware expenses.",
+  "summary": {
+    "en": "Wikipedia's publisher is facing a major financial challenge due to the rising cost of computer hardware. The Wikimedia Foundation reports that its annual hardware spending has tripled to $13 million. This increase is largely driven by the massive growth of AI data centers, which are consuming global chip supplies. Despite these pressures, the foundation remains committed to hosting its own servers to protect user privacy. The situation highlights how the rapid expansion of artificial intelligence is affecting even non-profit organizations.",
+    "zh": "維基百科的發行單位正因電腦硬體成本上漲而面臨重大財務挑戰。維基媒體基金會報告指出，其年度硬體支出已成長至一千三百萬美元，達到原先的三倍。這波漲勢主要受人工智慧資料中心的大規模擴張所驅動，這些中心正消耗全球的晶片供應。儘管面臨這些壓力，基金會仍致力於自行託管伺服器以保護使用者隱私。此情況凸顯了人工智慧的快速擴張，正如何影響包括非營利組織在內的各個層面。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Wikipedia is one of the most important websites in the world, providing free information to millions of people every day. However, the organization that runs it, the Wikimedia Foundation, is currently facing a difficult financial situation. According to Ars Technica, the foundation is dealing with significantly higher hardware costs. This problem has emerged as a direct result of the rapid growth of artificial intelligence and the massive demand for the computer chips needed to power it.",
+      "zh": "維基百科（Wikipedia）是世界上最重要的網站之一，每天為數百萬人提供免費資訊。然而，營運該網站的維基媒體基金會（Wikimedia Foundation）目前正面臨嚴峻的財務困境。根據科技媒體 Ars Technica 報導，該基金會正處理硬體成本大幅攀升的問題。這個問題的出現，直接源於人工智慧的快速發展，以及驅動這些技術所需的電腦晶片需求量激增。"
+    },
+    {
+      "id": "p2",
+      "en": "For many years, the Wikimedia Foundation has managed its own technology infrastructure. Instead of using large commercial cloud providers, the organization keeps its projects on about 2,500 of its own servers. This strategy has historically helped the foundation keep its expenses low while ensuring that user privacy remains a top priority. For a long time, this approach worked very well, and the organization’s hardware budget remained relatively stable even as Wikipedia grew in popularity.",
+      "zh": "多年來，維基媒體基金會一直自行管理其技術基礎設施。該組織並未採用大型商業雲端供應商的服務，而是將旗下專案託管在約兩千五百台自有的伺服器上。從歷史來看，這項策略協助基金會將支出維持在低檔，同時確保使用者隱私始終是首要考量。長期以來，這種做法運作得相當順利，即便維基百科的受歡迎程度不斷提升，該組織的硬體預算仍保持相對穩定。"
+    },
+    {
+      "id": "p3",
+      "en": "However, the rise of AI has changed the landscape of the technology market. Ars Technica reports that the Wikimedia Foundation’s annual hardware purchases have jumped from between $4 million and $5 million in recent years to $13 million this fiscal year. This means that the organization’s hardware costs have tripled since December 2025. In a blog post published on December 11, 2026, the foundation noted that there is currently no sign that these high prices will go down in the near future.",
+      "zh": "然而，人工智慧的興起改變了科技市場的版圖。Ars Technica 報導指出，維基媒體基金會的年度硬體採購費用，已從近年來的四百萬至五百萬美元，暴增至本會計年度的一千三百萬美元。這意味著該組織的硬體成本自二零二五年十二月以來已成長為原先的三倍。在二零二六年十二月十一日發布的一篇部落格文章中，基金會指出，目前沒有跡象顯示這些高昂的價格在短期內會下降。"
+    },
+    {
+      "id": "p4",
+      "en": "The core of the problem is the intense competition for hardware. As large technology companies build massive data centers to support AI-powered chatbots and other advanced systems, they are buying up a huge amount of the world's supply of computer chips. This high demand makes it much more expensive for everyone else to buy the equipment they need, from large organizations like the Wikimedia Foundation to regular consumers looking for new laptops or smartphones.",
+      "zh": "問題的核心在於對硬體的激烈競爭。隨著大型科技公司為了支援人工智慧聊天機器人及其他先進系統而興建龐大的資料中心，他們正大量收購全球的電腦晶片供應。這種高需求使得其他所有人購買所需設備的成本大幅增加，無論是像維基媒體基金會這樣的大型組織，還是尋求購買新筆記型電腦或智慧型手機的一般消費者，都深受影響。"
+    },
+    {
+      "id": "p5",
+      "en": "Beyond the cost of the hardware itself, the Wikimedia Foundation must also manage several other ongoing infrastructure expenses. These include paying for rack space, electricity for power and cooling, and network connectivity. Additionally, the organization must continue to pay its technical staff, who are essential for maintaining the servers and ensuring that Wikipedia stays online and accessible to the public. The combination of these rising costs creates a challenging environment for a non-profit that relies on donations and careful budgeting.",
+      "zh": "除了硬體本身的成本外，維基媒體基金會還必須管理其他幾項持續性的基礎設施支出。這些費用包括支付機櫃空間租金、電力與冷卻系統的電費，以及網路連線費用。此外，該組織還必須持續支付技術人員的薪資，他們對於維護伺服器並確保維基百科能維持上線且讓大眾順利存取至關重要。這些不斷攀升的成本加總起來，對於依賴捐款與謹慎編列預算的非營利組織而言，創造了一個極具挑戰性的環境。"
+    },
+    {
+      "id": "p6",
+      "en": "This situation highlights a broader trend in the technology industry. While AI is creating new possibilities, it is also putting a strain on the physical infrastructure that the internet depends on. For an organization like the Wikimedia Foundation, which operates on a non-profit model, these market shifts can have a direct impact on its ability to provide free, high-quality information. The foundation is now forced to navigate a world where the cost of maintaining its independence has become much higher than it was just a few years ago.",
+      "zh": "這種情況凸顯了科技產業中一個更廣泛的趨勢。雖然人工智慧創造了新的可能性，但也對網際網路所依賴的實體基礎設施造成了壓力。對於像維基媒體基金會這樣以非營利模式運作的組織來說，這些市場變動可能會直接影響其提供免費、高品質資訊的能力。基金會現在被迫在一個新世界中摸索，在這個世界裡，維持獨立性的成本已比幾年前高出許多。"
+    },
+    {
+      "id": "p7",
+      "en": "As the demand for AI continues to grow, it remains to be seen how the Wikimedia Foundation will adapt its long-term strategy. For now, the organization continues to prioritize its traditional model of self-hosting, even as the financial pressure increases. The story of Wikipedia’s rising costs serves as a reminder that the digital world is deeply connected to physical resources, and when those resources become scarce, even the most popular websites feel the impact.",
+      "zh": "隨著人工智慧的需求持續成長，維基媒體基金會將如何調整其長期策略仍有待觀察。目前，即便財務壓力日益沉重，該組織仍持續優先採取其傳統的自行託管模式。維基百科成本上升的故事提醒我們，數位世界與實體資源有著深厚的連結，當這些資源變得稀缺時，即使是最受歡迎的網站也會感受到衝擊。"
+    }
+  ],
+  "wordCount": 612,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "power",
+      "definitionEn": "To provide the energy or electricity needed for a machine or system to operate.",
+      "definitionZh": "為（機器或系統）提供動力或電力。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（力量），這裡作動詞用。文中：This problem has emerged as a direct result of the rapid growth of artificial intelligence and the massive demand for the computer chips needed to power it."
+    },
+    {
+      "term": "landscape",
+      "definitionEn": "The general situation or environment in a particular area of activity.",
+      "definitionZh": "（某個領域的）局勢、環境或概況。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見作名詞（風景），這裡指科技市場的整體局勢。文中：However, the rise of AI has changed the landscape of the technology market."
+    },
+    {
+      "term": "buying up",
+      "definitionEn": "To buy as much of a supply of something as possible, often causing it to become scarce.",
+      "definitionZh": "大量收購，買光（某種資源）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "由動詞 buy 和副詞 up 組成，表示將市場上的供應量大量買走。文中：As large technology companies build massive data centers to support AI-powered chatbots and other advanced systems, they are buying up a huge amount of the world's supply of computer chips."
+    },
+    {
+      "term": "strain",
+      "definitionEn": "A state of pressure or difficulty caused by a heavy demand or burden.",
+      "definitionZh": "壓力、負擔。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見作動詞（拉緊），這裡作名詞，形容基礎設施承受的壓力。文中：While AI is creating new possibilities, it is also putting a strain on the physical infrastructure that the internet depends on."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "publishedAt": "2026-12-15T18:49:20Z"
+    }
+  ],
+  "story": {
+    "id": "wikipedia-faces-rising-costs-due-to-ai",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What is the specific change in the Wikimedia Foundation's annual hardware spending according to the report mentioned in the article?",
+      "options": {
+        "A": "It has decreased from $13 million to $5 million.",
+        "B": "It has increased from a range of $4-5 million to $13 million.",
+        "C": "It has remained stable at $5 million per year for the last three years.",
+        "D": "It has tripled since the foundation began using commercial cloud providers."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。文章第三段明確指出，維基媒體基金會的年度硬體採購費用已從近年來的 400 萬至 500 萬美元，大幅攀升至本財年的 1300 萬美元。選項 A 與文章描述的趨勢完全相反。選項 C 錯誤，因為文章指出費用已經大幅增加而非保持穩定。選項 D 錯誤，因為文章第二段提到基金會一直以來都選擇自行維護伺服器，並未使用大型商業雲端供應商。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the information provided, why might the Wikimedia Foundation's commitment to self-hosting become increasingly difficult to maintain?",
+      "options": {
+        "A": "Because the foundation lacks the technical staff required to maintain its own servers.",
+        "B": "Because the foundation is planning to switch to a commercial cloud provider soon.",
+        "C": "Because the competition for hardware resources has made the foundation's independent infrastructure model significantly more expensive.",
+        "D": "Because users are demanding that Wikipedia switch to AI-powered chatbots."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章第四段與第六段提到，大型科技公司為了 AI 需求大量搶購晶片，導致硬體市場競爭激烈，價格飆升。由於基金會堅持自行託管（self-hosting）的模式，必須自行購買硬體，因此直接承受了市場價格上漲的壓力，這使得維持獨立架構的成本變得極高。選項 A 與文章內容矛盾，文章提到他們仍有技術人員。選項 B 在文中並未提及。選項 D 為無中生有，文章並未提到使用者要求 AI 功能。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what does the word 'scarce' mean as used in the context of physical resources?",
+      "options": {
+        "A": "Abundant and easily accessible.",
+        "B": "Limited in supply and hard to find.",
+        "C": "Extremely expensive but widely available.",
+        "D": "Technologically outdated and useless."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章脈絡，由於 AI 產業對晶片的巨大需求，導致市場上的硬體設備供不應求，因此形容這些資源變成了「scarce」（稀缺的）。選項 A 與原意相反。選項 C 雖提到價格昂貴，但「scarce」強調的是供應量不足而非僅是價格問題。選項 D 與文章提到的硬體需求無關，這些資源並非過時，而是因為太過熱門導致取得困難。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central message of this article regarding the Wikimedia Foundation and the rise of AI?",
+      "options": {
+        "A": "The Wikimedia Foundation is successfully using AI to reduce its operational costs.",
+        "B": "The growth of AI is creating a crisis for small tech companies but not for non-profits.",
+        "C": "The Wikimedia Foundation is closing down because it can no longer afford to pay for electricity.",
+        "D": "The rapid expansion of AI is causing a hardware shortage that threatens the financial stability of non-profit organizations like Wikipedia."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。本文主旨探討 AI 產業的快速發展如何導致全球硬體資源（如晶片）供不應求，進而推高了自行維護伺服器的維基媒體基金會的營運成本，對其非營利模式構成挑戰。選項 A 與事實相反，AI 反而增加了成本。選項 B 錯誤，文章正是以非營利組織為例說明其受到的衝擊。選項 C 誇大了事實，文章僅提到面臨財務壓力，並未提到要關閉網站。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
