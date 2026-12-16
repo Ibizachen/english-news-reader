@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-16-fda-approval-of-unproven-cancer-blood-test",
+  "slug": "fda-approval-of-unproven-cancer-blood-test-dec-2026",
+  "publishedAt": "2026-12-16T22:13:46.960578Z",
+  "category": "health",
+  "title": "New Cancer Blood Test Receives FDA Approval Despite Expert Concerns",
+  "subtitle": "Health officials approve a new screening tool for people over 50, but some researchers worry about its accuracy.",
+  "summary": {
+    "en": "The FDA has officially approved a new blood test designed to detect dozens of cancer types. The test, called Galleri, looks for DNA fragments in the blood to identify potential cancer cells. While company leaders call this a landmark moment, many experts remain cautious due to poor results in clinical trials. The test often misses early-stage cancers and may cause unnecessary worry through false-positive results. Patients are advised to continue following standard cancer screening advice from their doctors.",
+    "zh": "美國食品藥物管理局已正式核准一項旨在偵測數十種癌症的新型血液檢測。這項名為 Galleri 的檢測透過分析血液中的去氧核醣核酸片段，來辨識潛在的癌細胞。儘管公司高層稱此為里程碑時刻，但許多專家因其在臨床試驗中表現不佳而保持謹慎。該檢測經常遺漏早期癌症，且可能因偽陽性結果造成不必要的擔憂。建議病患持續遵循醫師提供的標準癌症篩檢建議。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "The United States Food and Drug Administration (FDA) recently announced the approval of a new blood test that can screen for dozens of types of cancer. This test is intended for people aged 50 and older. It is the first time the government agency has given official approval to a multi-cancer detection test, which is a tool designed to find signs of many different cancers at once using a single blood sample.",
+      "zh": "美國食品藥物管理局（FDA）近期宣布核准一項新型血液檢測，可用於篩檢數十種癌症。這項檢測適用於五十歲及以上的族群。這是該政府機構首次正式核准「多癌篩檢」檢測，這是一種旨在透過單次血液樣本，同時找出多種癌症跡象的工具。"
+    },
+    {
+      "id": "p2",
+      "en": "According to Ars Technica, the test, known as Galleri, is produced by a biotechnology company based in California called Grail. Although it has been available for purchase since 2021 through a legal loophole—a way to avoid certain rules—this new FDA approval marks the first time the regulator has officially supported the product. Following the announcement, the company stated that it would lower the price of the test from $950 to $800 to help more people afford it.",
+      "zh": "根據科技媒體 Ars Technica 報導，這項名為 Galleri 的檢測是由位於加州的生物科技公司 Grail 所生產。雖然自二零二一年起，該產品便透過法律漏洞（即規避特定規範的方式）上市販售，但此次獲得食品藥物管理局的核准，標誌著該監管機構首次正式背書此項產品。在消息宣布後，該公司表示將把檢測價格從九百五十美元調降至八百美元，以減輕民眾負擔。"
+    },
+    {
+      "id": "p3",
+      "en": "Michelle Tarver, the director of the FDA’s Center for Devices and Radiological Health, described the approval as a landmark moment for cancer screening. She noted that for the first time, doctors and patients have an FDA-approved option to look for cancer signals across many different types, including those that do not currently have a recommended screening test. Grail CEO Josh Ofman also celebrated the news, calling it a defining moment for the field of cancer detection.",
+      "zh": "食品藥物管理局器材與放射健康中心主任蜜雪兒·塔佛（Michelle Tarver）形容此次核准是癌症篩檢領域的里程碑。她指出，這是醫師與病患首次擁有經該局核准的選項，能針對多種不同癌症進行篩檢，包括目前尚無建議篩檢方式的癌症。Grail 執行長喬許·歐夫曼（Josh Ofman）也對此消息表示慶賀，稱其為癌症檢測領域的決定性時刻。"
+    },
+    {
+      "id": "p4",
+      "en": "The test works by analyzing DNA fragments that may have been released into the blood by cancer cells. By using a process called next-generation sequencing, the test looks for specific chemical patterns on the DNA that are unique to cancer. The company claims that this method can identify approximately 100 different types of cancer.",
+      "zh": "該檢測的運作原理是分析癌細胞可能釋放到血液中的去氧核醣核酸（DNA）片段。透過一種稱為「次世代定序」的程序，檢測會尋找 DNA 上癌症特有的化學模式。該公司聲稱，此方法能辨識約一百種不同的癌症。"
+    },
+    {
+      "id": "p5",
+      "en": "Despite the excitement from the company and the FDA, many experts are expressing caution. The main goal of such tests is to diagnose cancer early, before it causes symptoms or spreads to other parts of the body. When cancer is found early, it is usually much easier to treat. However, experts are worried because the test has not performed well in large clinical trials—research studies that test if a medical treatment is safe and effective.",
+      "zh": "儘管該公司與食品藥物管理局對此感到振奮，許多專家仍持保留態度。這類檢測的主要目標是在癌症引發症狀或擴散至身體其他部位前，及早進行診斷。若能及早發現癌症，通常治療會容易許多。然而，專家擔憂的是，該檢測在大型臨床試驗（即測試醫療處置是否安全有效的研究）中的表現並不理想。"
+    },
+    {
+      "id": "p6",
+      "en": "Ars Technica reports that in one large trial, the test failed to find cancers early. In a smaller trial, the test missed 65 percent of cancer cases. Furthermore, experts have pointed out that the test is much better at finding late-stage cancers than early-stage ones. This is a significant problem because the primary purpose of a screening tool is to catch the disease before it becomes advanced.",
+      "zh": "Ars Technica 報導指出，在一項大型試驗中，該檢測未能及早發現癌症。在另一項小型試驗中，該檢測遺漏了百分之六十五的癌症病例。此外，專家指出，該檢測在發現晚期癌症方面的表現，遠優於早期癌症。這是一個嚴重的問題，因為篩檢工具的主要目的，是在疾病惡化前將其揪出。"
+    },
+    {
+      "id": "p7",
+      "en": "Another major concern is the risk of inaccurate results. The test can produce false-positive results, which happen when the test says a patient has cancer even though they do not. This can lead to unnecessary alarm, extra medical testing, and stressful procedures. Conversely, the test can also produce false-negative results, which happen when the test says a person is healthy even though they actually have cancer. This can give patients a false sense of security, causing them to ignore symptoms or skip other important medical checkups.",
+      "zh": "另一個主要隱憂是檢測結果不準確的風險。該檢測可能產生「偽陽性」結果，也就是檢測顯示病患罹癌，但實際上並未罹癌。這可能導致不必要的恐慌、額外的醫療檢查以及令人壓力的醫療程序。反之，該檢測也可能產生「偽陰性」結果，即檢測顯示受檢者健康，但實際上卻患有癌症。這可能讓病患產生虛假的安全感，導致他們忽略症狀或跳過其他重要的醫療檢查。"
+    },
+    {
+      "id": "p8",
+      "en": "Because of these risks, the FDA has provided clear guidance for the public. The agency noted that patients who take the test and receive a result saying “No Cancer Signal Detected” should not assume they are completely healthy. Instead, they must continue to follow all routine cancer screening recommendations provided by their doctors. The test is meant to be an additional tool, not a replacement for standard medical care.",
+      "zh": "由於這些風險，食品藥物管理局已向大眾提供明確指引。該局指出，接受檢測後收到「未偵測到癌症訊號」結果的病患，不應假設自己完全健康。相反地，他們必須持續遵循醫師建議的所有常規癌症篩檢。該檢測旨在作為額外的輔助工具，而非取代標準醫療照護。"
+    },
+    {
+      "id": "p9",
+      "en": "As the healthcare industry moves forward with this new technology, the debate over its effectiveness is likely to continue. While the ability to screen for many cancers with a simple blood draw is an attractive idea, the medical community remains focused on the need for more reliable data. For now, experts suggest that patients should talk carefully with their doctors about whether this test is right for them, keeping in mind its limitations and the importance of traditional screening methods.",
+      "zh": "隨著醫療產業持續推動這項新技術，關於其有效性的辯論預計將持續下去。雖然能透過簡單抽血篩檢多種癌症的概念相當吸引人，但醫學界仍聚焦於需要更多可靠數據的需求。目前，專家建議病患應與醫師仔細討論此檢測是否適合自己，並謹記其侷限性以及傳統篩檢方法的重要性。"
+    }
+  ],
+  "wordCount": 712,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "loophole",
+      "definitionEn": "A small mistake or gap in a law or rule that allows people to avoid following it.",
+      "definitionZh": "法律漏洞、空子。",
+      "partOfSpeech": "noun",
+      "noteZh": "此詞常指法律或規則上的漏洞，非字面上的「洞」。文中：Although it has been available for purchase since 2021 through a legal loophole—a way to avoid certain rules—this new FDA approval marks the first time the regulator has officially supported the product."
+    },
+    {
+      "term": "catch",
+      "definitionEn": "To discover or find something, especially a disease, at an early stage.",
+      "definitionZh": "（及早）發現、察覺（疾病）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「捕捉」（如抓球），這裡指在疾病惡化前發現。文中：This is a significant problem because the primary purpose of a screening tool is to catch the disease before it becomes advanced."
+    },
+    {
+      "term": "draw",
+      "definitionEn": "The act of taking blood from a person's body for medical testing.",
+      "definitionZh": "抽血。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見作動詞「畫」或「拉」，這裡作名詞指「抽血」。文中：While the ability to screen for many cancers with a simple blood draw is an attractive idea, the medical community remains focused on the need for more reliable data."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "publishedAt": "2026-12-15T23:33:33Z"
+    }
+  ],
+  "story": {
+    "id": "fda-approval-of-unproven-cancer-blood-test",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what is the primary reason the FDA's recent approval of the Galleri test is considered significant?",
+      "options": {
+        "A": "It is the first time a cancer test has been made available to the public for purchase.",
+        "B": "It is the first time the FDA has officially approved a test capable of detecting multiple types of cancer at once.",
+        "C": "It is the first cancer screening tool that is completely free for patients aged 50 and older.",
+        "D": "It is the first time a biotechnology company has been allowed to use a legal loophole to sell medical products."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。文章第一段明確指出，這是政府機構首次正式核准「多重癌症檢測工具」（multi-cancer detection test）。選項 A 錯誤，因為文章第二段提到該測試自 2021 年起就已透過法律漏洞公開販售。選項 C 錯誤，因為文章提到價格僅是從 950 美元降至 800 美元，並非免費。選項 D 錯誤，法律漏洞並非核准的理由，而是核准前該產品存在的方式。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the effectiveness of the Galleri test in clinical practice?",
+      "options": {
+        "A": "It is highly reliable for identifying early-stage cancers before symptoms appear.",
+        "B": "It is expected to replace traditional cancer screening methods within a few years.",
+        "C": "Its performance in clinical trials suggests it may not be as effective as its developers claim.",
+        "D": "It is primarily designed to treat late-stage cancers rather than detect them."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據文章第五、六段，儘管公司對產品感到興奮，但專家指出該測試在臨床試驗中表現不佳，尤其在早期癌症檢測上失準，且更擅長發現晚期癌症。這顯示其實際效能與開發商的宣稱存在落差。選項 A 與文章內容矛盾；選項 B 錯誤，因為文章第八段強調該測試是輔助工具而非替代品；選項 D 錯誤，其目的是篩檢而非治療。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the second paragraph, what does the phrase 'legal loophole' mean?",
+      "options": {
+        "A": "A formal regulation that requires companies to lower their prices.",
+        "B": "A gap or ambiguity in the law that allows someone to bypass a rule.",
+        "C": "A new government policy that encourages biotechnology innovation.",
+        "D": "A strict requirement that all new medical tests must be approved by the FDA."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。在文中，legal loophole 指的是一種法律上的漏洞或灰色地帶，讓公司在尚未取得 FDA 正式核准前，仍能合法銷售產品。選項 A、C、D 皆與「繞過規則」的定義不符，且文中並未提到政府鼓勵或強制此類行為，僅是描述該公司利用此方式先進入市場。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "Which of the following best summarizes the main message of the article?",
+      "options": {
+        "A": "The FDA's approval of the Galleri test guarantees that cancer can now be detected early.",
+        "B": "The Galleri test is a revolutionary product that will soon make traditional cancer screenings obsolete.",
+        "C": "While the new multi-cancer blood test is a technological milestone, it faces significant skepticism regarding its reliability and practical use.",
+        "D": "Biotechnology companies are now more powerful than the FDA in determining which medical tests are safe for the public."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。全文結構先介紹 FDA 核准的新技術，隨後轉向專家對其臨床表現、誤報率及潛在風險的擔憂，並強調其作為輔助工具的定位。選項 A 過於樂觀，忽略了文章後段的警告；選項 B 與文中「非替代品」的觀點衝突；選項 D 則過度解讀，文章並未討論公司與政府的權力對比，僅聚焦於該產品的有效性爭議。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}

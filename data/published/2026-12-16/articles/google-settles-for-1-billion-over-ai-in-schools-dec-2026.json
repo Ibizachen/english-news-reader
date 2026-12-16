@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-16-google-settles-for-1-billion-over-ai-in-schools",
+  "slug": "google-settles-for-1-billion-over-ai-in-schools-dec-2026",
+  "publishedAt": "2026-12-16T22:13:46.960578Z",
+  "category": "technology",
+  "title": "Google to Pay $1 Billion After Schools Reject AI Tools",
+  "subtitle": "The tech giant will now allow schools and parents to turn off artificial intelligence features following a major legal settlement.",
+  "summary": {
+    "en": "Google has agreed to pay a $1 billion settlement to the Federal Trade Commission. The company faced accusations of unfairly adding artificial intelligence to tools used by children. Schools and parents will now have the power to turn off these AI features. This decision follows months of pressure from lawmakers, parents, and large school districts. The agreement is the largest penalty ever for violating children's online privacy laws.",
+    "zh": "Google 已同意支付十億美元與聯邦貿易委員會達成和解。該公司先前遭指控不公平地將人工智慧加入兒童使用的工具中。現在，學校與家長將有權關閉這些人工智慧功能。這項決定是在立法者、家長與大型學區施加數月壓力後所做出的。該協議是因違反兒童網路隱私法規而被處以的最高罰款。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Google announced on Wednesday that it will allow schools to turn off artificial intelligence (AI) features in its search engine. This change comes after the company reached a $1 billion settlement with the Federal Trade Commission (FTC), a government agency that protects consumer rights. The FTC accused Google of unfairly adding AI tools to software used by children without giving parents or schools a way to stop it.",
+      "zh": "Google 於週三宣布，將允許學校關閉其搜尋引擎中的人工智慧功能。這項變更是在該公司與聯邦貿易委員會（Federal Trade Commission, FTC）達成十億美元和解協議後所做出的。聯邦貿易委員會是一個負責保護消費者權益的政府機構，該機構指控 Google 在未提供家長或學校任何拒絕選項的情況下，不公平地將人工智慧工具加入兒童使用的軟體中。"
+    },
+    {
+      "id": "p2",
+      "en": "For many months, Google insisted that its search engine and its AI features could not be separated. However, this new agreement marks a major change in that position. In the coming months, K-12 schools around the world will be able to choose a version of Google Search that does not include AI Overviews or other AI components. Parents will also be able to make the same choice for their children’s accounts at home.",
+      "zh": "過去數月以來，Google 一直堅稱其搜尋引擎與人工智慧功能無法分開。然而，這項新協議標誌著該公司立場的重大轉變。在未來幾個月內，全球各地的國民義務教育學校將能選擇使用不包含「人工智慧概覽」或其他人工智慧組件的 Google 搜尋版本。家長也能為家中兒童的帳戶做出同樣的選擇。"
+    },
+    {
+      "id": "p3",
+      "en": "According to NPR News, this $1 billion penalty is the largest amount ever charged for breaking a federal law regarding children’s online privacy. The FTC stated that Google pushed its AI-powered chatbot onto children without getting permission from their parents. Christopher Mufarrige, the director of the FTC’s Bureau of Consumer Protection, said that parents, not technology companies, should decide how their children interact with new technology. He added that the settlement shows the high price companies will pay when they try to take control away from parents.",
+      "zh": "根據美國國家公共廣播電台（NPR News）報導，這筆十億美元的罰款是因違反聯邦兒童網路隱私法規而被處以的最高金額。聯邦貿易委員會指出，Google 在未取得家長許可的情況下，強行將其人工智慧聊天機器人推向兒童。聯邦貿易委員會消費者保護局局長穆法里奇（Christopher Mufarrige）表示，應該由家長而非科技公司來決定孩子如何與新科技互動。他補充說，這項和解協議顯示了企業若試圖從家長手中奪走主導權，將付出高昂的代價。"
+    },
+    {
+      "id": "p4",
+      "en": "Google is a very important provider of technology in American classrooms. Beyond its popular student laptops, known as Chromebooks, the company provides many apps for homework and communication between teachers and students. In November, Google said that students would not be allowed to use the company’s search engine unless their school system also agreed to use its artificial intelligence tools. This decision caused a large amount of anger among school officials, lawmakers, and parents.",
+      "zh": "Google 是美國校園中非常重要的科技供應商。除了廣受學生歡迎的筆記型電腦 Chromebook 外，該公司還提供許多用於作業以及師生溝通的應用程式。去年十一月，Google 曾表示，除非學校系統同意使用其人工智慧工具，否則學生將無法使用該公司的搜尋引擎。這項決定在學校官員、立法者與家長之間引發了強烈不滿。"
+    },
+    {
+      "id": "p5",
+      "en": "Many of the largest school districts in the United States, including those in New York City and Los Angeles, said they were looking for other search engines to use instead of Google. Some districts even decided to stop using AI features in Google searches on their own. Ars Technica reports that the pressure did not just come from the government. Employees at Google also protested the company's plans, and parents in eight states filed a lawsuit in a Texas federal court to stop the use of Google’s AI in education products.",
+      "zh": "美國許多大型學區，包括紐約市與洛杉磯的學區，皆表示正在尋找其他搜尋引擎來取代 Google。有些學區甚至自行決定停止在 Google 搜尋中使用人工智慧功能。科技媒體 Ars Technica 報導指出，壓力不僅來自政府。Google 內部的員工也對公司的計畫提出抗議，而八個州的家長更在德州聯邦法院提起訴訟，試圖阻止 Google 在教育產品中使用人工智慧。"
+    },
+    {
+      "id": "p6",
+      "en": "As part of the settlement, Google must also delete personal information it collected from children through its AI tool, Gemini, unless it has received proper permission from parents. The company has also agreed to create a new program to make sure its future AI tools follow the Children’s Online Privacy Protection Rule, which is a set of regulations designed to keep children safe on the internet.",
+      "zh": "作為和解協議的一部分，Google 還必須刪除透過其人工智慧工具 Gemini 從兒童身上收集的個人資訊，除非已取得家長的適當許可。該公司也同意建立一項新計畫，以確保其未來的人工智慧工具符合《兒童網路隱私保護規則》，這是一套旨在保障兒童網路安全的法規。"
+    },
+    {
+      "id": "p7",
+      "en": "School officials and groups representing parents welcomed the news. Many felt that the decision was a victory for local communities. They argued that schools should be the ones to decide what technology is used in the classroom, rather than large technology companies. For now, the agreement provides a clear path for schools to opt out—or choose not to participate—in the use of AI tools. This change is expected to be implemented globally in the near future, giving parents and teachers more control over the digital tools used by students every day.",
+      "zh": "學校官員與家長團體對此消息表示歡迎。許多人認為這項決定是地方社區的勝利。他們主張，應該由學校而非大型科技公司來決定課堂上使用何種科技。目前，這項協議為學校提供了一條明確的途徑，讓他們可以選擇不參與人工智慧工具的使用。預計這項變更將在不久的將來於全球實施，讓家長與教師能對學生每天使用的數位工具擁有更多掌控權。"
+    }
+  ],
+  "wordCount": 638,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "pushed",
+      "definitionEn": "To force someone to accept or use something.",
+      "definitionZh": "強迫、硬塞（某事物給某人）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作物理上的「推」，這裡指強行推銷或強迫使用。文中：The FTC stated that Google pushed its AI-powered chatbot onto children without getting permission from their parents."
+    },
+    {
+      "term": "opt out",
+      "definitionEn": "To choose not to participate in something.",
+      "definitionZh": "選擇退出、不參加。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "由動詞 opt 和副詞 out 組成，意思無法從單字拆解得知。文中：For now, the agreement provides a clear path for schools to opt out—or choose not to participate—in the use of AI tools."
+    },
+    {
+      "term": "settlement",
+      "definitionEn": "An official agreement intended to resolve a dispute or lawsuit.",
+      "definitionZh": "和解協議。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見於地理（定居點），這裡指法律上的和解。文中：This change comes after the company reached a $1 billion settlement with the Federal Trade Commission (FTC), a government agency that protects consumer rights."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+      "publishedAt": "2026-12-16T22:01:42Z"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "publishedAt": "2026-12-16T17:49:10Z"
+    }
+  ],
+  "story": {
+    "id": "google-settles-for-1-billion-over-ai-in-schools",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What was Google's initial policy regarding the use of its search engine in classrooms as of November?",
+      "options": {
+        "A": "Schools were required to pay an extra fee to disable AI features.",
+        "B": "Students could only use the search engine if their school also used Google's AI tools.",
+        "C": "Schools were allowed to choose between different versions of Google Search.",
+        "D": "Google mandated that all students must use AI-powered Chromebooks for homework."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第四段，Google 在十一月時曾聲明，除非學校系統同意使用其 AI 工具，否則學生將無法使用該公司的搜尋引擎。選項 A 文中未提及費用問題。選項 C 是目前的改變，而非十一月時的政策。選項 D 雖然提到 Chromebook，但並未強制要求所有學生使用 AI 功能。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the article, why did major school districts like New York City and Los Angeles consider switching to other search engines?",
+      "options": {
+        "A": "They wanted to save money by avoiding the $1 billion settlement cost.",
+        "B": "They were dissatisfied with the performance of Google's search results.",
+        "C": "They felt that Google was forcing unwanted technology into their educational environment.",
+        "D": "They believed other search engines offered better privacy protection for teachers."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章第四段與第五段提到，Google 強制要求學校使用 AI 工具引發了官員與家長的憤怒，導致許多學區尋找替代方案。這顯示學校反對的是 Google 強制推銷技術、剝奪學校自主權的行為。選項 A 不正確，罰款是由 Google 支付而非學校。選項 B 文中未提及搜尋引擎效能問題。選項 D 雖然隱含隱私疑慮，但文中強調的是「控制權」而非其他搜尋引擎的品質。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what does the phrase 'opt out' mean as used in the context of the agreement?",
+      "options": {
+        "A": "To choose not to participate in or use a specific service.",
+        "B": "To request a refund for a previously purchased product.",
+        "C": "To force a company to change its future business strategy.",
+        "D": "To improve the quality of technology in the classroom."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。文中提到「opt out—or choose not to participate」，直接定義了該詞彙意指選擇不參與或不使用某項服務。選項 B 與退款無關。選項 C 描述的是整個訴訟的結果，而非 opt out 的定義。選項 D 與提升技術品質無關，opt out 強調的是「拒絕」或「退出」的權利。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of the article?",
+      "options": {
+        "A": "Google is launching a new, safer version of its search engine for all users globally.",
+        "B": "The FTC has banned all AI technology in American classrooms to protect students.",
+        "C": "Google must pay a large fine because its AI tools were found to be ineffective for students.",
+        "D": "A legal settlement now allows schools and parents to control whether AI features are used in Google Search."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。本文主旨圍繞在 Google 因強制推行 AI 工具而被 FTC 罰款，並最終達成協議，允許學校與家長自行決定是否開啟 AI 功能。選項 A 忽略了這是「被迫」的改變。選項 B 錯誤，FTC 並未全面禁止 AI，僅要求提供選擇權。選項 C 錯誤，罰款是因為未經家長許可將 AI 推向兒童，而非 AI 工具本身「無效」。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-16-us-states-sue-ai-giants-over-safety-risks",
+  "slug": "us-states-sue-ai-giants-over-safety-risks-dec-2026",
+  "publishedAt": "2026-12-16T22:13:46.960578Z",
+  "category": "economics",
+  "title": "US States Take Legal Action Against Major AI Companies Over Safety Concerns",
+  "subtitle": "A group of state leaders argues that the race to build powerful AI is putting public safety at risk.",
+  "summary": {
+    "en": "A group of U.S. states has filed a lawsuit against nine major AI companies from the U.S. and China. The states claim that these companies are building powerful technologies that could damage banking and healthcare systems. They argue that the companies are prioritizing speed over safety in their rush to lead the industry. The lawsuit asks the court to force these companies to allow independent experts to test their models. AI companies have responded by defending their safety practices while agreeing that more government oversight is needed.",
+    "zh": "一群美國州政府已對九家來自美國與中國的大型人工智慧公司提起訴訟。這些州政府主張，這些公司正在開發強大的技術，可能損害銀行與醫療保健系統。他們認為，這些公司在爭奪產業領先地位的過程中，將速度置於安全之上。訴訟要求法院強制這些公司允許獨立專家對其模型進行測試。人工智慧公司則回應稱，他們捍衛自身的安全實踐，同時也同意需要更多的政府監管。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "A group of U.S. states has started a major legal battle against some of the world’s biggest technology companies. On Wednesday, officials from Rhode Island, Kentucky, New Mexico, and New Hampshire filed a lawsuit in federal court. They are targeting nine companies, including U.S.-based giants like OpenAI, Google, Meta, Anthropic, and SpaceX, as well as Chinese firms such as Alibaba, DeepSeek, Moonshot AI, and Z.ai.",
+      "zh": "一群美國州政府已針對全球數家大型科技公司發起重大的法律訴訟。週三，來自羅德島州、肯塔基州、新墨西哥州與新罕布夏州的官員向聯邦法院遞交訴狀。他們將矛頭指向九家公司，包括美國本土的科技巨頭如 OpenAI、Google、Meta、Anthropic 與 SpaceX，以及中國的阿里巴巴 (Alibaba)、DeepSeek、月之暗面 (Moonshot AI) 與 Z.ai 等企業。"
+    },
+    {
+      "id": "p2",
+      "en": "The lawsuit claims that these companies are developing artificial intelligence that is becoming too powerful to control. According to NPR, the states argue that these technologies pose serious risks to important systems, such as banking, healthcare, and other critical infrastructure—the basic services that keep a country running. The officials believe that the companies are so focused on winning the race to create the best AI that they are ignoring necessary safety measures.",
+      "zh": "該訴訟指控這些公司所開發的人工智慧技術已強大到難以控制的地步。根據美國國家公共廣播電台 (NPR) 的報導，這些州政府主張，相關技術對銀行、醫療保健及其他關鍵基礎設施（即維持國家運作的基本服務）構成了嚴重風險。官員們認為，這些公司過度專注於爭奪頂尖人工智慧的開發競賽，以至於忽略了必要的安全措施。"
+    },
+    {
+      "id": "p3",
+      "en": "\"Defendants' desires to 'win' the frontier AI race—and their willingness to forgo safety measures that might slow their speed—all but guarantee they will continue to build increasingly dangerous AI unless required to stop,\" the legal complaint states. The attorneys general, who are the top legal officers for their states, argue that the court must act now to prevent \"catastrophic damage\" before it happens. They are concerned that these advanced models could cause harm to the public if they are not properly tested.",
+      "zh": "法律訴狀中指出：「被告渴望在人工智慧競賽中『勝出』，且為了追求速度而不惜放棄安全措施，這幾乎保證了除非被迫停止，否則他們將持續打造日益危險的人工智慧。」各州的檢察長作為該州最高法律官員，主張法院必須立即採取行動，以在「災難性損害」發生前予以阻止。他們擔憂若這些先進模型未經妥善測試，可能會對大眾造成傷害。"
+    },
+    {
+      "id": "p4",
+      "en": "Republican Attorney General Russell Coleman of Kentucky explained that while AI has the potential to change our lives and the economy for the better, this progress cannot come at the cost of public safety. He clarified that the lawsuit is not focused on the basic AI tools that most people use for daily internet searches or simple chats. Instead, the legal action targets high-risk technologies that have the potential to disrupt essential services like hospitals and financial systems.",
+      "zh": "肯塔基州共和黨籍檢察長柯爾曼 (Russell Coleman) 解釋，雖然人工智慧有潛力改善我們的生活與經濟，但這種進步不能以犧牲公共安全為代價。他澄清，此訴訟並非針對大多數人用於日常網路搜尋或簡單對話的基礎人工智慧工具，而是鎖定那些可能擾亂醫院與金融系統等必要服務的高風險技術。"
+    },
+    {
+      "id": "p5",
+      "en": "This legal action is part of a larger effort to hold technology companies responsible for the potential dangers of their products. In recent years, states have used similar legal strategies against social media companies, arguing that the way those platforms are designed can harm users. Now, the focus has shifted to AI. The lawsuit alleges that the companies have acted with negligence and have violated laws meant to protect children's privacy online. The states are asking the court to force these companies to adopt new safety practices, including having independent experts audit—or carefully check—their advanced models before they are released to the public.",
+      "zh": "這項法律行動是促使科技公司為其產品潛在危險負責的更大規模努力之一。近年來，各州曾對社群媒體公司採取類似的法律策略，主張這些平台的設計方式可能傷害使用者。如今，焦點已轉向人工智慧。訴訟指控這些公司行為疏忽，並違反了旨在保護兒童網路隱私的法律。各州要求法院強制這些公司採取新的安全規範，包括在先進模型發布前，必須由獨立專家進行審計或嚴格檢查。"
+    },
+    {
+      "id": "p6",
+      "en": "New Hampshire Attorney General John Formella, also a Republican, stated that the goal is to create a fair and safe environment for everyone. He noted that the states want to provide a mechanism to impose safety requirements on all major industry players. By doing this, they hope to ensure that every company operates on a safe and equal competitive landscape.",
+      "zh": "同樣身為共和黨籍的新罕布夏州檢察長佛梅拉 (John Formella) 表示，目標是為所有人創造一個公平且安全的環境。他指出，各州希望建立一套機制，對所有主要的產業參與者實施安全要求。透過此舉，他們期望確保每家公司都能在安全且平等的競爭環境中運作。"
+    },
+    {
+      "id": "p7",
+      "en": "In response to the lawsuit, some companies have spoken out. Anthropic, one of the firms named in the suit, said that it agrees with the states that AI needs strong government oversight. A spokesperson for Anthropic, Liz Fusco, stated that independent evaluation of the most advanced models should be required by law. However, the company disagreed with the specific claims made in the lawsuit. Ms. Fusco noted that safety is central to how they build their technology. She explained that Anthropic tests its models for dangerous capabilities before they are released, publishes its findings, and works with independent evaluators to check its work. The other companies named in the lawsuit did not provide a comment to NPR.",
+      "zh": "針對這項訴訟，部分公司已做出回應。名列被告的 Anthropic 公司表示，認同各州對於人工智慧需要強而有力的政府監管之看法。Anthropic 發言人佛斯可 (Liz Fusco) 表示，法律應強制要求對最先進的模型進行獨立評估。然而，該公司不同意訴訟中的具體指控。佛斯可指出，安全是他們開發技術的核心。她解釋，Anthropic 在模型發布前會針對危險能力進行測試、公開研究結果，並與獨立評估機構合作以檢驗其成果。訴訟中提到的其他公司則未向 NPR 提供評論。"
+    },
+    {
+      "id": "p8",
+      "en": "The outcome of this case could change how AI is developed in the future. If the court agrees with the states, it could force companies to slow down their development process to allow for more testing. This would be a significant shift for an industry that has moved very quickly to release new and more powerful tools. For now, the legal process will continue as both sides prepare to argue their positions in court, highlighting the ongoing tension between the desire for technological innovation and the need to keep the public safe.",
+      "zh": "此案的結果可能會改變未來人工智慧的開發方式。若法院支持這些州政府的立場，可能會迫使公司放慢開發進程以進行更多測試。對於一個為了發布更新、更強大工具而快速前進的產業來說，這將是一個重大的轉變。目前，隨著雙方準備在法庭上辯論各自立場，法律程序將持續進行，這也凸顯了追求技術創新與維護公共安全需求之間持續存在的緊張關係。"
+    }
+  ],
+  "wordCount": 732,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "all but",
+      "definitionEn": "Almost completely; very nearly.",
+      "definitionZh": "幾乎；差不多。",
+      "partOfSpeech": "idiom",
+      "noteZh": "容易誤讀為「除了...之外」，但在這裡表示「幾乎」。文中：Defendants' desires to 'win' the frontier AI race—and their willingness to forgo safety measures that might slow their speed—all but guarantee they will continue to build increasingly dangerous AI unless required to stop,"
+    },
+    {
+      "term": "forgo",
+      "definitionEn": "To decide not to have or do something that you would like to have or do.",
+      "definitionZh": "放棄；割捨。",
+      "partOfSpeech": "verb",
+      "noteZh": "此詞在正式法律或商業語境中較常見，指主動放棄某項權利或機會。文中：Defendants' desires to 'win' the frontier AI race—and their willingness to forgo safety measures that might slow their speed—all but guarantee they will continue to build increasingly dangerous AI unless required to stop,"
+    },
+    {
+      "term": "at the cost of",
+      "definitionEn": "If you do something at the cost of something else, you achieve the first thing but lose or damage the second thing.",
+      "definitionZh": "以...為代價。",
+      "partOfSpeech": "idiom",
+      "noteZh": "這裡用來強調追求科技進步不能犧牲公共安全。文中：Republican Attorney General Russell Coleman of Kentucky explained that while AI has the potential to change our lives and the economy for the better, this progress cannot come at the cost of public safety."
+    },
+    {
+      "term": "spoken out",
+      "definitionEn": "To express an opinion publicly, especially in order to protest or defend something.",
+      "definitionZh": "公開發表意見；大聲疾呼。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "並非字面上的「說出來」，而是指公開表達立場。文中：In response to the lawsuit, some companies have spoken out."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "publishedAt": "2026-12-16T13:00:03Z"
+    }
+  ],
+  "story": {
+    "id": "us-states-sue-ai-giants-over-safety-risks",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the lawsuit, what specific action are the states requesting the court to take regarding the development of AI models?",
+      "options": {
+        "A": "To ban the use of all AI tools for internet searches and daily tasks.",
+        "B": "To mandate that companies have independent experts audit their advanced models before public release.",
+        "C": "To force technology companies to shut down their operations in the U.S. and China.",
+        "D": "To require companies to pay financial compensation to the states for past negligence."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第五段，州政府要求法院強制這些科技公司採取新的安全措施，其中包括「讓獨立專家在高級模型發布給公眾之前進行審核（audit）」。選項 A 錯誤，因為第四段明確指出訴訟不針對一般大眾使用的基礎 AI 工具。選項 C 錯誤，文中並未要求關閉公司。選項 D 錯誤，文中雖然提到 negligence（疏忽），但重點在於要求改變安全程序，而非要求賠償。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the states' view on the current 'frontier AI race'?",
+      "options": {
+        "A": "They believe the race is beneficial for the economy and should be encouraged.",
+        "B": "They think the race is primarily driven by Chinese companies rather than U.S. firms.",
+        "C": "They believe that the pressure to be the first to innovate is leading companies to compromise on public safety.",
+        "D": "They believe the race is already over and that the most dangerous models have already been released."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第三段，州政府認為科技公司為了贏得 AI 競賽，願意犧牲可能拖慢速度的安全措施，這暗示了他們認為這種「競賽」心態直接威脅到了公眾安全。選項 A 與文章主旨相反，州政府認為這帶來風險。選項 B 錯誤，因為文章提到訴訟對象同時包含美國與中國公司。選項 D 錯誤，文章提到的是為了防止「未來的」災難，而非認為災難已經發生。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the third paragraph, what does the word 'forgo' mean in the context of the companies' actions?",
+      "options": {
+        "A": "To prioritize or emphasize something.",
+        "B": "To decide not to use or do something that you would normally do.",
+        "C": "To speed up the completion of a difficult task.",
+        "D": "To argue against a legal requirement."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。在文中「willingness to forgo safety measures」意指公司為了追求速度，選擇「放棄」或「捨棄」必要的安全措施。選項 A 與文意相反。選項 C 雖提到速度，但 forgo 本身並非加速的意思。選項 D 與此詞彙的定義無關。此詞彙在文中強調的是公司為了利益而主動放棄安全規範的行為。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary purpose of the legal action taken by the U.S. states?",
+      "options": {
+        "A": "To prove that AI technology is inherently evil and should be banned entirely.",
+        "B": "To settle a trade dispute between U.S. and Chinese technology firms.",
+        "C": "To highlight the disagreement between Republican and Democratic attorneys general.",
+        "D": "To establish legal oversight that ensures AI companies prioritize public safety over rapid development."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。整篇文章的核心在於描述多個州政府發起訴訟，目的是為了要求 AI 公司在追求技術創新時，必須將公眾安全納入考量，並建立法規來強制執行安全審核。選項 A 過於極端，文中並未主張全面禁止。選項 B 錯誤，這是一場關於安全與監管的法律戰，而非貿易爭端。選項 C 錯誤，文中提到兩位共和黨檢察長，並未提及政黨間的衝突。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
