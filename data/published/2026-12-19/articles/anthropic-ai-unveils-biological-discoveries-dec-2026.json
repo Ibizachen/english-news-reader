@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-19-anthropic-ai-unveils-biological-discoveries",
+  "slug": "anthropic-ai-unveils-biological-discoveries-dec-2026",
+  "publishedAt": "2026-12-19T01:15:13.745540Z",
+  "category": "technology",
+  "title": "Anthropic Uses AI to Find New Biological Discoveries",
+  "subtitle": "The company is inviting scientists to test hundreds of AI-generated ideas with $100 million in funding.",
+  "summary": {
+    "en": "The AI company Anthropic has used its model, Claude, to identify hundreds of potential new biological discoveries. These findings were made by analyzing large amounts of public genetic data over two months. Anthropic is now offering $100 million in grants to help scientists test these ideas in real laboratories. While some findings look promising, the company admits that some theories might be incorrect or already known. This project marks a new step in using artificial intelligence to speed up scientific research.",
+    "zh": "人工智慧公司 Anthropic 利用其模型「克勞德」識別出數百項潛在的生物學新發現。這些成果是透過分析兩個月內大量的公開基因數據所獲得。Anthropic 目前提供一億美元的補助金，協助科學家在真實實驗室中測試這些構想。雖然部分發現看起來很有前景，但該公司承認有些理論可能是錯誤的，或是早已為人所知。此專案標誌著利用人工智慧加速科學研究的新里程碑。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Artificial intelligence is changing how we look at science. Recently, the AI company Anthropic announced that its AI model, Claude, has identified hundreds of potential new discoveries in the field of biology. According to BBC Technology, thousands of Claude agents spent two months looking at public genomic data—the complete set of genetic instructions in an organism. By doing this, the AI found tens of thousands of possible patterns, suggesting that some living things use their DNA in ways scientists did not know before.",
+      "zh": "人工智慧正在改變我們看待科學的方式。近期，人工智慧公司 Anthropic 宣布其模型「克勞德 (Claude)」已在生物學領域識別出數百項潛在的新發現。根據英國廣播公司 (BBC) 科技版報導，數千個克勞德代理程式花費兩個月時間檢視公開的基因組數據，即生物體內完整的遺傳指令集。透過此舉，該人工智慧發現了數萬種可能的模式，顯示某些生物使用去氧核糖核酸 (DNA) 的方式是科學家過去未曾知曉的。"
+    },
+    {
+      "id": "p2",
+      "en": "Anthropic has organized these findings into an open list called \"Claude Conjectures.\" A conjecture is a theory or a claim that has not yet been proven. These ideas cover many areas of biological research. For example, the AI identified a gene in the human brain that was previously unknown. It also found genes that might explain why sharks have such a strong sense of smell. According to Anthropic, the company’s own scientists have already started testing some of these theories in their laboratory in San Francisco. They have found evidence to support four of these discoveries, including a new family of enzymes—proteins that help speed up chemical reactions—that can cut DNA.",
+      "zh": "Anthropic 將這些研究結果整理成一份名為「克勞德推論 (Claude Conjectures)」的公開清單。推論是指尚未經證實的理論或主張。這些觀點涵蓋了生物研究的許多領域。例如，該人工智慧識別出人類大腦中一個先前未知的基因。它也發現了可能解釋鯊魚為何擁有如此強大嗅覺的基因。根據 Anthropic 的說法，該公司的科學家已開始在位於舊金山的實驗室中測試其中一些理論。他們已找到證據支持其中四項發現，包括一個能切割 DNA 的新型酵素家族，即有助於加速化學反應的蛋白質。"
+    },
+    {
+      "id": "p3",
+      "en": "To move these ideas forward, Anthropic is asking for help from the wider scientific community. As reported by Ars Technica, the company is offering up to $100 million in research grants to scientists who want to investigate these conjectures. Each project can receive $120,000 in cash and additional credits to use the Claude AI. Anthropic plans to start reviewing applications for this funding in early January. The company believes that AI has reached a level where it is good at spotting patterns, which allows it to suggest genuinely useful ideas for scientific study.",
+      "zh": "為了推動這些構想，Anthropic 正向廣大的科學界尋求協助。據科技媒體 Ars Technica 報導，該公司提供高達一億美元的研究補助金，給予有意深入研究這些推論的科學家。每個專案可獲得十二萬美元的現金，以及使用克勞德人工智慧的額外點數。Anthropic 計畫於一月初開始審核這些資金的申請。該公司認為，人工智慧已達到擅長識別模式的程度，這使其能夠為科學研究提出真正有用的觀點。"
+    },
+    {
+      "id": "p4",
+      "en": "However, this new approach is not without challenges. Ars Technica noted that while Anthropic’s CEO has a background in biophysics, some members of the scientific community feel uncomfortable with AI companies deciding what research is important. Unlike mathematics, where an AI might suggest a proof, biology requires testing ideas in the real world. Because of this, Anthropic needs outside experts to run the experiments necessary to confirm if their AI-generated ideas are correct. The company has been careful to note that some of the theories in its catalogue will likely turn out to be false or may have already been discovered by other researchers.",
+      "zh": "然而，這種新方法並非沒有挑戰。Ars Technica 指出，儘管 Anthropic 的執行長具備生物物理學背景，但部分科學界人士對於由人工智慧公司決定何種研究具備重要性感到不安。與數學不同，數學領域的人工智慧或許能提出證明，但生物學需要透過現實世界的實驗來驗證想法。因此，Anthropic 需要外部專家進行必要的實驗，以確認其人工智慧生成的觀點是否正確。該公司謹慎地表示，其目錄中的部分理論很可能最終被證明是錯誤的，或者可能已被其他研究人員發現。"
+    },
+    {
+      "id": "p5",
+      "en": "This is not the first time Anthropic has used its AI for complex scientific tasks. Earlier this year, a mathematician working with the company claimed to have used Claude to work on the Riemann hypothesis. This is a famous, unsolved problem in mathematics that has puzzled experts for nearly 170 years. The mathematician, Levent Alpöge, spent six weeks using the AI to develop a proof. If this proof is confirmed, it would be one of the most important moments in the history of mathematics.",
+      "zh": "這並非 Anthropic 首次將其人工智慧用於複雜的科學任務。今年稍早，一位與該公司合作的數學家聲稱，他利用克勞德研究「黎曼猜想 (Riemann hypothesis)」。這是一個困擾專家近一百七十年的著名數學難題。該位數學家阿爾波格 (Levent Alpöge) 花了六週時間利用該人工智慧來發展證明。若此證明獲得證實，將成為數學史上最重要的時刻之一。"
+    },
+    {
+      "id": "p6",
+      "en": "For the biology project, Anthropic used a method they call \"genome gazing.\" This involves giving Claude up to 64,000 letters of raw DNA data and asking it to find interesting patterns without using any special scientific software. After the AI suggests these patterns, human scientists at Anthropic review and refine them to see which ones are truly new. By sharing these findings, Anthropic hopes to speed up the pace of discovery. Whether these AI-generated ideas will lead to major medical breakthroughs remains to be seen, but the offer of significant funding is likely to attract many researchers to test the limits of what AI can contribute to science.",
+      "zh": "針對這項生物學專案，Anthropic 使用了一種他們稱為「基因組凝視 (genome gazing)」的方法。這涉及提供克勞德多達六萬四千個字母的原始 DNA 數據，並要求它在不使用任何特殊科學軟體的情況下找出有趣的模式。在人工智慧提出這些模式後，Anthropic 的人類科學家會進行審查與精煉，以確認哪些發現是真正創新的。透過分享這些研究結果，Anthropic 希望能加快科學發現的腳步。這些由人工智慧生成的觀點是否會帶來重大的醫學突破仍有待觀察，但這筆鉅額資金的提供，預計將吸引許多研究人員來測試人工智慧對科學貢獻的極限。"
+    }
+  ],
+  "wordCount": 668,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "look at",
+      "definitionEn": "To consider or examine something in a particular way.",
+      "definitionZh": "看待、審視。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "常見作「看見」的字面意思，這裡指審視或看待事物的角度。文中：Artificial intelligence is changing how we look at science."
+    },
+    {
+      "term": "offering up",
+      "definitionEn": "To provide or make something available for others to take or use.",
+      "definitionZh": "提供、拿出（資源或機會）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "這裡的 up 強調提供資源的動作，而非單純的「給予」。文中：As reported by Ars Technica, the company is offering up to $100 million in research grants to scientists who want to investigate these conjectures."
+    },
+    {
+      "term": "turn out",
+      "definitionEn": "To develop in a particular way or have a particular result.",
+      "definitionZh": "結果是、最後變成。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "容易誤以為是「轉向外面」，實際指事情最終的發展結果。文中：The company has been careful to note that some of the theories in its catalogue will likely turn out to be false or may have already been discovered by other researchers."
+    },
+    {
+      "term": "remains to be seen",
+      "definitionEn": "Used to say that it is not yet certain whether something will happen or be true.",
+      "definitionZh": "尚待觀察、還不確定。",
+      "partOfSpeech": "idiom",
+      "noteZh": "字面意思容易被誤解，實際用於表達對未來結果的不確定性。文中：Whether these AI-generated ideas will lead to major medical breakthroughs remains to be seen, but the offer of significant funding is likely to attract many researchers to test the limits of what AI can contribute to science."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "publishedAt": "2026-12-18T07:06:04Z"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "publishedAt": "2026-12-18T17:00:22Z"
+    }
+  ],
+  "story": {
+    "id": "anthropic-ai-unveils-biological-discoveries",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What is the specific process Anthropic refers to as 'genome gazing'?",
+      "options": {
+        "A": "Using specialized software to map the entire human genome.",
+        "B": "Providing raw DNA data to Claude and asking it to identify patterns without extra software.",
+        "C": "Reviewing thousands of existing scientific papers to find previously unknown genes.",
+        "D": "Testing DNA samples in a laboratory to confirm if the AI's theories are accurate."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第六段，'genome gazing' 被定義為給予 Claude 高達 64,000 個字母的原始 DNA 數據，並要求它在不使用特殊科學軟體的情況下尋找有趣的模式。選項 A 錯誤，因為文章明確指出不使用特殊軟體；選項 C 是對研究過程的誤解，並非 'genome gazing' 的定義；選項 D 描述的是後續的驗證階段，而非該方法本身。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why does Anthropic need to offer $100 million in research grants to outside scientists?",
+      "options": {
+        "A": "Because the company lacks the laboratory equipment necessary to store its AI models.",
+        "B": "Because they want to prove that AI is better at biology than human researchers.",
+        "C": "Because AI-generated theories require real-world experimental validation that the company cannot perform alone.",
+        "D": "Because the scientific community refused to acknowledge the AI's discoveries without financial compensation."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第四段，文章指出生物學與數學不同，需要透過現實世界的實驗來驗證理論，且 Anthropic 承認有些理論可能是錯誤的，因此需要外部專家進行必要的實驗來確認 AI 的發現是否正確。選項 A 文中未提及；選項 B 誇大了公司的意圖；選項 D 錯誤，科學界的不適感源於對 AI 主導研究的疑慮，而非因為金錢。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the phrase 'Anthropic is offering up to $100 million in research grants to scientists who want to investigate these conjectures,' what does 'investigate' most closely mean?",
+      "options": {
+        "A": "To examine or study a subject in detail to discover facts.",
+        "B": "To create a new product based on existing information.",
+        "C": "To provide financial support for a struggling project.",
+        "D": "To argue against a theory that has not been proven."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在此語境下，investigate 指的是科學家對 AI 提出的假設（conjectures）進行深入的研究與驗證，以確認其正確性。選項 B 錯誤，因為研究的目的是驗證而非直接製造；選項 C 混淆了 'investigate' 與 'fund' 的意義，雖然文中提到提供資金，但該動詞本身是指研究行為；選項 D 錯誤，研究的目的是驗證，而非預設要反對。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of the article regarding Anthropic's recent scientific initiatives?",
+      "options": {
+        "A": "Claude has successfully solved the Riemann hypothesis, changing the future of mathematics.",
+        "B": "AI is now capable of replacing human biologists in all laboratory research tasks.",
+        "C": "Anthropic is using AI to identify potential scientific discoveries, though these findings still require human validation.",
+        "D": "The scientific community has fully embraced AI as the primary tool for all future genomic research."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。本文的核心在於介紹 Anthropic 如何利用 AI 進行模式識別來推動科學發現，同時強調了這些發現仍處於「假設」階段，必須經過人類科學家的審查與現實世界的實驗驗證。選項 A 錯誤，因為該數學證明尚未被確認；選項 B 過於極端，文章強調的是合作而非取代；選項 D 錯誤，文中提到科學界對此仍有疑慮。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
