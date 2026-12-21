@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-21-openai-solves-major-mathematics-problem",
+  "slug": "openai-solves-major-mathematics-problem-dec-2026",
+  "publishedAt": "2026-12-21T01:14:26.157207Z",
+  "category": "technology",
+  "title": "OpenAI Claims Breakthrough in Famous Mathematics Problem",
+  "subtitle": "A new AI-driven solution to a 60-year-old math mystery sparks debate in the scientific community.",
+  "summary": {
+    "en": "OpenAI recently announced it has solved the Birch and Swinnerton-Dyer conjecture, a major challenge in mathematics. The company used an unreleased AI model to produce a 900-page manuscript and a computer-checked proof. This follows a trend of AI labs claiming to solve long-standing mathematical problems. However, the solution must still undergo years of review by the global mathematics community. Experts are now questioning whether AI-assisted work should qualify for official prizes like the Millennium Prize.",
+    "zh": "OpenAI 近期宣布已解決數學領域的一大挑戰「柏赫與史文納頓-戴爾猜想」。該公司使用一款未公開的人工智慧模型，產出了一份九百頁的手稿以及經過電腦驗證的證明。此舉延續了人工智慧實驗室聲稱解決長期數學難題的趨勢。然而，該解決方案仍須經過國際數學界多年的審查。專家們目前正質疑，人工智慧輔助的研究成果是否應具備角逐如千禧年大獎等官方獎項的資格。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "OpenAI has announced a major achievement in the world of mathematics. The company claims to have solved the Birch and Swinnerton-Dyer conjecture, a problem that has challenged mathematicians for about 60 years. This conjecture focuses on equations that describe shapes known as elliptic curves. According to The Verge, this is one of seven Millennium Prize problems, which are considered some of the most difficult and important open questions in the field.",
+      "zh": "OpenAI 宣布在數學領域取得重大成就。該公司聲稱已解決「柏赫與史文納頓-戴爾猜想」（Birch and Swinnerton-Dyer conjecture），這是一個困擾數學家約六十年的難題。此猜想專注於描述被稱為「橢圓曲線」形狀的方程式。根據科技媒體 The Verge 報導，這是七大「千禧年大獎難題」（Millennium Prize problems）之一，被視為該領域中最困難且最重要的未解問題。"
+    },
+    {
+      "id": "p2",
+      "en": "This announcement follows a series of similar claims from other AI companies. Just weeks ago, another company called Anthropic said it had solved the Riemann hypothesis, a famous problem about prime numbers. In September, OpenAI also claimed to have solved the Navier-Stokes problem, which deals with how fluids like water or air flow. These rapid developments have surprised many people and have left professional mathematicians working hard to keep up with the pace of these new AI tools.",
+      "zh": "這項宣布緊隨其他人工智慧公司一系列類似的聲明之後。就在幾週前，另一家名為 Anthropic 的公司表示已解決關於質數的著名難題「黎曼猜想」（Riemann hypothesis）。九月時，OpenAI 也曾宣稱解決了處理水或空氣等流體流動方式的「納維-斯托克斯問題」（Navier-Stokes problem）。這些快速的發展令許多人感到驚訝，也讓專業數學家們必須努力跟上這些新人工智慧工具的進展速度。"
+    },
+    {
+      "id": "p3",
+      "en": "OpenAI shared the news through a short post on social media by scientist Dan Roberts. The company provided a 900-page document to support its claim. To prove the result, they used a programming language called Lean. This language allows the proof to be checked by a computer without needing a person to follow every step of the mathematical logic. However, as The Verge reports, this work has not yet been checked or confirmed by independent experts, which is a necessary step for any scientific breakthrough.",
+      "zh": "OpenAI 透過科學家羅伯茲（Dan Roberts）在社群媒體上的一則簡短貼文分享了這項消息。該公司提供了一份九百頁的文件來支持其主張。為了證明結果，他們使用了一種名為 Lean 的程式語言。這種語言允許電腦檢查證明過程，而無需人工逐一檢視數學邏輯的每個步驟。然而，正如 The Verge 所報導，這項工作尚未經過獨立專家的審查或證實，而這對於任何科學突破來說都是必要的步驟。"
+    },
+    {
+      "id": "p4",
+      "en": "Even if the math is correct, winning the official recognition for this work will not be easy. The Clay Mathematics Institute, which manages the Millennium Prize, offers a one-million-dollar reward for solving each of these seven problems. According to the rules of the institute, a solution must be published and then survive at least two years of careful study by the global mathematics community. Only after the community generally accepts the work can it be considered for the prize.",
+      "zh": "即便數學運算正確，要贏得這項工作的官方認可也非易事。負責管理千禧年大獎的克雷數學研究所（Clay Mathematics Institute）為解決這七大難題中的每一項都提供了一百萬美元的獎金。根據該研究所的規定，解決方案必須公開發表，並在國際數學界經過至少兩年的嚴謹研究與檢驗。只有在學術界普遍接受該成果後，才有資格角逐獎項。"
+    },
+    {
+      "id": "p5",
+      "en": "There is also a question of whether AI-assisted solutions are even allowed to win. The rules for the Millennium Prize were created a long time ago, well before the current era of advanced AI. Because of this, it is not yet clear if a solution found by a computer model qualifies for the award. The president of the Clay Institute has previously noted that the rules were written in a pre-AI time, making the current situation quite complicated.",
+      "zh": "此外，人工智慧輔助的解決方案是否具備獲獎資格也是個問題。千禧年大獎的規則制定於很久以前，遠在當前先進人工智慧時代之前。正因如此，目前尚不清楚由電腦模型發現的解決方案是否符合獲獎條件。克雷數學研究所的所長先前曾指出，這些規則是在人工智慧出現前所寫，這使得當前的情況變得相當複雜。"
+    },
+    {
+      "id": "p6",
+      "en": "In the last 25 years, only one of the seven Millennium Prize problems has been officially solved. That was the Poincaré conjecture, which deals with three-dimensional spaces. The Russian mathematician Grigori Perelman solved it in the early 2000s, but he famously refused to accept the one-million-dollar prize. Now, the community must decide how to treat these new AI-driven results.",
+      "zh": "在過去二十五年中，七大千禧年大獎難題中僅有一項被正式解決，那就是處理三維空間的「龐加萊猜想」（Poincaré conjecture）。俄羅斯數學家佩雷爾曼（Grigori Perelman）在二○○○年代初期解決了該難題，但他以拒絕領取一百萬美元獎金而聞名。現在，學術界必須決定該如何看待這些由人工智慧驅動的新成果。"
+    },
+    {
+      "id": "p7",
+      "en": "For now, the announcement from OpenAI has been relatively quiet. There was no large press release or detailed explanation for the public, leaving mathematicians to study the 900-page manuscript on their own. While many experts believe that earlier AI results in mathematics seem to be correct, the field is still waiting to see if these new tools will truly change the way we understand complex math forever. Whether or not these AI models will eventually be recognized as the ones who solved history's greatest math puzzles remains a question for the future.",
+      "zh": "目前，OpenAI 的這項宣布相對低調。該公司並未發布大型新聞稿或向大眾提供詳細說明，讓數學家們只能自行研究那份九百頁的手稿。雖然許多專家認為先前人工智慧在數學領域的成果似乎是正確的，但該領域仍在觀察這些新工具是否真的會永遠改變我們理解複雜數學的方式。這些人工智慧模型最終是否會被公認為解決了歷史上最偉大的數學謎題，仍有待未來驗證。"
+    }
+  ],
+  "wordCount": 624,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "keep up with",
+      "definitionEn": "To move or progress at the same speed as someone or something else.",
+      "definitionZh": "跟上（進度、速度等）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "此片語在此處指數學家難以追趕 AI 發展的速度。文中：These rapid developments have surprised many people and have left professional mathematicians working hard to keep up with the pace of these new AI tools."
+    },
+    {
+      "term": "survive",
+      "definitionEn": "To continue to exist or be accepted after a difficult process or period of time.",
+      "definitionZh": "（在此處指）通過、經受住（考驗或審查）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見指「存活」，這裡指數學證明必須通過學術界長達兩年的嚴格審查。文中：According to the rules of the institute, a solution must be published and then survive at least two years of careful study by the global mathematics community."
+    },
+    {
+      "term": "treat",
+      "definitionEn": "To deal with or handle a subject or person in a particular way.",
+      "definitionZh": "對待、處理、看待。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見指「治療」或「款待」，這裡指數學界該如何「看待」或「處理」AI 產出的研究結果。文中：Now, the community must decide how to treat these new AI-driven results."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "publishedAt": "2026-12-20T11:59:15Z"
+    }
+  ],
+  "story": {
+    "id": "openai-solves-major-mathematics-problem",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific method did OpenAI employ to ensure their mathematical proof could be verified?",
+      "options": {
+        "A": "They released a public press statement to explain the logic.",
+        "B": "They utilized a programming language called Lean to allow computer-based verification.",
+        "C": "They submitted the document to the Clay Mathematics Institute for a two-year review.",
+        "D": "They requested that independent experts manually check every step of the 900-page document."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段，OpenAI 使用了名為 Lean 的程式語言，這讓電腦能夠驗證證明過程，而無需人類親自檢查每一步邏輯。選項 A 錯誤，因為文章最後一段提到 OpenAI 並未發布大型新聞稿。選項 C 錯誤，因為這是申請獎項的後續步驟，而非 OpenAI 用來驗證證明的方法。選項 D 錯誤，因為文章提到目前尚未有獨立專家進行檢查。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the information provided, why might OpenAI's claim face significant obstacles regarding the Millennium Prize?",
+      "options": {
+        "A": "The mathematical community has already proven that the Birch and Swinnerton-Dyer conjecture is unsolvable.",
+        "B": "The Clay Mathematics Institute has publicly stated that they do not trust AI-generated mathematics.",
+        "C": "Existing prize rules were established before AI existed, creating uncertainty about whether computer-generated proofs are eligible.",
+        "D": "OpenAI refused to provide the necessary documentation to the Clay Mathematics Institute for review."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據文章第五段，千禧年大獎的規則是在 AI 出現前制定的，因此對於電腦產出的證明是否符合獲獎資格，目前尚未有明確規範。選項 A 無法從文中推論。選項 B 錯誤，文中僅提到規則過時，並未說機構「不信任」AI。選項 D 錯誤，文章提到 OpenAI 確實提供了 900 頁的文件，並非拒絕提供。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the sentence 'These rapid developments have surprised many people and have left professional mathematicians working hard to keep up with the pace of these new AI tools,' what does the phrase 'keep up with' mean?",
+      "options": {
+        "A": "To maintain the same speed or level as something else.",
+        "B": "To store information for future use.",
+        "C": "To ignore or dismiss something as unimportant.",
+        "D": "To slow down the progress of a competitor."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在此語境下，「keep up with」意指跟上某事物的發展速度。文章描述 AI 發展極快，數學家們必須努力跟上這種節奏。選項 B 與儲存資訊無關。選項 C 意思相反，數學家們並非忽視 AI。選項 D 錯誤，數學家是在試圖跟上，而非刻意拖慢 AI 的進展。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary focus of the article?",
+      "options": {
+        "A": "A detailed explanation of how the Birch and Swinnerton-Dyer conjecture was solved.",
+        "B": "A historical account of the Millennium Prize problems and their winners.",
+        "C": "A critique of the Clay Mathematics Institute's outdated prize policies.",
+        "D": "The implications and challenges of using AI to solve complex, long-standing mathematical problems."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。全文的核心在於探討 OpenAI 等公司利用 AI 解決數學難題的現象，以及隨之而來的驗證困難與獎項資格爭議。選項 A 錯誤，文章並未解釋數學細節。選項 B 錯誤，歷史僅是背景資訊，非主旨。選項 C 錯誤，雖然文中提到規則問題，但這只是討論 AI 影響的一小部分，並非全文主旨。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
