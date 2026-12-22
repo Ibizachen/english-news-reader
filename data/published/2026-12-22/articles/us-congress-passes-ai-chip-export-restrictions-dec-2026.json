@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-22-us-congress-passes-ai-chip-export-restrictions",
+  "slug": "us-congress-passes-ai-chip-export-restrictions-dec-2026",
+  "publishedAt": "2026-12-22T03:18:51.866287Z",
+  "category": "politics",
+  "title": "US Congress Passes New Rules to Restrict AI Chip Exports",
+  "subtitle": "The legislation aims to protect sensitive technology following a major scandal involving Nvidia.",
+  "summary": {
+    "en": "The US Congress has passed a new law to tighten controls on the export of advanced artificial intelligence chips. This decision follows a scandal involving Nvidia CEO Jensen Huang and concerns about technology being smuggled into China. The bill requires companies to track their chips and limits the sale of equipment used to make them. Both the European Union and China have expressed strong opposition to these new measures. President Donald Trump has not yet decided whether he will sign the bill into law.",
+    "zh": "美國國會通過了一項新法，旨在加強對先進人工智慧晶片的出口管制。此決策源於輝達執行長黃仁勳涉及的醜聞，以及對技術被走私至中國的擔憂。該法案要求企業追蹤其晶片流向，並限制晶片製造設備的銷售。歐盟與中國皆對這些新措施表達強烈反對。川普總統尚未決定是否簽署該法案使其生效。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "The United States Congress has passed a significant new law aimed at controlling the export of advanced artificial intelligence (AI) chips. The legislation, which passed with a unanimous vote in the Senate and a 331-0 vote in the House of Representatives, is designed to prevent sensitive technology from reaching countries like China. According to NPR, lawmakers have been working on these ideas for over a year, but the effort gained new speed following a recent scandal involving Nvidia, a leading American chip manufacturer.",
+      "zh": "美國國會通過了一項旨在管制先進人工智慧晶片出口的重要新法。這項法案在參議院獲得全票通過，眾議院則以三百三十一票對零票的結果通過，其目的在於防止敏感技術流入中國等國家。根據美國國家公共廣播電台（NPR）報導，立法者針對這些構想已研議超過一年，但這項努力在近期涉及美國晶片製造龍頭輝達（Nvidia）的醜聞爆發後，進展速度大幅加快。"
+    },
+    {
+      "id": "p2",
+      "en": "BBC News reports that the scandal involves Nvidia CEO Jensen Huang, who admitted to an affair with a businesswoman suspected of being a Chinese spy. Furthermore, it was revealed that some of Nvidia’s most advanced chips were being illegally sent to China, bypassing existing rules. Senator Jim Banks stated on social media that the new package represents the strongest set of export controls in history, specifically designed to stop the best American technology from falling into the hands of foreign adversaries.",
+      "zh": "英國廣播公司新聞網（BBC News）報導指出，該醜聞涉及輝達執行長黃仁勳（Jensen Huang），他承認與一名被懷疑是中國間諜的商界女性有染。此外，調查揭露輝達部分最先進的晶片被非法運往中國，規避了現行規定。參議員班克斯（Jim Banks）在社群媒體上表示，這套新法案代表了歷史上最嚴格的出口管制措施，專門用於防止美國頂尖技術落入外國敵對勢力手中。"
+    },
+    {
+      "id": "p3",
+      "en": "This new law includes several strict requirements for technology companies. First, it bans the sale of the most advanced AI chips to China and other countries of concern for at least 18 months. Second, it requires businesses to use tracking technology to ensure that chips do not end up in the wrong hands. Finally, the bill gives Congress more power to oversee the Commerce Department, which is the government agency responsible for approving the sale of sensitive technology to international buyers. NPR noted that lawmakers want to ensure these controls remain in place, as they do not fully trust the current administration to manage these decisions alone.",
+      "zh": "這項新法對科技公司提出了幾項嚴格要求。首先，它禁止在至少十八個月內將最先進的人工智慧晶片出售給中國及其他受關注的國家。其次，它要求企業必須使用追蹤技術，以確保晶片不會落入不當對象手中。最後，該法案賦予國會更大的權力來監督商務部，該部門是負責批准敏感技術出口給國際買家的政府機構。NPR 指出，立法者希望確保這些管制措施能持續執行，因為他們並不完全信任現任政府能獨自處理這些決策。"
+    },
+    {
+      "id": "p4",
+      "en": "While the goal is to protect national security, the bill has caused tension with international partners. The European Union (EU) has been particularly critical of the legislation. According to BBC News, the EU is concerned about the \"Match Act,\" a part of the bill that pressures US allies to follow American rules when selling their own chipmaking equipment. This could significantly affect ASML, a company based in the Netherlands that produces some of the world's most advanced machines for making chips. European Commission President Ursula von der Leyen stated that the EU will continue to oppose any rules that harm its member states and their economic security.",
+      "zh": "儘管目標是維護國家安全，但該法案已引發與國際夥伴之間的緊張關係。歐盟（EU）對此立法尤為不滿。根據 BBC News 報導，歐盟對法案中名為「匹配法案」（Match Act）的部分感到擔憂，該條款施壓美國盟友在銷售自家晶片製造設備時，必須遵循美國的規則。這可能會嚴重影響總部位於荷蘭的艾司摩爾（ASML），該公司生產全球最先進的晶片製造設備。歐盟執委會主席馮德萊恩（Ursula von der Leyen）表示，歐盟將持續反對任何損害其成員國及其經濟安全的規則。"
+    },
+    {
+      "id": "p5",
+      "en": "China has also reacted strongly to the news. A spokesperson for the Chinese foreign ministry accused the US of abusing export controls and using the concept of national security as an excuse to unfairly restrict trade. According to Deutsche Welle, China has threatened to take \"resolute measures\" in response to the bill. This adds another layer of difficulty to the already tense trade relationship between the two nations, especially as a temporary trade truce is set to expire on January 10.",
+      "zh": "中國對此消息也做出強烈反應。中國外交部發言人指責美國濫用出口管制，並以國家安全為藉口不公平地限制貿易。根據德國之聲（Deutsche Welle）報導，中國威脅將採取「堅決措施」來回應此法案。這為兩國本已緊張的貿易關係增添了另一層困難，特別是雙方達成的臨時貿易休戰協議即將於一月十日到期。"
+    },
+    {
+      "id": "p6",
+      "en": "Despite the strong support from Congress, the future of the bill remains uncertain. The legislation is now waiting for President Donald Trump’s signature. According to BBC News, the White House has not yet commented on whether the President will sign the bill. This is a complex situation because, as Deutsche Welle noted, President Trump has previously supported Nvidia and its CEO, who has often argued in favor of allowing chip exports to China.",
+      "zh": "儘管國會給予強力支持，但該法案的未來仍充滿不確定性。目前法案正等待川普（Donald Trump）總統簽署。根據 BBC News 報導，白宮尚未針對總統是否會簽署該法案發表評論。這是一個複雜的情況，因為正如德國之聲所指出的，川普總統過去曾支持輝達及其執行長，而後者經常主張應允許晶片出口至中國。"
+    },
+    {
+      "id": "p7",
+      "en": "If the bill becomes law, it will likely lead to further trade disagreements. The EU has already prepared tools to take action against US trade restrictions if necessary, and the chair of the European Parliament's international trade committee has suggested that the EU must be ready to defend its own sovereignty. As the world watches, the US must now balance its desire to protect its technological advantage with the need to maintain stable relationships with its closest allies and global trading partners.",
+      "zh": "如果該法案正式生效，很可能會導致進一步的貿易爭端。歐盟已準備好相關工具，必要時將針對美國的貿易限制採取行動，歐洲議會國際貿易委員會主席也暗示，歐盟必須準備好捍衛自身的主權。在全世界的關注下，美國現在必須在保護其技術優勢的渴望，與維持其最親密盟友及全球貿易夥伴穩定關係的需求之間取得平衡。"
+    }
+  ],
+  "wordCount": 682,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "gained new speed",
+      "definitionEn": "To start moving or progressing more quickly.",
+      "definitionZh": "加速，進展加快。",
+      "partOfSpeech": "idiom",
+      "noteZh": "這裡用速度來比喻計畫的進展，而非物理上的移動。文中：but the effort gained new speed following a recent scandal involving Nvidia, a leading American chip manufacturer."
+    },
+    {
+      "term": "falling into the hands of",
+      "definitionEn": "To be captured or obtained by someone, often someone who should not have it.",
+      "definitionZh": "落入（某人）手中。",
+      "partOfSpeech": "idiom",
+      "noteZh": "這是一個常見的隱喻用法，指物品被不該擁有的人取得。文中：specifically designed to stop the best American technology from falling into the hands of foreign adversaries."
+    },
+    {
+      "term": "end up",
+      "definitionEn": "To eventually reach a particular place or situation, often unintentionally.",
+      "definitionZh": "最終到達某處或落入某種狀態。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "常見於口語，指事情最後的結果。文中：Second, it requires businesses to use tracking technology to ensure that chips do not end up in the wrong hands."
+    },
+    {
+      "term": "layer",
+      "definitionEn": "A level or part of a complex situation.",
+      "definitionZh": "（複雜情況的）層面。",
+      "partOfSpeech": "noun (here)",
+      "noteZh": "常見作名詞（層，如蛋糕層），這裡指抽象的複雜程度。文中：This adds another layer of difficulty to the already tense trade relationship between the two nations, especially as a temporary trade truce is set to expire on January 10."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "publishedAt": "2026-12-22T01:35:15Z"
+    },
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "publishedAt": "2026-12-21T22:29:58Z"
+    },
+    {
+      "name": "Deutsche Welle (DW) Top",
+      "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-top-1022-rdf",
+      "title": "US: House approves restrictions on chip exports",
+      "publishedAt": "2026-12-21T23:49:00Z"
+    }
+  ],
+  "story": {
+    "id": "us-congress-passes-ai-chip-export-restrictions",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the new legislation, what specific requirement is imposed on technology companies regarding the distribution of their chips?",
+      "options": {
+        "A": "They must cease all international chip sales for a period of five years.",
+        "B": "They are required to implement tracking technology to prevent chips from reaching unauthorized parties.",
+        "C": "They must obtain direct approval from the President before exporting any AI technology.",
+        "D": "They are obligated to disclose the personal details of their CEOs to the Commerce Department."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段，法案明確要求企業必須使用追蹤技術（tracking technology）來確保晶片不會落入錯誤的人手中。選項 A 錯誤，因為法案僅限制對特定國家銷售 18 個月，而非全面禁止五年。選項 C 錯誤，法案是賦予國會更多權力去監督商務部，而非要求總統親自批准。選項 D 雖然文章提到 CEO 的醜聞，但法案內容並未要求披露 CEO 的個人資料。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Why might President Trump's decision on the bill be considered complicated?",
+      "options": {
+        "A": "Because the bill was passed by a narrow margin in the House of Representatives.",
+        "B": "Because the European Union has threatened to sanction the President personally.",
+        "C": "Because the President has a history of supporting the company that would be negatively affected by the bill.",
+        "D": "Because the Commerce Department has already publicly stated that they will resign if the bill is signed."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據文章第六段，情況複雜的原因在於川普總統過去曾支持 Nvidia 及其執行長，而該執行長一直主張允許對中國出口晶片。這與法案限制出口的目標產生了利益衝突。選項 A 錯誤，因為法案在眾議院是以 331-0 的全票通過。選項 B 錯誤，歐盟是針對貿易政策表達不滿，並未威脅制裁總統個人。選項 D 錯誤，文章並未提到商務部官員會辭職。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what is the best meaning of the word 'sovereignty' as used in the context of the European Parliament's concerns?",
+      "options": {
+        "A": "The authority of a state to govern itself without outside interference.",
+        "B": "The financial resources required to maintain a competitive trade market.",
+        "C": "The ability to quickly manufacture advanced technological hardware.",
+        "D": "The diplomatic process of negotiating treaties with foreign nations."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。Sovereignty 在此處指「主權」，即一個國家或政治實體（如歐盟成員國）自主決策、不受外部（如美國）強加規則干預的權利。選項 B、C 雖與貿易或技術相關，但並非該詞的定義。選項 D 雖然涉及外交，但主權強調的是自主權而非談判過程本身。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central message of the article regarding the new US legislation?",
+      "options": {
+        "A": "It highlights the success of the US government in completely stopping all illegal chip exports to China.",
+        "B": "It focuses on the personal scandal of Nvidia's CEO as the primary reason the law was created.",
+        "C": "It details how the European Union has successfully blocked the US from passing the new AI chip law.",
+        "D": "It examines the tension between the US's desire to secure its technology and the resulting global trade and diplomatic conflicts."
+      },
+      "correct": "D",
+      "explanationZh": "正確答案為 D。文章整體探討了美國為了國安目的限制 AI 晶片出口，卻引發了與歐盟的貿易摩擦、中國的報復威脅，以及國內政策的不確定性，精確總結了美國在保護技術優勢與維持國際關係之間的兩難。選項 A 過於樂觀，文章並未說已成功阻止出口。選項 B 僅是事件背景之一，非文章主旨。選項 C 錯誤，歐盟雖然反對，但並未成功阻止法案通過。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
