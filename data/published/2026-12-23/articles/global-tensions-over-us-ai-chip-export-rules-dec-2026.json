@@ -1,0 +1,170 @@
+{
+  "id": "2026-12-23-global-tensions-over-us-ai-chip-export-rules",
+  "slug": "global-tensions-over-us-ai-chip-export-rules-dec-2026",
+  "publishedAt": "2026-12-23T02:16:35.410932Z",
+  "category": "politics",
+  "title": "New U.S. Chip Rules Spark Global Tensions with China",
+  "subtitle": "Congress passes strict laws to limit AI chip exports, as Beijing warns of potential retaliation.",
+  "summary": {
+    "en": "The U.S. Congress has passed new, strict laws to limit the export of advanced artificial intelligence chips to China. These rules aim to stop the smuggling of powerful technology through third countries like Malaysia and Singapore. China has strongly criticized the move, calling the restrictions an unfair attempt to block its technological progress. Beijing has warned that it may take countermeasures to protect its own companies and interests. The legislation now awaits President Trump's signature, highlighting the ongoing global race for AI dominance.",
+    "zh": "美國國會已通過嚴格的新法案，旨在限制先進人工智慧晶片出口至中國。這些規則旨在阻止強大技術透過馬來西亞與新加坡等第三國進行走私。中國強烈批評此舉，稱這些限制是不公平地阻礙其科技進步的企圖。北京警告，為保護自身企業與利益，可能會採取反制措施。該法案目前等待川普總統簽署，凸顯了全球在人工智慧主導權上的持續競爭。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "The United States and China are facing a new period of tension following a decision by the U.S. Congress to pass strict new laws regarding artificial intelligence (AI) chips. These chips are essential for building advanced AI systems, and the U.S. government views them as a key part of its national security. By limiting access to this technology, Washington hopes to keep its competitive edge in the global AI race.",
+      "zh": "美國與中國正面臨新一輪的緊張局勢，起因是美國國會通過了關於人工智慧（AI）晶片嚴格的新法案。這些晶片對於打造先進的人工智慧系統至關重要，美國政府將其視為國家安全的核心要素。華盛頓當局希望透過限制對此類技術的取得，以維持其在全球人工智慧競賽中的競爭優勢。"
+    },
+    {
+      "id": "p2",
+      "en": "According to NPR, the new legislation comes after months of concerns that advanced American chips—specifically those designed by companies like Nvidia—were being smuggled into China. U.S. officials believe that countries such as Malaysia, Thailand, and Singapore have become hubs for this activity. There were also fears that Chinese companies were using data centers in these regions to remotely access powerful American chips to train their own AI models.",
+      "zh": "根據美國國家公共廣播電台（NPR）報導，這項新法案是在外界擔憂數月後提出的，因為人們擔心輝達（Nvidia）等公司設計的先進美國晶片正被走私進入中國。美國官員認為，馬來西亞、泰國與新加坡已成為此類活動的轉運站。此外，外界也擔憂中國企業正利用這些地區的資料中心，遠端存取強大的美國晶片，以訓練其自有的人工智慧模型。"
+    },
+    {
+      "id": "p3",
+      "en": "This new bill introduces several important changes. It could require companies to include technology that tracks where chips are being sent, and it increases the penalties for breaking export rules. Furthermore, the law places more limits on China’s ability to buy chipmaking equipment from companies like ASML, a major Dutch manufacturer. This specific part of the law has already caused the European Union to express its regret, as it affects international trade partnerships.",
+      "zh": "這項新法案引入了幾項重要變革。它可能要求企業納入能追蹤晶片去向的技術，並加重違反出口規則的罰則。此外，該法案進一步限制了中國向艾司摩爾（ASML）等荷蘭大型製造商購買晶片製造設備的能力。法案中的這部分內容已引起歐盟表達遺憾，因為這影響了國際貿易夥伴關係。"
+    },
+    {
+      "id": "p4",
+      "en": "In response to these developments, China’s Commerce Ministry issued a strong statement on Tuesday. Beijing accused the U.S. of using “frantic” restrictions to stop China’s development. The ministry warned that if the U.S. continues to use the idea of “national security” to justify these barriers, China would be forced to take its own countermeasures—actions taken in response to another country's move—to protect its interests. Beijing argued that these policies foster malicious competition and hurt the common good.",
+      "zh": "針對這些發展，中國商務部於週二發表了強硬聲明。北京當局指責美國利用「瘋狂」的限制措施來阻礙中國的發展。商務部警告，如果美國繼續以「國家安全」為由來合理化這些貿易壁壘，中國將被迫採取反制措施——即針對他國行動所作出的回應——以捍衛自身利益。北京主張，這些政策助長了惡意競爭並損害了共同利益。"
+    },
+    {
+      "id": "p5",
+      "en": "This legislative action follows a period of internal debate within the U.S. government. NPR reported that officials at the Bureau of Industry and Security (BIS) had drafted similar rules in 2025 to stop chip smuggling, but those plans were never put into effect. Current and former officials described a process marked by indecision and a lack of clear leadership, which left the U.S. vulnerable while China continued to build its own networks. Gina Raimondo, the commerce secretary during the Biden administration, noted that while the U.S. was slow to act, China was working every day to build a global network to get these chips.",
+      "zh": "此立法行動是在美國政府內部經歷一段辯論後所採取的。NPR 報導指出，工業暨安全局（BIS）的官員曾在二〇二五年草擬過類似規則以阻止晶片走私，但這些計畫從未付諸實行。現任與前任官員形容當時的決策過程充滿猶豫且缺乏明確領導，導致美國在中國持續建立自有網路時顯得脆弱。拜登政府時期的商務部長雷蒙多（Gina Raimondo）指出，儘管美國行動緩慢，中國卻每天都在努力建立全球網路以獲取這些晶片。"
+    },
+    {
+      "id": "p6",
+      "en": "Despite the new restrictions, the technology landscape remains complex. While the U.S. currently holds a lead in computing power, China has been working hard to close the gap. Chinese companies continue to release new AI models, such as the Kimi K3.2 Flash model from Beijing-based Moonshot AI, which the company claims is more cost-efficient. Analysts suggest that while Chinese developers are still very dependent on Nvidia chips, they are making progress in domestic chipmaking capabilities.",
+      "zh": "儘管有新的限制措施，科技領域的局勢依然複雜。雖然美國目前在運算能力上保持領先，但中國正努力縮小差距。中國企業持續發布新的人工智慧模型，例如總部位於北京的月之暗面（Moonshot AI）所推出的 Kimi K3.2 Flash 模型，該公司聲稱此模型更具成本效益。分析師認為，雖然中國開發者仍高度依賴輝達晶片，但他們在國內晶片製造能力上已取得進展。"
+    },
+    {
+      "id": "p7",
+      "en": "There is also uncertainty regarding the future of these policies under the current administration. Although President Trump and other politicians have often emphasized the need for the U.S. to lead in AI, reports suggest that the President has also expressed an openness to cooperating with Beijing on chip-related issues. The new legislation now sits on his desk, waiting for his signature to become law.",
+      "zh": "關於這些政策在現任政府下的未來走向，仍存在不確定性。儘管川普總統與其他政界人士經常強調美國必須在人工智慧領域保持領先，但有報導指出，總統也曾表示願意在晶片相關議題上與北京合作。這項新法案目前正放在他的辦公桌上，等待他簽署成為法律。"
+    },
+    {
+      "id": "p8",
+      "en": "As the situation develops, the impact on global technology companies and the speed of AI progress remains to be seen. Some analysts believe that if these export controls are strictly enforced, Chinese AI developers could face significant delays in their work. Meanwhile, the U.S. continues to monitor how Chinese firms might try to “distill” or copy capabilities from American AI models. Beijing has denied these accusations, but the distrust between the two nations continues to grow. As the world watches, the struggle for control over the building blocks of the future—the AI chip—shows no sign of slowing down.",
+      "zh": "隨著局勢發展，其對全球科技公司及人工智慧進展速度的影響仍有待觀察。部分分析師認為，如果這些出口管制措施嚴格執行，中國的人工智慧開發者可能會面臨工作上的重大延誤。與此同時，美國持續監控中國企業可能試圖「提煉」或複製美國人工智慧模型功能的行為。北京否認了這些指控，但兩國之間的不信任感持續加深。在全世界的注視下，這場爭奪未來基石——人工智慧晶片——控制權的鬥爭，絲毫沒有放緩的跡象。"
+    }
+  ],
+  "wordCount": 712,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "edge",
+      "definitionEn": "An advantage over other people or things.",
+      "definitionZh": "優勢",
+      "partOfSpeech": "noun",
+      "noteZh": "常見作名詞（邊緣），這裡指競爭上的優勢。文中：Washington hopes to keep its competitive edge in the global AI race."
+    },
+    {
+      "term": "hubs",
+      "definitionEn": "Central points of activity or interest.",
+      "definitionZh": "中心、樞紐",
+      "partOfSpeech": "noun",
+      "noteZh": "原意指輪軸中心，這裡指活動頻繁的中心地帶。文中：U.S. officials believe that countries such as Malaysia, Thailand, and Singapore have become hubs for this activity."
+    },
+    {
+      "term": "distill",
+      "definitionEn": "To extract the essential meaning or most important aspects of something.",
+      "definitionZh": "提煉、萃取（精華）",
+      "partOfSpeech": "verb",
+      "noteZh": "原意指蒸餾液體，這裡指從模型中提取核心技術能力。文中：Meanwhile, the U.S. continues to monitor how Chinese firms might try to “distill” or copy capabilities from American AI models."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "publishedAt": "2026-12-22T13:30:00Z"
+    },
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "publishedAt": "2026-12-22T13:19:50Z"
+    }
+  ],
+  "story": {
+    "id": "us-congress-passes-ai-chip-export-restrictions",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "us-congress-restricts-ai-chip-exports-dec-2026",
+        "title": "Global Tensions Rise as U.S. Congress Passes New AI Chip Export Rules",
+        "publishedAt": "2026-12-22T22:13:58.209728Z",
+        "category": "politics",
+        "summaryEn": "The U.S. Congress has passed strict new laws to limit the export of advanced artificial intelligence chips. These rules aim to prevent chips from being smuggled into China, which is seen as a major national security risk. Both China and the European Union have strongly criticized the move, calling it unfair and harmful to international trade. The legislation also puts pressure on U.S. allies to adopt similar, strict control measures. President Donald Trump must now decide whether to sign the bill into law."
+      },
+      {
+        "slug": "us-congress-passes-ai-chip-export-restrictions-dec-2026",
+        "title": "US Congress Passes New Rules to Restrict AI Chip Exports",
+        "publishedAt": "2026-12-22T03:18:51.866287Z",
+        "category": "politics",
+        "summaryEn": "The US Congress has passed a new law to tighten controls on the export of advanced artificial intelligence chips. This decision follows a scandal involving Nvidia CEO Jensen Huang and concerns about technology being smuggled into China. The bill requires companies to track their chips and limits the sale of equipment used to make them. Both the European Union and China have expressed strong opposition to these new measures. President Donald Trump has not yet decided whether he will sign the bill into law."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific measure does the new legislation introduce regarding the Dutch company ASML?",
+      "options": {
+        "A": "It forces ASML to relocate its manufacturing facilities to the United States.",
+        "B": "It restricts China's ability to purchase chipmaking equipment from the company.",
+        "C": "It bans ASML from providing technical support to Chinese data centers.",
+        "D": "It imposes a heavy tax on all AI chips imported from the Netherlands."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段，「the law places more limits on China’s ability to buy chipmaking equipment from companies like ASML」，明確指出法律限制了中國購買 ASML 設備的能力。選項 A 文章未提及搬遷工廠；選項 C 提到的技術支援並非文中描述的限制內容；選項 D 關於稅收的敘述與文章內容不符。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the article, why might the U.S. government be concerned about Chinese companies using data centers in Southeast Asian nations?",
+      "options": {
+        "A": "Because these nations are planning to form a technological alliance with China.",
+        "B": "Because those countries lack the legal framework to regulate AI development.",
+        "C": "Because it allows Chinese firms to bypass export controls and access restricted American technology.",
+        "D": "Because the U.S. fears that these data centers are physically stealing American hardware."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第二段，美國官員擔心這些地區成為走私中心，且中國公司正利用這些地區的數據中心「remotely access powerful American chips」，這代表即便美國禁止直接出口，中國仍能透過遠端方式使用晶片，規避了出口限制。選項 A、B 在文中皆未提及；選項 D 說的是遠端存取，而非物理上的竊取硬體。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, the author writes that the U.S. monitors how Chinese firms might try to “distill” or copy capabilities from American AI models. What does “distill” mean in this context?",
+      "options": {
+        "A": "To extract and refine the core knowledge or essence of a model.",
+        "B": "To purify a liquid substance through evaporation and condensation.",
+        "C": "To gradually destroy the quality of a competitor's software.",
+        "D": "To hide information within a complex computer program."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在此上下文中，「distill」並非字面上的蒸餾（選項 B），而是指從複雜的美國 AI 模型中提煉出核心技術或知識，以便用於開發自己的模型。選項 C 與摧毀無關；選項 D 關於隱藏資訊的說法偏離了「複製能力」的原意。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central message of this article regarding the U.S.-China AI conflict?",
+      "options": {
+        "A": "The U.S. and China have successfully reached a trade agreement to share AI chip technology.",
+        "B": "The U.S. is implementing stricter controls on AI chips to maintain its competitive edge, despite ongoing challenges and global tension.",
+        "C": "American companies like Nvidia are the primary cause of the current diplomatic breakdown between the two nations.",
+        "D": "China has completely surpassed the United States in AI development, rendering U.S. legislation useless."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。全文主旨圍繞在美國為了維持 AI 領域的領先地位，透過立法限制晶片出口，同時也探討了此舉帶來的國際壓力、中國的反制威脅及技術競爭的複雜性。選項 A 與事實相反；選項 C 過度簡化了問題，忽略了政府政策的角色；選項 D 誇大了中國的進展，文章僅指出中國正在縮小差距，而非已經超越。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
