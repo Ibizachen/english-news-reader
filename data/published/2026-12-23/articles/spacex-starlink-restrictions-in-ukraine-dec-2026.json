@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-23-spacex-starlink-restrictions-in-ukraine",
+  "slug": "spacex-starlink-restrictions-in-ukraine-dec-2026",
+  "publishedAt": "2026-12-23T22:13:41.292921Z",
+  "category": "technology",
+  "title": "SpaceX Explains Starlink Restrictions in Ukraine",
+  "subtitle": "The company says it limited internet speeds to prevent the military use of its commercial satellite network.",
+  "summary": {
+    "en": "SpaceX recently confirmed that it placed speed limits on its Starlink internet service in Ukraine during October. The company claims these actions were necessary because the service was being used for unauthorized drone operations. Ukrainian officials argue that they received no warning before these changes were made. The situation has led to increased scrutiny from members of the US Congress. SpaceX maintains that its commercial service is intended for peaceful purposes rather than military use.",
+    "zh": "太空探索科技公司近期證實，他們在十月份對烏克蘭的星鏈網路服務實施了速度限制。該公司聲稱這些行動是必要的，因為該服務被用於未經授權的無人機行動。烏克蘭官員則主張，在這些變更實施前，他們未收到任何警告。此情況已導致美國國會議員加強審查。太空探索科技公司堅稱其商業服務旨在用於和平目的，而非軍事用途。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "SpaceX, the company led by Elon Musk, has provided new details regarding its decision to limit the speed of its Starlink internet service in Ukraine. In a public statement released on Wednesday, the company explained that it placed speed caps on its satellite network in October. According to SpaceX, this decision was made because the service was being used for \"extensive\" unauthorized drone operations during the ongoing war with Russia.",
+      "zh": "由馬斯克 (Elon Musk) 領導的太空探索科技公司 (SpaceX)，針對其限制烏克蘭星鏈 (Starlink) 網路服務速度的決定，提供了新的細節說明。該公司在週三發布的公開聲明中解釋，他們在十月份對其衛星網路實施了速度限制。根據太空探索科技公司的說法，這項決定是因為該服務在與俄羅斯的持續戰爭中，被用於「大規模」未經授權的無人機行動。"
+    },
+    {
+      "id": "p2",
+      "en": "Starlink has become a vital tool for Ukraine since Russia launched its full-scale invasion in February 2022. The service provides high-speed internet from space, which helps Ukrainian forces guide drones to targets and protect their skies. While SpaceX provides commercial internet to civilians, it also offers a separate, militarized service called Starshield for government customers. The US government has purchased access to Starshield and extended it to Ukraine, though the specific terms of these contracts have not been made public.",
+      "zh": "自從俄羅斯在二零二二年二月發動全面入侵以來，星鏈已成為烏克蘭的重要工具。這項服務提供來自太空的高速網路，協助烏克蘭軍隊引導無人機鎖定目標並保護領空。雖然太空探索科技公司為平民提供商業網路，但它也為政府客戶提供了一項名為「星盾 (Starshield)」的獨立軍事化服務。美國政府已購買了星盾的使用權並將其延伸至烏克蘭，儘管這些合約的具體條款尚未公開。"
+    },
+    {
+      "id": "p3",
+      "en": "SpaceX stated that its commercial Starlink service is meant for peaceful, civilian use and that military activity is prohibited under its terms of service. The company noted that it had provided tens of thousands of user terminals for humanitarian relief and critical communications. However, SpaceX reported that it discovered its network was being used for drone warfare, including the use of commercial Starlink devices purchased at retail stores. To address this, the company limited speeds to 80 miles per hour for certain connections.",
+      "zh": "太空探索科技公司表示，其商業星鏈服務旨在用於和平的平民用途，且根據其服務條款，軍事活動是被禁止的。該公司指出，他們已提供數萬台用戶終端設備，用於人道救援與關鍵通訊。然而，太空探索科技公司回報稱，他們發現其網路被用於無人機作戰，包括使用在零售商店購買的商業星鏈設備。為了處理此問題，該公司將特定連線的速度限制在每小時八十英里。"
+    },
+    {
+      "id": "p4",
+      "en": "Ukrainian officials have expressed frustration over the lack of communication regarding these changes. Denys Sienik, a diplomat at the Ukrainian Embassy in Washington, told the BBC that Ukraine had \"uninterrupted access\" to Starshield services before the restrictions were applied. Sienik stated that Ukraine never received any warnings that its systems were being misused. He added that the Ukrainian government has reached out to both SpaceX and the US military multiple times to seek clarification, but has not received clear answers.",
+      "zh": "烏克蘭官員對這些變更缺乏溝通表達了不滿。烏克蘭駐華盛頓大使館的外交官西尼克 (Denys Sienik) 向 BBC 表示，在限制措施實施前，烏克蘭對星盾服務擁有「不間斷的存取權」。西尼克指出，烏克蘭從未收到任何關於其系統被濫用的警告。他補充說，烏克蘭政府已多次聯繫太空探索科技公司與美國軍方尋求釐清，但尚未獲得明確的答覆。"
+    },
+    {
+      "id": "p5",
+      "en": "According to The Verge, SpaceX claimed its contract with the US Air Force was intended for land and sea use only, not for aircraft. The company said that it has since lifted the 80-mile-per-hour limit on certain government-managed lines to help protect Ukrainian civilians. However, SpaceX confirmed that these restrictions remain in place in territories currently occupied by Russia to prevent the network from being used for offensive drone attacks.",
+      "zh": "根據科技媒體 The Verge 報導，太空探索科技公司聲稱其與美國空軍的合約僅限於陸地與海上使用，並不包含航空器。該公司表示，此後已解除對部分政府管理線路每小時八十英里的限制，以協助保護烏克蘭平民。不過，太空探索科技公司證實，在目前被俄羅斯佔領的領土上，這些限制仍然有效，以防止該網路被用於攻擊性的無人機行動。"
+    },
+    {
+      "id": "p6",
+      "en": "This issue has attracted significant attention from the US Congress. As Democrats prepare to take control of both the House and the Senate in January, some lawmakers have begun to question the government's dependence on SpaceX technology. Senator Richard Blumenthal has already launched an inquiry into the matter. Some Democratic lawmakers have even suggested that new federal funding for SpaceX should be suspended while these investigations are ongoing. SpaceX responded by stating that it has briefed members of Congress from both political parties on the situation.",
+      "zh": "此議題已引起美國國會的高度關注。隨著民主黨準備在一月份接管參眾兩院，一些國會議員已開始質疑政府對太空探索科技公司技術的依賴。參議員布魯門塔 (Richard Blumenthal) 已針對此事展開調查。一些民主黨籍國會議員甚至建議，在調查進行期間，應暫停對太空探索科技公司提供新的聯邦資金。太空探索科技公司對此回應表示，已向兩黨的國會議員簡報過相關情況。"
+    },
+    {
+      "id": "p7",
+      "en": "There is also disagreement regarding the timing of these restrictions. Sienik noted that the slowdowns happened at the same time as a major increase in Russian aerial attacks against Ukraine. He cited United Nations data showing a 76 percent increase in civilian casualties between June and November 2026 compared to the previous year. While SpaceX maintains that its actions were consistent with its contractual obligations to the US Air Force, the Department of Defence has not yet verified these claims.",
+      "zh": "關於這些限制措施的時間點也存在分歧。西尼克指出，網速變慢的時間點，恰逢俄羅斯對烏克蘭的空中攻擊大幅增加之際。他引用聯合國的數據顯示，二零二六年六月至十一月期間的平民傷亡人數，與前一年相比增加了百分之七十六。雖然太空探索科技公司堅稱其行動符合對美國空軍的合約義務，但美國國防部尚未證實這些說法。"
+    },
+    {
+      "id": "p8",
+      "en": "As the war continues, the role of private technology companies in global conflicts remains a subject of intense debate. SpaceX says it is working to clarify its involvement and support for Ukraine, while also addressing what it calls \"misinformation\" about its services. For now, the future of these satellite connections remains a point of tension between the company, the Ukrainian government, and US lawmakers.",
+      "zh": "隨著戰爭持續，私人科技公司在全球衝突中的角色仍是激烈辯論的主題。太空探索科技公司表示，正致力於釐清其參與程度與對烏克蘭的支持，同時處理其所謂關於服務的「錯誤資訊」。目前，這些衛星連線的未來，仍是該公司、烏克蘭政府與美國國會議員之間緊張關係的焦點。"
+    }
+  ],
+  "wordCount": 682,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "extended",
+      "definitionEn": "To offer or make something available to someone.",
+      "definitionZh": "提供、給予（某物）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「延長」時間或距離，這裡指提供服務。文中：The US government has purchased access to Starshield and extended it to Ukraine, though the specific terms of these contracts have not been made public."
+    },
+    {
+      "term": "reached out to",
+      "definitionEn": "To try to communicate with someone, usually to ask for help or information.",
+      "definitionZh": "主動聯繫、聯絡（通常是為了尋求協助或釐清狀況）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "這是一個常見的商務與外交用語，指主動發起溝通。文中：He added that the Ukrainian government has reached out to both SpaceX and the US military multiple times to seek clarification, but has not received clear answers."
+    },
+    {
+      "term": "lifted",
+      "definitionEn": "To end a rule, restriction, or law.",
+      "definitionZh": "解除（限制、禁令等）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作「舉起」實體物品，這裡指撤銷限制。文中：The company said that it has since lifted the 80-mile-per-hour limit on certain government-managed lines to help protect Ukrainian civilians."
+    },
+    {
+      "term": "briefed",
+      "definitionEn": "To give someone official information or instructions about a situation.",
+      "definitionZh": "向某人做簡報、說明情況。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作形容詞（簡短的），這裡作動詞，指正式的資訊傳遞。文中：SpaceX responded by stating that it has briefed members of Congress from both political parties on the situation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BBC Technology",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "publishedAt": "2026-12-23T21:48:33Z"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "publishedAt": "2026-12-23T21:00:50Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "publishedAt": "2026-12-23T21:40:44Z"
+    }
+  ],
+  "story": {
+    "id": "spacex-starlink-restrictions-in-ukraine",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific action did SpaceX take to restrict the use of its commercial Starlink service for military purposes?",
+      "options": {
+        "A": "They completely deactivated all Starlink terminals in active combat zones.",
+        "B": "They implemented a speed restriction of 80 miles per hour on specific connections.",
+        "C": "They canceled all contracts with the US Air Force regarding satellite internet.",
+        "D": "They required all Ukrainian users to pay a higher fee for military-grade access."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段結尾，SpaceX 為了應對其商業網路被用於無人機作戰的情況，將特定連線的傳輸速度限制在每小時 80 英里。選項 A 錯誤，因為公司僅是限制速度而非完全關閉；選項 C 錯誤，文中提到的是與空軍的合約爭議，而非取消合約；選項 D 在文中並未提及。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the text, why might the Ukrainian government be particularly frustrated with SpaceX's decision?",
+      "options": {
+        "A": "Because SpaceX refused to provide any internet service to Ukraine from the start.",
+        "B": "Because the restrictions were applied without prior notification or dialogue.",
+        "C": "Because SpaceX charged them significantly more money for Starshield services.",
+        "D": "Because the US government officially ordered SpaceX to stop supporting Ukraine."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據第四段，烏克蘭外交官 Denys Sienik 明確表示，烏克蘭在限制措施實施前並未收到任何警告，且多次嘗試聯繫 SpaceX 與美國軍方尋求澄清卻未獲回應，這顯示了溝通上的缺失。選項 A 與事實不符；選項 C 文中提到合約內容未公開，未提及漲價；選項 D 文中並未提到美國政府下令停止支援。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the context of the final paragraph, what does the word 'tension' imply regarding the relationship between the involved parties?",
+      "options": {
+        "A": "A state of mutual cooperation and shared goals.",
+        "B": "A feeling of physical tightness in a mechanical device.",
+        "C": "A situation of strain, disagreement, or conflict.",
+        "D": "The process of extending a contract for a longer period."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。在文中，tension 用來描述 SpaceX、烏克蘭政府與美國國會之間因衛星服務限制而產生的摩擦與意見分歧。這是一種比喻用法，指涉關係處於緊繃與衝突狀態。選項 A 與文意完全相反；選項 B 是該詞的物理定義，在此處不適用；選項 D 與合約延長無關。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary focus of this article?",
+      "options": {
+        "A": "The technical specifications of how Starlink drones operate in combat.",
+        "B": "The history of Elon Musk's involvement in the Russian-Ukrainian war.",
+        "C": "The challenges and controversies surrounding the use of private satellite technology in a war zone.",
+        "D": "The legal battle between the US Congress and SpaceX over funding."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。本文整體探討了 SpaceX 作為私人企業，其技術在烏俄戰爭中扮演的角色，以及因限制服務而引發的軍事、外交與政治爭議。選項 A 僅是細節；選項 B 過於廣泛，文章重點在於特定服務限制；選項 D 僅是文章後半段提到的其中一個後續影響，而非核心主題。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
