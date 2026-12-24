@@ -1,0 +1,162 @@
+{
+  "id": "2026-12-24-concerns-over-ai-data-centers-and-astronomy",
+  "slug": "concerns-over-ai-data-centers-and-astronomy-dec-2026",
+  "publishedAt": "2026-12-24T22:13:40.400065Z",
+  "category": "energy",
+  "title": "A New Frontier in Space: The Conflict Between AI Data Centers and the Night Sky",
+  "subtitle": "As SpaceX plans to launch one million satellites for AI, astronomers warn that our view of the universe is at risk.",
+  "summary": {
+    "en": "SpaceX has received permission to launch up to one million satellites to create orbital AI data centers. This project, known as Starmind, aims to provide massive computing power from space. However, astronomers are deeply concerned about the impact on the night sky. They warn that these satellites will create light pollution and block our view of important space events. Experts argue that this could permanently damage our ability to study the cosmos.",
+    "zh": "太空探索科技公司已獲得許可，將發射多達一百萬顆衛星以建立軌道人工智慧資料中心。這項名為「星智」的計畫旨在從太空提供龐大的運算能力。然而，天文學家對此對夜空造成的影響深感擔憂。他們警告，這些衛星將產生光害並遮蔽我們觀察重要太空事件的視野。專家認為，這可能會永久損害我們研究宇宙的能力。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "For decades, looking up at the night sky meant seeing stars, planets, and the occasional shooting star. For amateur astronomers like Dave Mitsky, who has been watching the sky since the 1950s, the view has changed dramatically. Where there were once no artificial objects, there are now thousands of satellites moving across the sky. According to NPR, this change is becoming a serious problem for both hobbyists and professional scientists.",
+      "zh": "數十年來，仰望夜空意味著看見恆星、行星以及偶爾出現的流星。對於像米茨基 (Dave Mitsky) 這樣自 1950 年代起就開始觀星的業餘天文學家來說，眼前的景象已經發生了劇烈變化。過去原本沒有人造物體的地方，現在卻有數千顆衛星在天空中穿梭。根據美國公共廣播電台 (NPR) 的報導，這種改變正成為業餘愛好者與專業科學家共同面臨的嚴重問題。"
+    },
+    {
+      "id": "p2",
+      "en": "This issue is set to grow much larger. The Federal Communications Commission (FCC) recently gave SpaceX permission to launch up to one million satellites as part of a project called Starmind. The goal is to build giant AI data centers in orbit. The FCC believes this project is a bold step forward for computing power and American leadership. However, many experts outside the government are not so sure. They question if the technology is ready, if it makes financial sense, and, most importantly, what it will do to our view of space.",
+      "zh": "這個問題預計將會變得更加嚴重。美國聯邦傳播委員會 (FCC) 最近批准了太空探索科技公司 (SpaceX) 發射多達一百萬顆衛星的計畫，該計畫名為「星智」(Starmind)。其目標是在軌道上建立巨型人工智慧資料中心。聯邦傳播委員會認為，此計畫是運算能力與美國領導地位的一大躍進。然而，許多政府體系外的專家對此並不確定。他們質疑這項技術是否成熟、在財務上是否合理，以及最重要的是，這將會對我們觀察太空的視野造成什麼影響。"
+    },
+    {
+      "id": "p3",
+      "en": "Astronomers are sounding the alarm because the sky is already becoming crowded. There are currently about 17,000 active satellites in orbit, and 65% of them belong to SpaceX. As reported by The Verge, some astronomers worry that we will soon see more satellites than stars when we look up at night. These satellites reflect sunlight back to Earth, creating bright streaks in images taken by telescopes. This makes it very difficult for scientists to capture clear pictures of the universe.",
+      "zh": "天文學家正發出警訊，因為天空已經變得擁擠不堪。目前軌道上有約 1 萬 7 千顆運作中的衛星，其中 65% 屬於太空探索科技公司。根據科技新聞網站 The Verge 報導，一些天文學家擔心，我們很快就會在夜空中看到比星星更多的衛星。這些衛星會將陽光反射回地球，在望遠鏡拍攝的影像中留下明亮的光條，這使得科學家難以捕捉清晰的宇宙影像。"
+    },
+    {
+      "id": "p4",
+      "en": "For professional researchers, this is more than just an annoyance; it is a threat to discovery. Meredith Rawls, a research scientist at the University of Washington, explains that these crowded skies could block out fleeting events in space. Scientists might miss the chance to see asteroids or supernovae—exploding stars—because a satellite was in the way. Once these events are missed, they are gone forever. Olivier Hainaut of the European Southern Observatory noted that while a few thousand satellites were manageable, the number is now reaching a dangerous level. He estimates that once there are more than 100,000 satellites, the damage to astronomical data will become severe and difficult to fix.",
+      "zh": "對於專業研究人員來說，這不僅僅是困擾，更是對科學發現的威脅。華盛頓大學的研究科學家羅爾斯 (Meredith Rawls) 解釋說，這些擁擠的天空可能會遮蔽太空中稍縱即逝的現象。科學家可能會因為衛星擋住視線，而錯失觀察小行星或超新星（即爆炸恆星）的機會。一旦錯過這些事件，它們就永遠消失了。歐洲南天天文台的漢諾 (Olivier Hainaut) 指出，雖然幾千顆衛星尚可管理，但目前的數量正達到危險水準。他估計，一旦衛星數量超過 10 萬顆，對天文數據造成的損害將變得嚴重且難以修復。"
+    },
+    {
+      "id": "p5",
+      "en": "This problem is not limited to one specific place. Astronomers often build their observatories in remote areas, such as the Atacama Desert in Chile, to avoid light pollution from cities. However, as Rawls points out, you cannot escape satellite light pollution by going to a remote location. These satellites orbit the entire planet, meaning they can be seen from almost anywhere. This makes the traditional method of protecting telescopes by moving them away from human activity much less effective.",
+      "zh": "這個問題並不侷限於特定地點。天文學家通常會將天文台建在智利的阿塔卡馬沙漠等偏遠地區，以避開城市的燈光汙染。然而，正如羅爾斯所指出的，前往偏遠地區也無法逃避衛星帶來的光害。這些衛星繞行整個地球，意味著幾乎在任何地方都能看見它們。這使得透過遠離人類活動來保護望遠鏡的傳統方法，效果大打折扣。"
+    },
+    {
+      "id": "p6",
+      "en": "Beyond the scientific impact, there are also concerns about the ethics of using space in this way. Andy Lawrence, an astronomer at the University of Edinburgh, described the move as a \"classic land grab.\" He argues that companies are rushing to claim orbits for their own benefit without considering the environmental cost. He believes that space is a \"common good,\" and that treating it as a place to dump infrastructure is a mistake. While tech companies want to avoid the complaints they face when building data centers on the ground, critics argue that they are simply trading local problems for a global catastrophe.",
+      "zh": "除了科學影響之外，人們也對以這種方式利用太空的道德問題感到擔憂。愛丁堡大學的天文學家勞倫斯 (Andy Lawrence) 將此舉描述為「典型的圈地運動」。他認為，企業為了自身利益爭相搶佔軌道，卻未考慮環境成本。他認為太空是「公共財」，將其視為傾倒基礎設施的地方是錯誤的。雖然科技公司希望避免在地面建設資料中心時面臨的抱怨，但批評者認為，他們只是將地方性的問題轉變為全球性的災難。"
+    },
+    {
+      "id": "p7",
+      "en": "Despite the excitement from some government officials, the practical challenges are significant. Building and maintaining one million satellites in space is a massive task. There are issues with the cost of launching so many objects, the difficulty of keeping them cool, and the damage caused by space radiation. Because of these hurdles, some experts are skeptical that the full plan will ever happen. However, they warn that even if only a small part of the project is completed, it could still have a major negative effect on our ability to study the universe.",
+      "zh": "儘管一些政府官員感到興奮，但實際挑戰相當巨大。在太空中建造並維護一百萬顆衛星是一項艱鉅的任務。這涉及發射大量物體的成本、保持衛星冷卻的困難，以及太空輻射造成的損害等問題。由於這些障礙，一些專家懷疑該計畫是否能完全實現。然而，他們警告說，即使該計畫只完成了一小部分，仍可能對我們研究宇宙的能力產生重大的負面影響。"
+    },
+    {
+      "id": "p8",
+      "en": "As the number of satellites in orbit continues to rise, the debate over how we use space will likely intensify. For now, the scientific community is calling for more caution. They argue that we must balance the need for new technology with the need to protect our view of the stars. If we do not, we may find that our quest for more computing power comes at the cost of our connection to the rest of the universe.",
+      "zh": "隨著軌道上的衛星數量持續增加，關於我們如何利用太空的爭論可能會愈演愈烈。目前，科學界正呼籲採取更謹慎的態度。他們主張，我們必須在對新技術的需求與保護星空視野的需求之間取得平衡。如果我們不這麼做，可能會發現我們對運算能力的追求，是以犧牲我們與宇宙其餘部分的連結為代價。"
+    }
+  ],
+  "wordCount": 768,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "sounding the alarm",
+      "definitionEn": "To warn people about a danger or a serious problem.",
+      "definitionZh": "發出警報；提醒大家注意危險。",
+      "partOfSpeech": "idiom",
+      "noteZh": "這是一個慣用語，字面上是「敲響警鐘」，引申為公開警告。文中：Astronomers are sounding the alarm because the sky is already becoming crowded."
+    },
+    {
+      "term": "block out",
+      "definitionEn": "To stop light or a view from passing through or being seen.",
+      "definitionZh": "遮擋；阻擋（光線或視線）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "這裡指衛星遮擋了天文學家觀察太空的視線。文中：Meredith Rawls, a research scientist at the University of Washington, explains that these crowded skies could block out fleeting events in space."
+    },
+    {
+      "term": "land grab",
+      "definitionEn": "An act of taking control of land or territory quickly and unfairly.",
+      "definitionZh": "強佔土地；圈地行為。",
+      "partOfSpeech": "noun (idiomatic)",
+      "noteZh": "原指非法佔領土地，這裡比喻企業搶佔太空軌道資源。文中：Andy Lawrence, an astronomer at the University of Edinburgh, described the move as a \"classic land grab.\""
+    },
+    {
+      "term": "dump",
+      "definitionEn": "To put something in a place in a careless or untidy way.",
+      "definitionZh": "隨意傾倒；丟棄。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（垃圾場），這裡作動詞，強調企業不負責任地將基礎設施放置在太空。文中：He believes that space is a \"common good,\" and that treating it as a place to dump infrastructure is a mistake."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "publishedAt": "2026-12-24T10:01:00Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "title": "The night sky is not your server farm",
+      "publishedAt": "2026-12-24T12:00:00Z"
+    }
+  ],
+  "story": {
+    "id": "concerns-over-ai-data-centers-and-astronomy",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What is the primary reason that professional astronomers are concerned about the current number of satellites in orbit?",
+      "options": {
+        "A": "They fear that satellites will physically collide with ground-based telescopes.",
+        "B": "The sunlight reflected by satellites creates streaks that obstruct clear observations of space.",
+        "C": "The satellites are creating too much noise, which interferes with radio telescope data.",
+        "D": "The satellites are blocking the signals that astronomers send to explore distant planets."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段，天文學家擔心衛星會將陽光反射回地球，在望遠鏡拍攝的影像中留下明亮條紋（bright streaks），導致科學家難以捕捉清晰的宇宙影像。選項 A 錯誤，文中未提及衛星會撞擊地面望遠鏡；選項 C 雖然提到了科學儀器，但文中強調的是視覺影像而非噪音干擾；選項 D 則完全未在文中提及。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the information provided, why is moving observatories to remote locations like the Atacama Desert no longer a sufficient solution for astronomers?",
+      "options": {
+        "A": "Because the desert is becoming a popular tourist destination, causing light pollution.",
+        "B": "Because satellites are now being built to hover directly over these specific desert sites.",
+        "C": "Because the satellites orbit the entire planet and are visible regardless of ground-based light levels.",
+        "D": "Because the equipment required for modern space research is too heavy to transport to remote areas."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第五段，傳統上天文學家會移至偏遠地區以避開城市光害，但 Rawls 指出，由於衛星繞著整個地球運行，無論在何處都能看見，因此這種傳統保護措施已失去效用。選項 A 無關；選項 B 錯誤，衛星並非定點懸停在沙漠上方；選項 D 雖然是現實考量，但並非文章中解釋為何「避開光害無效」的原因。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the sixth paragraph, what does Andy Lawrence mean when he describes the expansion of satellite projects as a 'classic land grab'?",
+      "options": {
+        "A": "Companies are trying to buy land in space to build physical warehouses.",
+        "B": "Companies are rushing to claim and utilize orbital space for profit without considering the broader consequences.",
+        "C": "Companies are stealing technology from other nations to build their satellites faster.",
+        "D": "Companies are fighting each other for the best locations to launch their rockets on Earth."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。文中提到 \"land grab\" 是用來形容公司搶佔軌道資源的行為，意指這些企業為了自身利益，不顧環境成本地佔用公共資源。這是一種比喻用法，並非真的在買賣土地。選項 A 將其誤解為實體買賣；選項 C 與 D 皆偏離了文章中關於「太空作為公共財（common good）」與企業競爭的脈絡。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central message of the article regarding the rise of satellite projects like Starmind?",
+      "options": {
+        "A": "Technological progress in computing power is more important than the preservation of astronomical research.",
+        "B": "The government should immediately ban all private companies from launching objects into space.",
+        "C": "The rapid increase in satellites poses a significant threat to our ability to study the universe and requires a more cautious approach.",
+        "D": "SpaceX is the only company responsible for the current problems faced by the global scientific community."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章整體探討了衛星數量激增對天文學研究的威脅，並在結尾呼籲在追求科技進步（如計算能力）與保護觀測星空的能力之間取得平衡。選項 A 與文章立場相反；選項 B 過於極端，文中並未建議全面禁止；選項 D 雖然提到 SpaceX 佔比高，但文章重點在於整個產業的影響，而非單一公司。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
