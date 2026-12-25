@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-25-dutch-court-bans-meta-smart-glasses",
+  "slug": "dutch-court-bans-meta-smart-glasses-dec-2026",
+  "publishedAt": "2026-12-25T02:31:23.329017Z",
+  "category": "technology",
+  "title": "Dutch Court Orders Meta to Stop Selling Smart Glasses",
+  "subtitle": "A new legal ruling highlights growing concerns over privacy and hidden recording technology in public spaces.",
+  "summary": {
+    "en": "A Dutch court has officially ordered Meta to stop selling its smart glasses in the Netherlands. The judge ruled that the device poses a significant threat to the privacy of people who are recorded without their permission. Meta must also stop using recordings of Dutch residents to train its artificial intelligence systems. The company faces large daily fines if it does not follow these rules by January 18th. This decision follows complaints from consumer rights groups concerned about the rise of surveillance technology.",
+    "zh": "荷蘭法院正式下令 Meta 停止在荷蘭銷售其智慧眼鏡。法官裁定，該裝置對未經許可即被錄影的民眾隱私構成重大威脅。Meta 也必須停止使用荷蘭居民的錄影資料來訓練其人工智慧系統。若該公司未能在 1 月 18 日前遵守這些規定，將面臨高額的每日罰款。此項決定源於消費者權益團體對監控技術興起的擔憂所提出的申訴。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "A Dutch court has issued a major ruling against Meta, ordering the company to stop selling its smart glasses across the Netherlands. This decision is a significant update to the legal challenges the company has faced regarding its wearable technology. The court found that the glasses fail to protect the privacy of people who are filmed by users without their knowledge or consent.",
+      "zh": "荷蘭法院針對 Meta 發布了一項重大裁決，下令該公司停止在荷蘭境內銷售其智慧眼鏡。這項決定是該公司在穿戴式裝置技術方面所面臨法律挑戰的重大進展。法院認定，這些眼鏡未能保護那些在不知情或未經同意下被使用者拍攝的民眾隱私。"
+    },
+    {
+      "id": "p2",
+      "en": "According to The Verge, the judge decided that Meta’s current safety features are not enough. The glasses include a small light to show when they are recording, but the court questioned if this is truly effective. Because the glasses look like normal eyewear, it is very difficult for people in public to know if they are being filmed. The judge noted that this design makes it hard for individuals to feel comfortable or act naturally in public spaces, as they cannot easily tell if a device is a regular pair of glasses or a camera.",
+      "zh": "根據科技媒體 The Verge 報導，法官認為 Meta 目前的安全功能不足。雖然眼鏡配備了一個小燈來顯示錄影狀態，但法院質疑其是否真正有效。由於這些眼鏡外觀與一般眼鏡無異，公眾很難察覺自己是否正在被拍攝。法官指出，這種設計讓個人難以在公共場所感到自在或表現自然，因為他們無法輕易分辨裝置究竟是一副普通眼鏡還是一台攝影機。"
+    },
+    {
+      "id": "p3",
+      "en": "This legal action is the result of a case brought forward by several groups, including the Dutch consumer association Consumentenbond, as well as rights organizations Offlimits and The Firewall. These groups argue that the technology allows for secret recording, which they believe is a violation of European data privacy laws known as GDPR. GDPR stands for General Data Protection Regulation, which is a set of strict rules designed to protect how companies collect and use personal information from people in Europe.",
+      "zh": "這項法律行動是由多個團體共同發起的訴訟結果，其中包括荷蘭消費者協會（Consumentenbond）以及權利組織 Offlimits 和 The Firewall。這些團體主張，該技術允許秘密錄影，他們認為這違反了歐洲的資料隱私法，即「一般資料保護規則」（GDPR）。這是一套旨在規範企業如何蒐集與使用歐洲民眾個人資訊的嚴格法規。"
+    },
+    {
+      "id": "p4",
+      "en": "Beyond stopping sales, the court has placed strict limits on how Meta handles data. The company must stop processing any recordings of Dutch residents. Furthermore, Meta is no longer allowed to use these recordings to train its artificial intelligence models. AI training involves feeding large amounts of data into a computer system so it can learn to perform tasks, such as recognizing objects or understanding human speech.",
+      "zh": "除了停止銷售外，法院還對 Meta 處理資料的方式設下了嚴格限制。該公司必須停止處理任何荷蘭居民的錄影資料。此外，Meta 不得再利用這些錄影來訓練其人工智慧模型。人工智慧訓練涉及將大量資料輸入電腦系統，使其學習執行任務，例如辨識物體或理解人類語言。"
+    },
+    {
+      "id": "p5",
+      "en": "Meta has until January 18th to follow these new orders. If the company fails to comply by this date, it will face serious financial consequences. The court set a potential penalty of 100,000 euros per day, which is about 107,000 dollars. This daily fine could reach a maximum total of 10 million euros. These penalties apply directly to Meta, though they do not affect its manufacturing partner, Luxottica.",
+      "zh": "Meta 必須在 1 月 18 日前遵守這些新命令。若該公司未能在期限前配合，將面臨嚴重的財務後果。法院設定了每日 10 萬歐元（約 10 萬 7 千美元）的潛在罰款。這筆每日罰款最高可累計至 1,000 萬歐元。這些罰款直接針對 Meta，但不影響其製造合作夥伴陸遜梯卡（Luxottica）。"
+    },
+    {
+      "id": "p6",
+      "en": "Representatives from the groups that brought the case to court have expressed strong support for the ruling. Eric Smit, the chairman of The Firewall, stated that private companies should not be allowed to create a system where people are constantly watched. He argued that it is now the responsibility of government officials to take clear action and ensure that all wearable devices with cameras are properly regulated.",
+      "zh": "發起訴訟的團體代表對此裁決表示強力支持。The Firewall 主席史密特（Eric Smit）表示，不應允許私人企業建立一個讓人們時刻被監視的系統。他主張，政府官員現在有責任採取明確行動，確保所有配備攝影機的穿戴式裝置都受到適當監管。"
+    },
+    {
+      "id": "p7",
+      "en": "This ruling is part of a larger, ongoing debate about how much technology should be allowed to record our daily lives. As smart glasses and other wearable cameras become more common, courts and lawmakers are struggling to balance the benefits of new technology with the basic human right to privacy. For now, the decision in the Netherlands serves as a warning to tech companies that they must prioritize the comfort and privacy of the public when designing new products. Whether this ruling will lead to similar bans in other countries remains to be seen, but it marks a significant moment in the global conversation about digital surveillance.",
+      "zh": "這項裁決是關於科技應在多大程度上被允許記錄我們日常生活這場持續性辯論的一部分。隨著智慧眼鏡和其他穿戴式攝影機變得日益普及，法院與立法者正努力在科技帶來的便利與基本人權隱私之間取得平衡。目前，荷蘭的這項決定對科技公司發出了警告，提醒他們在設計新產品時，必須將公眾的舒適度與隱私置於優先地位。這項裁決是否會導致其他國家跟進禁令仍有待觀察，但它已成為全球數位監控對話中的一個重要時刻。"
+    }
+  ],
+  "wordCount": 612,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "brought forward",
+      "definitionEn": "To introduce or present a case or proposal for consideration.",
+      "definitionZh": "提出（案件或建議）以供審議。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "常見作「向前移動」，這裡指法律上的提出訴訟。文中：This legal action is the result of a case brought forward by several groups, including the Dutch consumer association Consumentenbond, as well as rights organizations Offlimits and The Firewall."
+    },
+    {
+      "term": "feeding",
+      "definitionEn": "To supply a machine or system with data or materials to process.",
+      "definitionZh": "將資料輸入或供給機器系統進行處理。",
+      "partOfSpeech": "verb (present participle)",
+      "noteZh": "常見作「餵食」，這裡指將數據輸入電腦系統。文中：AI training involves feeding large amounts of data into a computer system so it can learn to perform tasks, such as recognizing objects or understanding human speech."
+    },
+    {
+      "term": "comply",
+      "definitionEn": "To act in accordance with a wish, command, or legal requirement.",
+      "definitionZh": "遵守、服從（法規或命令）。",
+      "partOfSpeech": "verb",
+      "noteZh": "此詞在法律語境中較為正式，容易被誤認為一般的「同意」。文中：If the company fails to comply by this date, it will face serious financial consequences."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "publishedAt": "2026-12-24T12:34:55Z"
+    }
+  ],
+  "story": {
+    "id": "meta-banned-from-selling-smart-glasses-in-netherlands",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "meta-banned-from-selling-smart-glasses-in-dec-2026",
+        "title": "Dutch Court Bans Meta Smart Glasses Over Privacy Concerns",
+        "publishedAt": "2026-12-24T22:13:40.400065Z",
+        "category": "technology",
+        "summaryEn": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands. The judge ruled that the device violates important European data privacy laws. Meta must also stop processing recordings of Dutch people or using them for AI training. Consumer groups argue that the glasses make it too easy to film others without their permission. If Meta does not follow these orders by January 18th, it could face large daily fines."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What specific consequence will Meta face if they do not comply with the court's order by January 18th?",
+      "options": {
+        "A": "A total ban on all Meta products in the Netherlands.",
+        "B": "A daily financial penalty that could eventually total 10 million euros.",
+        "C": "A mandatory redesign of the glasses by their partner, Luxottica.",
+        "D": "The immediate deletion of all AI models trained by the company."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第五段，法院設定了每天 10 萬歐元的罰款，且該罰款上限總額為 1000 萬歐元。選項 A 錯誤，因為禁令僅限於智慧眼鏡，並非所有 Meta 產品；選項 C 錯誤，文中提到罰款不影響製造商 Luxottica，且未要求重新設計；選項 D 雖然提到禁止使用錄音訓練 AI，但並未要求刪除現有模型。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the court's reasoning, why might the current 'recording light' on the glasses be considered insufficient?",
+      "options": {
+        "A": "It is too bright and draws unnecessary attention to the wearer.",
+        "B": "It is technically unreliable and often fails to turn on during recording.",
+        "C": "It fails to clearly distinguish the device from ordinary, non-recording eyewear.",
+        "D": "It is located in a position on the frame that is easily covered by hair."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據第二段，法院質疑燈號的有效性，因為眼鏡外觀與普通眼鏡無異，導致旁人難以辨識該裝置是否正在錄影，進而感到不安。選項 A 與 D 文中皆未提及；選項 B 雖然提到法院質疑其有效性，但並非指技術故障，而是指設計上的辨識度問題。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what does the word 'surveillance' mean in the context of the global conversation?",
+      "options": {
+        "A": "The act of closely observing or monitoring people.",
+        "B": "The process of improving digital camera hardware.",
+        "C": "The legal protection of personal consumer data.",
+        "D": "The development of new artificial intelligence software."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。Surveillance 在此處指的是「監控」或「監視」，文中討論的是智慧眼鏡可能導致人們在公共場合不斷被拍攝，屬於數位監控的議題。選項 B、C、D 皆與「監控」的定義無關，其中 C 選項的 GDPR 相關規範是為了「防止」監控，而非監控本身。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of this article regarding Meta's smart glasses?",
+      "options": {
+        "A": "Meta is planning to release a new version of glasses that fully complies with GDPR.",
+        "B": "The Dutch court is solely focused on the financial impact of tech companies on the economy.",
+        "C": "The case highlights the tension between technological innovation and public privacy rights.",
+        "D": "Luxottica is the primary party responsible for the privacy violations mentioned in court."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章最後一段總結了這場裁決是關於「科技創新」與「隱私權」之間平衡的持續辯論。選項 A 文中未提及未來計畫；選項 B 錯誤，法院關注的是隱私而非經濟影響；選項 D 錯誤，文章第五段明確指出罰款對象是 Meta，而非製造商 Luxottica。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
