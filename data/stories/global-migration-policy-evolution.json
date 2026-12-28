@@ -1,0 +1,37 @@
+{
+  "id": "global-migration-policy-evolution",
+  "title": "The Global Evolution of International Migration Policies",
+  "subtitle": "A five-part series examining how nations are reshaping borders and labor policies in a changing world.",
+  "description": "This series explores the complex shift in global migration governance, moving from historical open-door policies to modern, security-focused frameworks. It provides readers with the vocabulary and context to understand one of the most significant geopolitical issues of the 21st century.",
+  "category": "politics",
+  "status": "active",
+  "updatedAt": "2026-12-28T07:43:40.405681Z",
+  "cadence": "5-part reading path. Complete series available.",
+  "articles": [
+    {
+      "slug": "global-migration-policy-evolution-part-1",
+      "label": "Part 1",
+      "note": "Explaining the transition from post-WWII labor migration to contemporary security-focused border management."
+    },
+    {
+      "slug": "global-migration-policy-evolution-part-2",
+      "label": "Part 2",
+      "note": "Identifying the competing interests of governments, humanitarian NGOs, and labor markets."
+    },
+    {
+      "slug": "global-migration-policy-evolution-part-3",
+      "label": "Part 3",
+      "note": "Focusing on the shift toward 'externalization' (outsourcing border control) and the use of surveillance technology."
+    },
+    {
+      "slug": "global-migration-policy-evolution-part-4",
+      "label": "Part 4",
+      "note": "Analyzing the real-world effects of restrictive policies on migrant communities and host country economies."
+    },
+    {
+      "slug": "global-migration-policy-evolution-part-5",
+      "label": "Part 5",
+      "note": "Discussing the future of migration governance, including climate migration and the need for global cooperation."
+    }
+  ]
+}
