@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-30-google-investigates-major-ai-code-theft",
+  "slug": "google-investigates-major-ai-code-theft-dec-2026",
+  "publishedAt": "2026-12-30T23:51:23.048950Z",
+  "category": "technology",
+  "title": "Google Investigates Major Theft of Artificial Intelligence Code",
+  "subtitle": "Hackers accessed sensitive software during the holidays, raising concerns about the security of advanced AI models.",
+  "summary": {
+    "en": "Google recently reported that a hacker stole code from its Gemini 4 artificial intelligence models. The attack happened over the Christmas holiday using stolen employee login information. Google says that no customer data or unreleased models were affected by the breach. The FBI is currently working with the company to identify the person responsible for the theft. This incident highlights the growing risks facing major technology companies as they develop powerful AI systems.",
+    "zh": "Google 近期通報，一名駭客竊取了其 Gemini 4 人工智慧模型的程式碼。這起攻擊發生在聖誕假期期間，駭客使用了竊取來的員工登入資訊。Google 表示，該漏洞並未影響任何客戶資料或尚未發布的模型。聯邦調查局目前正與該公司合作，以識別竊案的負責人。此事件凸顯了大型科技公司在開發強大人工智慧系統時，所面臨的風險正日益增加。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Google, one of the world's leading technology companies, is currently dealing with a serious security breach. During the recent Christmas holiday, an unknown hacker managed to steal secret code from the company’s powerful artificial intelligence (AI) systems. According to NPR News, the attacker gained access to a private testing platform by using a stolen employee credential—a digital key used to verify a worker's identity.",
+      "zh": "全球領先的科技公司之一 Google，目前正處理一起嚴重的安全漏洞事件。在最近的聖誕假期期間，一名身分不明的駭客成功竊取了該公司強大人工智慧系統的機密程式碼。根據美國國家公共廣播電台（NPR）報導，攻擊者利用竊取來的員工憑證——一種用於驗證員工身分的數位鑰匙——進入了一個私人測試平台。"
+    },
+    {
+      "id": "p2",
+      "en": "The stolen software belongs to Google’s Gemini 4 models, known as Hydrogen and Carbon. These models were released in November 2026 and are designed to perform tasks and answer questions for users. While Gemini Hydrogen is used for everyday tasks and search functions, Google notes that Gemini Carbon is special because it provides the company’s strongest cybersecurity capabilities to date. The Verge reports that the attack took place on December 24th and 25th, targeting a standalone cloud testing environment where these models were hosted.",
+      "zh": "被竊取的軟體屬於 Google 的 Gemini 4 模型，分別稱為「氫」（Hydrogen）與「碳」（Carbon）。這些模型於 2026 年 11 月發布，旨在為使用者執行任務並回答問題。Google 指出，雖然 Gemini 氫用於日常任務與搜尋功能，但 Gemini 碳較為特殊，因為它提供了該公司迄今最強大的網路安全防護能力。科技媒體 The Verge 報導稱，這起攻擊發生在 12 月 24 日與 25 日，目標是一個託管這些模型的獨立雲端測試環境。"
+    },
+    {
+      "id": "p3",
+      "en": "In a public blog post, Google officials Heather Adkins and Chris Betz explained that the company’s security teams successfully blocked the attacker’s access after the two-day period. They stated that there are no signs of model tampering or unauthorized access to customer, user, or training data. Furthermore, the company emphasized that the intruder did not reach any of Google’s unreleased, next-generation AI projects. Despite these assurances, the exact nature of the stolen code remains a subject of discussion.",
+      "zh": "在公開的部落格文章中，Google 官員艾金斯（Heather Adkins）與貝茲（Chris Betz）解釋，該公司的安全團隊在兩天後成功阻斷了攻擊者的存取權限。他們表示，目前沒有跡象顯示模型遭到竄改，或是客戶、使用者及訓練資料遭到未經授權的存取。此外，該公司強調入侵者並未接觸到任何 Google 尚未發布的次世代人工智慧專案。儘管有這些保證，被竊程式碼的確切性質仍是各界討論的焦點。"
+    },
+    {
+      "id": "p4",
+      "en": "The incident has attracted the attention of federal authorities. According to The Verge, the FBI is investigating the cyberattack, although the agency has declined to provide specific comments on the case. Because Google has not shared full details about what was taken, there is significant speculation among technology experts. Some people are worried that the hacker may have obtained \"model weights.\" These are the numerical parameters that act like the \"brain\" of an AI, helping it decide how to respond to inputs. If these weights were stolen, they could be highly valuable and create a major security risk for the entire industry.",
+      "zh": "此事件已引起聯邦當局的注意。根據 The Verge 報導，聯邦調查局（FBI）正在調查這起網路攻擊，儘管該機構拒絕針對此案發表具體評論。由於 Google 未分享關於被竊內容的完整細節，科技專家之間出現了大量揣測。有些人擔心駭客可能取得了「模型權重」。這些數值參數如同人工智慧的「大腦」，協助它決定如何回應輸入的資訊。若這些權重遭到竊取，它們將極具價值，並對整個產業構成重大的安全風險。"
+    },
+    {
+      "id": "p5",
+      "en": "This event is part of a larger trend of cyber threats against major tech companies. Google noted that it has seen many attempts to access or steal code from AI developers recently. \"Countering fast-moving adversaries targeting leading AI companies requires collective defense,\" the company wrote in its disclosure. Google plans to continue working with law enforcement to identify the attacker while also sharing threat intelligence with its partners to strengthen defenses across the industry.",
+      "zh": "此事件是針對大型科技公司網路威脅趨勢的一部分。Google 指出，近期已觀察到許多試圖存取或竊取人工智慧開發者程式碼的行為。該公司在揭露資訊時寫道：「對抗針對領先人工智慧公司、行動迅速的對手，需要集體的防禦。」Google 計畫持續與執法單位合作以識別攻擊者，同時與合作夥伴分享威脅情報，以強化整個產業的防禦能力。"
+    },
+    {
+      "id": "p6",
+      "en": "The theft has also caught the attention of lawmakers in Washington. For a long time, government officials and cybersecurity experts have expressed fear that powerful AI tools could cause serious harm if they fall into the wrong hands. Because of these risks, both the Senate and the House of Representatives have requested that the leaders of top AI companies, including Google, testify on Capitol Hill to explain how they are protecting their technology.",
+      "zh": "這起竊案也引起了華盛頓立法者的關注。長期以來，政府官員與網路安全專家一直擔憂，強大的人工智慧工具若落入不肖之徒手中，可能會造成嚴重危害。由於這些風險，參議院與眾議院皆已要求包括 Google 在內的頂尖人工智慧公司負責人前往國會山莊作證，說明他們如何保護其技術。"
+    },
+    {
+      "id": "p7",
+      "en": "As the investigation continues, the tech industry is watching closely. The breach serves as a reminder that as AI becomes more capable, it also becomes a more attractive target for hackers. While Google maintains that the incident was limited to a specific testing environment, the fact that such a major company was successfully targeted highlights the difficulty of keeping advanced software safe. For now, Google is focusing on its investigation and working to ensure that its future models remain secure from similar attacks. The company has officially described the event as a \"material cybersecurity incident\" in its reports to financial regulators, showing just how seriously it views the situation.",
+      "zh": "隨著調查持續進行，科技產業正密切關注。這起漏洞事件提醒人們，隨著人工智慧變得愈發強大，它也成為駭客眼中更具吸引力的目標。雖然 Google 堅稱該事件僅限於特定的測試環境，但像這樣的大公司遭到成功攻擊的事實，凸顯了保護先進軟體的困難度。目前，Google 正專注於調查工作，並致力於確保其未來的模型能免受類似攻擊。該公司在提交給金融監管機構的報告中，正式將此事件描述為「重大網路安全事件」，顯示其對此情況的重視程度。"
+    }
+  ],
+  "wordCount": 645,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "standalone",
+      "definitionEn": "Operating independently or separately from other systems.",
+      "definitionZh": "獨立的；單機的。",
+      "partOfSpeech": "adjective",
+      "noteZh": "常被誤認為是動詞片語，這裡作為形容詞修飾環境。文中：The Verge reports that the attack took place on December 24th and 25th, targeting a standalone cloud testing environment where these models were hosted."
+    },
+    {
+      "term": "weights",
+      "definitionEn": "Numerical values in an AI model that determine the strength of connections between data points.",
+      "definitionZh": "（AI領域的）權重；參數。",
+      "partOfSpeech": "noun (plural)",
+      "noteZh": "常見於健身或物理（重量），這裡指AI模型的內部參數。文中：Some people are worried that the hacker may have obtained \"model weights.\""
+    },
+    {
+      "term": "material",
+      "definitionEn": "Significant or important enough to affect a decision or situation.",
+      "definitionZh": "重大的；實質的。",
+      "partOfSpeech": "adjective",
+      "noteZh": "常見作名詞（材料），這裡作形容詞表示「重大的」。文中：The company has officially described the event as a \"material cybersecurity incident\" in its reports to financial regulators, showing just how seriously it views the situation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NPR News",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "publishedAt": "2026-12-30T17:16:54Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "publishedAt": "2026-12-30T14:28:47Z"
+    }
+  ],
+  "story": {
+    "id": "google-investigates-major-ai-code-theft",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what specific action did Google take regarding the stolen code after the two-day breach?",
+      "options": {
+        "A": "They immediately notified the FBI to start an investigation.",
+        "B": "They blocked the attacker's access to the testing platform.",
+        "C": "They deleted all model weights to prevent further theft.",
+        "D": "They released a public apology to all affected users."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段，Google 的安全團隊在兩天的入侵期間結束後，成功阻斷了攻擊者的存取權限。選項 A 雖然 FBI 有介入調查，但這並非 Google 在事件當下採取的直接行動；選項 C 文章中並未提到 Google 刪除了模型權重；選項 D 文章中並未提到 Google 發布了對用戶的公開道歉，僅提到發布了部落格文章說明情況。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the potential impact of the stolen code?",
+      "options": {
+        "A": "The stolen code allows hackers to control all of Google's future AI projects.",
+        "B": "The breach has caused a permanent shutdown of the Gemini Hydrogen model.",
+        "C": "The theft of 'model weights' could pose a significant security danger to the AI industry.",
+        "D": "Google's security teams were unable to protect any data from the hackers."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章第四段提到，專家擔心駭客可能取得了「模型權重」（model weights），這些參數如同 AI 的大腦，若遭竊取，將對整個產業構成重大安全風險。選項 A 不正確，因為文章第三段明確指出駭客並未接觸到未發布的下一代 AI 專案；選項 B 文章並未提到 Gemini Hydrogen 被永久關閉；選項 D 與文章第三段提到的「未發現模型篡改或未經授權存取用戶數據」相矛盾。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what does the phrase 'material cybersecurity incident' suggest about how Google views the event?",
+      "options": {
+        "A": "The event is considered significant and impactful enough to require formal financial reporting.",
+        "B": "The event was a physical attack on the company's office hardware.",
+        "C": "The event was only a minor, unimportant technical glitch.",
+        "D": "The event involved the theft of physical materials from the company's warehouse."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。在商業與法律語境中，「material」一詞意指「重大的」或「實質性的」。文中提到 Google 向金融監管機構報告此事件為「material cybersecurity incident」，顯示出該公司認為此事件對其營運或財務具備重大影響，必須正式揭露。選項 B 與 D 皆將「material」誤解為「物質的」或「實體的」，與文中資安事件語境不符；選項 C 與「重大」的定義完全相反。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary message of this article?",
+      "options": {
+        "A": "Google has successfully improved its cybersecurity to prevent all future attacks.",
+        "B": "The FBI has officially blamed Google for poor security practices.",
+        "C": "AI systems are becoming more powerful and, consequently, more attractive targets for cyberattacks.",
+        "D": "The government has decided to ban all AI testing environments in the United States."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章最後一段總結指出，此事件提醒我們，隨著 AI 技術變得更強大，它也成為駭客更感興趣的目標。全文圍繞著 Google 的資安漏洞、潛在風險以及對產業的影響，強調了資安防禦的重要性。選項 A 與文末提到的「持續調查」及「面臨挑戰」不符；選項 B 文章僅提到 FBI 正在調查，並未指責 Google；選項 D 文章僅提到國會要求聽證，並未提及要禁止 AI 測試。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}

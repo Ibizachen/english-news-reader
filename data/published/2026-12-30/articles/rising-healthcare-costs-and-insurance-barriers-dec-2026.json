@@ -1,88 +1,82 @@
 {
   "id": "2026-12-30-rising-healthcare-costs-and-insurance-barriers",
   "slug": "rising-healthcare-costs-and-insurance-barriers-dec-2026",
-  "publishedAt": "2026-12-30T02:40:05.495605Z",
+  "publishedAt": "2026-12-30T23:51:23.048950Z",
   "category": "health",
-  "title": "New Hurdles in Modern Medicine: Why Patients Struggle to Access Essential Treatments",
-  "subtitle": "From HIV prevention to pain management, insurance barriers and complex medical systems are making it harder for patients to get the care they need.",
+  "title": "Even with Private Insurance, Medical Debt Follows Serious Injuries",
+  "subtitle": "New research shows that having health coverage is not always enough to protect patients from financial ruin after a traumatic accident.",
   "summary": {
-    "en": "Recent studies highlight that many patients face significant difficulties when trying to access modern medical treatments. For those seeking long-acting HIV prevention, insurance denials and complex pharmacy rules are major barriers. Meanwhile, new research on pain management shows that many patients who stop long-term opioid therapy often restart it within months. Experts argue that these patterns suggest a need for better support and clearer medical guidelines. Ultimately, these findings point to a healthcare system that is becoming increasingly difficult for both patients and doctors to navigate.",
-    "zh": "近期研究強調，許多患者在嘗試取得現代醫療治療時面臨重大困難。對於尋求長效愛滋病毒預防的患者而言，保險拒付與複雜的藥局規定是主要障礙。同時，關於疼痛管理的新研究顯示，許多停止長期鴉片類藥物治療的患者，往往在幾個月內又重新開始使用。專家認為，這些模式顯示醫療界需要更好的支持與更明確的醫療指引。總結來說，這些發現指出醫療體系正變得越來越難以讓患者與醫師順利運作。"
+    "en": "A new study reveals that many working-age adults still face significant medical debt after suffering a traumatic injury. While uninsured patients are hit the hardest, those with private insurance are also seeing their debts rise over time. Researchers suggest that current insurance plans often fail to provide enough protection against high out-of-pocket costs. This problem is expected to get worse as federal limits on these costs continue to increase. Experts warn that financial stress can even lead to worse health outcomes for recovering patients.",
+    "zh": "一項新研究顯示，許多勞動年齡的成年人在遭受創傷性傷害後，仍面臨沉重的醫療債務。雖然沒有保險的病患受創最深，但擁有私人保險的病患債務也在逐年增加。研究人員認為，目前的保險計畫往往無法提供足夠的保障，以抵禦高昂的自付費用。隨著聯邦政府對這些費用的上限持續調高，此問題預計將進一步惡化。專家警告，財務壓力甚至可能導致復原中的病患健康狀況惡化。"
   },
   "paragraphs": [
     {
       "id": "p1",
-      "en": "Healthcare systems in the United States are facing new challenges as patients struggle to access essential medicines. Recent reports indicate that even when effective treatments exist, administrative hurdles and insurance policies often prevent patients from receiving them. This is particularly clear in the case of long-acting injectable (LAI) drugs used for HIV pre-exposure prophylaxis (PrEP) — a medicine taken to prevent HIV infection before exposure to the virus.",
-      "zh": "美國的醫療體系正面臨新的挑戰，患者在取得必要藥物時困難重重。近期報告指出，即便已有有效的治療方式，行政障礙與保險政策往往導致患者無法順利獲得藥物。在用於愛滋病毒暴露前預防投藥（PrEP）的長效針劑藥物上，這種情況尤為明顯；這類藥物是在接觸病毒前服用，以預防愛滋病毒感染。"
+      "en": "Following recent reports on the difficulties patients face when trying to access essential medicines and specialized care, new research highlights another major problem in the healthcare system: the rise of medical debt. A study published in JAMA Surgery shows that even people with private health insurance often struggle to pay their bills after a serious accident. This finding adds to growing concerns about how insurance plans are structured and whether they truly protect patients when they need help the most.",
+      "zh": "繼近期關於病患在取得必要藥物與專科照護時面臨困難的報導後，一項新研究凸顯了醫療體系中的另一個重大問題：醫療債務的增加。發表於《美國醫學會外科期刊》（JAMA Surgery）的一項研究顯示，即使是擁有私人醫療保險的人，在遭遇嚴重意外後，往往也難以支付醫療帳單。這項發現加深了各界對於保險計畫架構的擔憂，並質疑這些計畫在病患最需要協助時，是否真的能提供保障。"
     },
     {
       "id": "p2",
-      "en": "A recent study presented at the IDWeek annual meeting examined 170 adults who were prescribed these long-acting injections between early 2022 and early 2026. According to MedPage Today, more than 40% of these patients never actually received the medication. The primary reason for this failure was not a lack of interest from the patients, but rather problems with insurance coverage. More than half of the patients who failed to start treatment cited a lack of pharmacy benefits, while over 40% reported that their insurance company denied the request through a process called prior authorization — a requirement where a doctor must get approval from the insurance company before the drug is covered.",
-      "zh": "一項在 IDWeek 年度會議上發表的最新研究，調查了二零二二年年初至二零二六年年初期間，獲開立此類長效針劑的一百七十名成年患者。根據 MedPage Today 報導，超過百分之四十的患者實際上從未取得藥物。造成此結果的主因並非患者缺乏意願，而是保險給付的問題。在未能開始治療的患者中，超過半數表示缺乏藥局福利，而超過百分之四十的患者則表示，保險公司透過「事前審核」程序拒絕了申請；這是一項要求醫師必須先取得保險公司核准，藥物費用才能獲得給付的規定。"
+      "en": "According to MedPage Today, researchers looked at data from nearly 4,000 lower-income adults in Michigan who were treated for traumatic injuries between 2018 and 2022. The study focused on working-age people, aged 18 to 64, who earned less than $60,000 per year. The goal was to see how medical debt changed in the 18 months following a hospital visit. The results were concerning for both those without insurance and those with private plans.",
+      "zh": "根據醫療新聞網站 MedPage Today 的報導，研究人員分析了二〇一八年至二〇二二年期間，密西根州近四千名因創傷性傷害接受治療的低收入成人數據。該研究聚焦於十八至六十四歲、年收入低於六萬美元的勞動人口。研究目標是觀察病患在就醫後的十八個月內，醫療債務的變化情形。結果顯示，無論是沒有保險的人，還是擁有私人保險計畫的人，情況都令人擔憂。"
     },
     {
       "id": "p3",
-      "en": "Aditi Ramakrishnan, MD, of Washington University in St. Louis, noted that while these injectable drugs have the potential to end the HIV epidemic, the current system is too fragmented. She explained that limited clinic infrastructure, high costs, and complex ways of sourcing drugs create significant barriers. The study found that patients on Medicaid — a government program that provides health coverage to low-income individuals — were much more likely to be denied access than those with private insurance. Ramakrishnan suggested that simpler reimbursement models and expanded insurance coverage are necessary steps to make these life-saving treatments more accessible to everyone who needs them.",
-      "zh": "聖路易華盛頓大學（Washington University in St. Louis）的拉馬克里希南醫師（Aditi Ramakrishnan）指出，儘管這些針劑藥物有潛力終結愛滋病毒流行，但目前的體系過於破碎。她解釋說，診所基礎設施有限、成本高昂以及藥物採購途徑複雜，都構成了顯著的障礙。研究發現，使用「醫療補助計畫」（Medicaid，一項為低收入戶提供醫療保障的政府計畫）的患者，比起擁有私人保險的患者，更容易被拒絕給付。拉馬克里希南建議，簡化給付模式並擴大保險覆蓋範圍，是讓所有需要的人都能取得這些救命藥物的必要步驟。"
+      "en": "John Scott, a doctor at the University of Washington and one of the study’s authors, explained that trauma is a perfect way to test how well insurance works. He noted that nobody chooses to be in a car crash or has time to shop around for the best hospital price while in an ambulance. Despite this, the study found that by 18 months after an injury, the average medical debt for privately insured patients had risen by $920. For those without any insurance, the debt increased by $1,855. In contrast, patients on Medicaid—a government program that provides health coverage for low-income individuals—saw almost no change in their debt levels.",
+      "zh": "華盛頓大學（University of Washington）醫師、同時也是該研究作者之一的史考特（John Scott）解釋說，創傷是檢驗保險運作效能的最佳方式。他指出，沒有人會選擇發生車禍，也不會在搭乘救護車時還有時間去貨比三家，尋找價格最合理的醫院。儘管如此，研究發現，在受傷後的十八個月內，擁有私人保險的病患平均醫療債務增加了九百二十美元。對於完全沒有保險的人來說，債務則增加了一千八百五十五美元。相比之下，使用「醫療補助計畫」（Medicaid，一項為低收入者提供醫療保障的政府計畫）的病患，其債務水準幾乎沒有變化。"
     },
     {
       "id": "p4",
-      "en": "Beyond HIV prevention, the healthcare system is also grappling with the complex issue of long-term pain management. A separate study published in JAMA Internal Medicine and reported by MedPage Today looked at millions of patients who had stopped long-term prescription opioid therapy. The researchers found that more than 40% of these patients restarted their opioid medication within six months of stopping. While the total number of people using these painkillers is decreasing, the proportion of patients who return to long-term use has actually grown over the last decade.",
-      "zh": "除了愛滋病毒預防之外，醫療體系也正努力應對長期疼痛管理的複雜議題。另一項發表於《美國醫學會內科醫學期刊》（JAMA Internal Medicine）並由 MedPage Today 報導的研究，觀察了數百萬名停止長期處方鴉片類藥物治療的患者。研究人員發現，超過百分之四十的患者在停藥後六個月內又重新開始使用。雖然使用這類止痛藥的總人數正在下降，但恢復長期使用的患者比例在過去十年中實際上有所增加。"
+      "en": "This difference exists because of how private insurance plans are designed. Many private plans require patients to pay \"deductibles\" and \"co-insurance,\" which are parts of the medical bill that the patient must pay themselves before the insurance company covers the rest. Over the last ten years, these costs have been pushed more and more onto the patients. Dr. Scott noted that while Medicaid has very low costs for patients, private plans often leave people with large bills that eventually go to collection agencies—companies that try to get money from people who have not paid their debts.",
+      "zh": "這種差異源於私人保險計畫的設計方式。許多私人計畫要求病患支付「自負額」與「共同保險」，這些是醫療帳單中必須由病患自行負擔的部分，保險公司才會支付剩餘費用。過去十年來，這些成本越來越多地轉嫁到病患身上。史考特醫師指出，雖然醫療補助計畫對病患收取的費用極低，但私人計畫往往會讓民眾背負鉅額帳單，最終導致債務被轉交給討債公司，也就是那些專門向未償還債務者追討款項的機構。"
     },
     {
       "id": "p5",
-      "en": "This trend raises difficult questions for doctors. Alexander Chaitoff, MD, of the University of Michigan Medical School, and his team pointed out that current medical guidelines often encourage doctors to help patients stop using opioids, yet many patients eventually return to them. This suggests that the current approach to pain management may not be working for everyone. Some experts, such as Michael Incze, MD, and Timothy Anderson, MD, noted that it remains unclear whether restarting these drugs leads to positive or negative health outcomes. They emphasized that more research is needed to understand the circumstances behind why patients return to these treatments.",
-      "zh": "此趨勢為醫師帶來了棘手的問題。密西根大學醫學院（University of Michigan Medical School）的柴托夫醫師（Alexander Chaitoff）及其團隊指出，目前的醫療指引常鼓勵醫師協助患者停止使用鴉片類藥物，然而許多患者最終仍會回頭使用。這顯示目前的疼痛管理方式可能並不適用於所有人。部分專家，如英澤醫師（Michael Incze）與安德森醫師（Timothy Anderson）提到，目前尚不清楚重新使用這些藥物會帶來正面還是負面的健康結果。他們強調，需要進行更多研究，以了解患者回頭使用這些治療背後的具體情況。"
+      "en": "Experts are worried that the situation will become even harder for patients in the coming years. Dr. Scott pointed out that the federal limit on how much a person has to pay out-of-pocket for in-network care is set to rise to $12,000 by 2027. He argued that this amount is far too high for someone earning a modest salary. For a person making $38,000 a year, which was the average income in the study, a $12,000 bill is a massive burden that can lead to long-term financial problems.",
+      "zh": "專家擔心，未來幾年病患的處境將會更加艱難。史考特醫師指出，聯邦政府規定病患在醫療網內照護的年度自付額上限，預計將在二〇二七年提高至一萬兩千美元。他認為，對於領取普通薪資的人來說，這個金額實在太高了。以研究中平均年收入三萬八千美元的受試者為例，一萬兩千美元的帳單是一筆沉重的負擔，可能導致長期的財務問題。"
     },
     {
       "id": "p6",
-      "en": "Some doctors argue that for certain patients, the benefits of long-term opioid use may outweigh the risks. Xavier Jimenez, MD, of Northwell Long Island Jewish Medical Center, commented that while not everyone with chronic pain needs long-term opioids, some individuals clearly do. He suggested that the medical community needs to find ways to offer these treatments in safe and careful ways, rather than simply trying to stop their use entirely. The study authors concluded that instead of just focusing on stopping the medication, the medical field should focus on supporting patients and identifying which factors make it more likely for someone to need long-term care.",
-      "zh": "部分醫師主張，對於特定患者而言，長期使用鴉片類藥物的益處可能大於風險。諾斯威爾長島猶太醫學中心（Northwell Long Island Jewish Medical Center）的希門尼斯醫師（Xavier Jimenez）評論道，雖然並非每位慢性疼痛患者都需要長期使用鴉片類藥物，但部分人士顯然有此需求。他建議醫療界應設法以安全且謹慎的方式提供這些治療，而非僅是試圖完全禁止使用。研究作者總結認為，醫療領域不應只聚焦於停藥，而應著重於支持患者，並找出哪些因素會導致患者更有可能需要長期照護。"
+      "en": "Beyond the financial impact, there is a clear connection between money and physical health. Dr. Scott told MedPage Today that it is heartbreaking to watch a patient’s worry about money turn into a worse illness. When patients are stressed about their ability to pay for their care, they may be less likely to seek follow-up treatment or follow their doctor’s advice, which can slow down their recovery. The study suggests that while many of these patients are technically covered by insurance, they are not adequately protected from the high costs of modern medical care.",
+      "zh": "除了財務衝擊外，金錢與身體健康之間也有明顯的關聯。史考特醫師告訴 MedPage Today，看著病患因擔憂金錢而導致病情惡化，令人感到心碎。當病患為了支付醫療費用而感到壓力時，他們可能較不願意尋求後續治療或遵循醫囑，這會拖慢復原進度。研究顯示，雖然許多病患在名義上擁有保險，但他們並未獲得足夠的保障，以抵禦現代醫療的高昂成本。"
     },
     {
       "id": "p7",
-      "en": "These two issues — access to HIV prevention and the management of chronic pain — highlight a broader problem in modern healthcare. Whether it is through insurance denials or a lack of clear guidelines for pain management, patients are often caught in the middle of a system that is difficult to navigate. As experts continue to study these trends, the message remains the same: the current methods for delivering care are not meeting the needs of all patients. To improve health outcomes, policymakers and medical providers must work together to simplify access to new treatments and create more flexible, patient-centered strategies for long-term care.",
-      "zh": "這兩個議題——愛滋病毒預防的取得與慢性疼痛的管理——凸顯了現代醫療體系中更廣泛的問題。無論是透過保險拒付還是缺乏明確的疼痛管理指引，患者往往被困在一個難以應對的體系之中。隨著專家持續研究這些趨勢，核心訊息依然不變：目前的照護提供方式並未滿足所有患者的需求。為了改善健康成果，政策制定者與醫療提供者必須共同合作，簡化新療法的取得途徑，並為長期照護制定更靈活、以患者為中心的策略。"
+      "en": "This research serves as a warning that the current structure of private health insurance is failing to meet the needs of many working families. As costs continue to rise, the gap between having insurance and being truly protected from financial disaster is becoming wider. For many, a single traumatic event is enough to cause years of financial struggle, regardless of their insurance status. As policymakers look for ways to improve the healthcare system, these findings suggest that addressing out-of-pocket costs must be a top priority.",
+      "zh": "這項研究提出了一項警訊，顯示現行的私人醫療保險結構未能滿足許多勞動家庭的需求。隨著成本持續攀升，擁有保險與真正免於財務災難之間的鴻溝正變得越來越大。對許多人而言，無論保險狀況如何，單一的創傷事件就足以造成長達數年的財務困境。當決策者尋求改善醫療體系的方法時，這些發現顯示，解決自付費用問題必須列為首要任務。"
     }
   ],
-  "wordCount": 768,
+  "wordCount": 718,
   "readingLevel": "B1-B2",
   "keyTerms": [
     {
-      "term": "grappling with",
-      "definitionEn": "Trying hard to deal with or understand a difficult problem.",
-      "definitionZh": "努力處理、設法解決（困難的問題）。",
+      "term": "shop around",
+      "definitionEn": "To compare prices or services from different businesses before deciding which one to choose.",
+      "definitionZh": "貨比三家，比較不同服務或價格。",
       "partOfSpeech": "phrasal verb",
-      "noteZh": "原意為「扭打」，這裡引申為處理棘手問題。文中：Beyond HIV prevention, the healthcare system is also grappling with the complex issue of long-term pain management."
+      "noteZh": "此片語在日常生活中常指購物，但在醫療情境下指病患無法在緊急時刻比較醫院價格。文中：He noted that nobody chooses to be in a car crash or has time to shop around for the best hospital price while in an ambulance."
     },
     {
-      "term": "outweigh",
-      "definitionEn": "To be greater or more significant than something else.",
-      "definitionZh": "比……更重要、大於……。",
-      "partOfSpeech": "verb",
-      "noteZh": "由 out- (超過) + weigh (重量) 組成，指價值或影響力超過另一方。文中：Some doctors argue that for certain patients, the benefits of long-term opioid use may outweigh the risks."
+      "term": "out-of-pocket",
+      "definitionEn": "Referring to expenses that a person must pay with their own money, rather than being covered by insurance.",
+      "definitionZh": "自付額的，指保險不給付、需由個人負擔的費用。",
+      "partOfSpeech": "adjective",
+      "noteZh": "這是一個常見的商業與醫療用語，字面意思容易誤解為「口袋外面」。文中：Dr. Scott pointed out that the federal limit on how much a person has to pay out-of-pocket for in-network care is set to rise to $12,000 by 2027."
     },
     {
-      "term": "caught in the middle",
-      "definitionEn": "To be involved in a difficult situation between two opposing sides or systems.",
-      "definitionZh": "夾在中間，處於兩難或受困的境地。",
-      "partOfSpeech": "idiom",
-      "noteZh": "形容無法控制局面，被困在系統之間。文中：Whether it is through insurance denials or a lack of clear guidelines for pain management, patients are often caught in the middle of a system that is difficult to navigate."
+      "term": "collection agencies",
+      "definitionEn": "Businesses that are hired to collect unpaid debts from people on behalf of other companies.",
+      "definitionZh": "討債公司，受委託向欠款人追討債務的機構。",
+      "partOfSpeech": "noun",
+      "noteZh": "此處的 collection 並非「收藏」，而是指「催收債務」。文中：Dr. Scott noted that while Medicaid has very low costs for patients, private plans often leave people with large bills that eventually go to collection agencies—companies that try to get money from people who have not paid their debts."
     }
   ],
   "sources": [
     {
       "name": "MedPage Today",
-      "url": "https://www.medpagetoday.com/spotlight/idweek-hiv/124446",
-      "title": "Insurance-Related Barriers Slow Access to Long-Acting Injectable HIV PrEP Drugs",
-      "publishedAt": "2026-12-29T16:26:52Z"
-    },
-    {
-      "name": "MedPage Today",
-      "url": "https://www.medpagetoday.com/painmanagement/opioids/124441",
-      "title": "Many Opioid Users Stop and Restart. Is It a Problem?",
-      "publishedAt": "2026-12-29T13:30:00Z"
+      "url": "https://www.medpagetoday.com/surgery/generalsurgery/124456",
+      "title": "Even Private Insurance May Not Keep Medical Debt at Bay After Injury",
+      "publishedAt": "2026-12-30T16:00:00Z"
     }
   ],
   "story": {
@@ -104,11 +98,11 @@
         "summaryEn": "Healthcare providers are seeing a sharp rise in psychiatric crises among patients with dementia. Families often find it difficult to access the specialized care their loved ones need during these emergencies. Experts note that our current medical systems are not well-equipped to handle these complex cases. Mobile crisis teams in various regions are reporting that a large portion of their calls now involve seniors with memory issues. Without better facilities and support, many patients face dangerous situations that could be avoided."
       },
       {
-        "slug": "dementia-and-the-psychiatric-healthcare-crisis-dec-2026",
-        "title": "A Growing Emergency: Why Dementia Patients Are Struggling to Find Help",
-        "publishedAt": "2026-12-28T02:06:28.870202Z",
+        "slug": "rising-healthcare-costs-and-insurance-barriers-dec-2026",
+        "title": "New Hurdles in Modern Medicine: Why Patients Struggle to Access Essential Treatments",
+        "publishedAt": "2026-12-30T02:40:05.495605Z",
         "category": "health",
-        "summaryEn": "Recent reports show that more people with dementia are facing dangerous psychiatric emergencies. Families often find that hospitals and care centers are not equipped to handle these complex cases. Experts warn that the lack of specialized facilities is making the situation worse. Mobile crisis teams are seeing a sharp increase in calls related to memory loss and confusion. Without better support, many seniors are left without the care they desperately need."
+        "summaryEn": "Recent studies highlight that many patients face significant difficulties when trying to access modern medical treatments. For those seeking long-acting HIV prevention, insurance denials and complex pharmacy rules are major barriers. Meanwhile, new research on pain management shows that many patients who stop long-term opioid therapy often restart it within months. Experts argue that these patterns suggest a need for better support and clearer medical guidelines. Ultimately, these findings point to a healthcare system that is becoming increasingly difficult for both patients and doctors to navigate."
       }
     ]
   },
@@ -116,54 +110,54 @@
     {
       "id": "q1",
       "type": "detail",
-      "question": "According to the study on HIV pre-exposure prophylaxis (PrEP), what was the most common reason patients failed to start their prescribed long-acting injections?",
+      "question": "According to the study, what was the financial outcome for patients covered by Medicaid 18 months after their traumatic injury?",
       "options": {
-        "A": "The patients lost interest in the treatment.",
-        "B": "The patients lacked pharmacy benefits.",
-        "C": "The clinics lacked the necessary infrastructure to administer the drug.",
-        "D": "The insurance companies denied the request through prior authorization."
+        "A": "Their medical debt increased by approximately $920.",
+        "B": "Their medical debt increased by approximately $1,855.",
+        "C": "They experienced almost no change in their medical debt levels.",
+        "D": "They saw their medical debt decrease due to government subsidies."
       },
-      "correct": "B",
-      "explanationZh": "正確答案為 B。根據文章第二段，研究指出超過 40% 的患者未能開始治療，其中超過半數（即超過 20% 的總數）是因為缺乏藥局福利（pharmacy benefits）。選項 A 錯誤，因為文章明確指出並非患者缺乏興趣；選項 C 是專家提到的系統問題之一，但非導致該研究中患者無法開始治療的主因；選項 D 雖然也是原因之一，但佔比（超過 40% 的患者中，有 40% 遭遇此問題）低於缺乏藥局福利的比例。"
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據文章第三段，研究指出在受傷後的 18 個月內，私人保險患者的債務增加了 920 美元，無保險者增加了 1,855 美元，而 Medicaid 患者的債務水準則幾乎沒有變化。選項 A 是私人保險者的數據，選項 B 是無保險者的數據，選項 D 雖然提到政府補助，但文章並未說債務減少，僅說沒有變化。"
     },
     {
       "id": "q2",
       "type": "inference",
-      "question": "Based on the information provided, what can be inferred about the relationship between insurance type and access to HIV prevention?",
+      "question": "What can be inferred about the relationship between insurance type and financial vulnerability for the patients in the study?",
       "options": {
-        "A": "Private insurance companies are more likely to approve prior authorization than government programs.",
-        "B": "Patients with Medicaid have a higher barrier to accessing new medical treatments than those with private insurance.",
-        "C": "Government programs like Medicaid cover more HIV prevention drugs than private insurance plans.",
-        "D": "The fragmented healthcare system affects only low-income patients, not those with private insurance."
+        "A": "Private insurance is inherently worse than having no insurance at all.",
+        "B": "Government-sponsored programs provide more consistent financial protection than many private plans for lower-income individuals.",
+        "C": "The study suggests that patients should avoid emergency care if they have a low annual income.",
+        "D": "All insurance plans are equally ineffective at protecting patients from debt after a serious accident."
       },
       "correct": "B",
-      "explanationZh": "正確答案為 B。文章第三段提到，研究發現使用 Medicaid（政府補助低收入戶的醫療計畫）的患者，比擁有私人保險的患者更容易被拒絕給藥。這顯示了保險類型直接影響了取得治療的難易度。選項 A 無法由文中直接推論；選項 C 與文中提到的 Medicaid 患者更容易被拒絕的事實相反；選項 D 錯誤，因為文章僅強調 Medicaid 患者「更容易」被拒絕，並未表示私人保險患者完全不受系統碎片化的影響。"
+      "explanationZh": "正確答案為 B。綜合第三段與第四段可知，私人保險因包含高額自付額（deductibles）與共保（co-insurance），導致患者即便有保險仍會背負債務，而 Medicaid 患者則因低成本負擔而債務穩定。選項 A 過度推論，文章並未說私人保險比無保險更差；選項 C 錯誤，因為文章提到沒人能選擇車禍；選項 D 錯誤，因為 Medicaid 明顯表現較佳。"
     },
     {
       "id": "q3",
       "type": "vocabulary",
-      "question": "In the final paragraph, the author writes that patients are often 'caught in the middle' of a system that is difficult to navigate. What does 'caught in the middle' mean in this context?",
+      "question": "In the fourth paragraph, what does the word 'pushed' mean in the context of 'these costs have been pushed more and more onto the patients'?",
       "options": {
-        "A": "Patients are physically located between two different medical clinics.",
-        "B": "Patients are forced to choose between two equally bad medical treatments.",
-        "C": "Patients are negatively impacted by conflicts between insurance policies and medical needs.",
-        "D": "Patients are actively involved in the decision-making process of the healthcare system."
+        "A": "Physically moved an object from one place to another.",
+        "B": "Increased the amount of pressure applied to a surface.",
+        "C": "Transferred the responsibility for payment to someone else.",
+        "D": "Forced someone to perform a difficult task."
       },
       "correct": "C",
-      "explanationZh": "正確答案為 C。「Caught in the middle」在此處為慣用語，意指處於兩難或不利的夾縫中。文中描述患者因保險否決、行政程序與醫療指引的不完善，導致無法順利獲得治療，正是因為他們處於保險公司規定與醫師專業建議之間的矛盾地帶。選項 A 是字面錯誤解讀；選項 B 錯誤，因為文中並非討論治療選擇的困難，而是取得治療的困難；選項 D 錯誤，因為這與文中描述的患者無助感完全相反。"
+      "explanationZh": "正確答案為 C。在此語境下，「pushed onto」並非指物理上的推動，而是指將原本可能由保險公司負擔的費用，轉嫁給患者承擔。選項 A 是字面意思，不適用於費用；選項 B 是物理壓力，與財務無關；選項 D 雖然有強迫之意，但「轉嫁責任」才是該片語在財務語境下的精確含義。"
     },
     {
       "id": "q4",
       "type": "main_idea",
-      "question": "What is the primary message of the article regarding the current state of the healthcare system?",
+      "question": "What is the primary message of the article regarding the current state of private health insurance?",
       "options": {
-        "A": "The healthcare system is successfully reducing the use of long-term opioid therapy.",
-        "B": "New medical treatments for HIV are too expensive for the government to support.",
-        "C": "Medical doctors are solely responsible for the current barriers in patient care.",
-        "D": "Existing healthcare delivery methods are failing to meet patient needs, requiring more flexible and simplified strategies."
+        "A": "Private insurance companies are intentionally trying to bankrupt their policyholders.",
+        "B": "The cost of medical trauma is rising faster than the rate of inflation in the United States.",
+        "C": "Private health insurance plans often fail to protect working families from significant financial hardship after a medical emergency.",
+        "D": "Medical debt is primarily a problem for people who choose not to purchase any form of health insurance."
       },
-      "correct": "D",
-      "explanationZh": "正確答案為 D。文章最後一段總結了 HIV 預防與慢性疼痛管理兩個案例，指出目前的醫療照護系統在行政與指引上存在缺失，導致患者受苦。作者強調政策制定者與醫療提供者必須合作，簡化流程並採取以患者為中心的策略。選項 A 僅討論了疼痛管理的一小部分；選項 B 並非文章主旨；選項 C 錯誤，因為文章將問題歸咎於系統性的碎片化與保險政策，而非單一醫師的責任。"
+      "correct": "C",
+      "explanationZh": "正確答案為 C。文章的核心主旨在於探討私人保險結構的缺陷，導致即使有保險的家庭在面臨重大醫療意外時，仍會陷入財務危機。選項 A 過於主觀且無依據；選項 B 雖提及成本上升，但非文章核心；選項 D 錯誤，因為文章特別強調了擁有私人保險的患者也面臨債務問題，而非僅限於無保險者。"
     }
   ],
   "aiGenerated": true,

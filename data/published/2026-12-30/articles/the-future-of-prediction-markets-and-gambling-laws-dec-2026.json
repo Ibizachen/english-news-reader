@@ -1,0 +1,165 @@
+{
+  "id": "2026-12-30-the-future-of-prediction-markets-and-gambling-laws",
+  "slug": "the-future-of-prediction-markets-and-gambling-laws-dec-2026",
+  "publishedAt": "2026-12-30T23:51:23.048950Z",
+  "category": "economics",
+  "title": "New Laws and Court Rulings Challenge the Future of Prediction Markets",
+  "subtitle": "As government officials and judges crack down on 'event contracts,' the companies behind them face an uncertain future.",
+  "summary": {
+    "en": "Recent legislative and judicial actions have significantly limited the growth of prediction markets in the United States. New federal laws now ban betting on sensitive topics like war and death, while courts have consistently ruled that sports-related contracts are simply gambling. Despite claims from companies like Kalshi that they offer financial tools rather than bets, legal pressure is mounting. These developments follow concerns about suspicious trading activity and potential insider information on platforms like Polymarket. The industry must now decide whether to follow strict state gambling laws or risk being shut down entirely.",
+    "zh": "近期的立法與司法行動已大幅限制了美國預測市場的成長。新的聯邦法律現已禁止針對戰爭與死亡等敏感議題進行投注，而法院也一再裁定體育相關合約本質上就是賭博。儘管像 Kalshi 這類公司聲稱它們提供的是金融工具而非賭注，但法律壓力正日益增加。這些發展源於外界對 Polymarket 等平台上可疑交易活動與潛在內線資訊的擔憂。該產業現在必須決定是要遵守嚴格的州賭博法規，還是面臨被全面關閉的風險。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "The landscape for prediction markets in the United States has changed dramatically in recent weeks. Following a period of rapid growth, these platforms now face a wave of new federal restrictions and unfavorable court rulings that challenge their core business models. The most significant change comes from the White House, where the president recently signed the Death Bets Act into law. This legislation explicitly bans federally regulated prediction markets from offering contracts that are expected to depend on the death of an individual. This move aims to prevent platforms from profiting from war, violence, or kidnapping.",
+      "zh": "美國預測市場的環境在近幾週發生了劇烈變化。在經歷了一段快速成長期後，這些平台如今面臨一波新的聯邦限制與不利的法院判決，這些挑戰正衝擊著它們的核心商業模式。最重大的變革來自白宮，總統近期簽署了《死亡賭注法案》（Death Bets Act）並使其生效。該法案明確禁止受聯邦監管的預測市場提供預期會取決於個人死亡的合約。此舉旨在防止平台從戰爭、暴力或綁架事件中獲利。"
+    },
+    {
+      "id": "p2",
+      "en": "These new legal hurdles follow a series of controversies involving suspicious trading patterns. According to The Verge, an analytics firm recently identified dozens of new accounts on the prediction market Polymarket that placed highly successful, well-timed wagers just before a U.S. military strike on Cuba. These events have intensified the debate over whether these platforms are being used for legitimate financial forecasting or as tools for illegal insider trading. While Polymarket has previously argued that its activities are protected as free speech, the government is moving quickly to tighten control over what these markets can offer.",
+      "zh": "這些新的法律障礙源於一系列涉及可疑交易模式的爭議。根據科技新聞網站《The Verge》報導，一家分析公司近期在預測市場平台 Polymarket 上發現數十個新帳號，這些帳號在美國對古巴發動軍事打擊前，進行了精準且獲利豐厚的下注。這些事件加劇了外界的辯論：這些平台究竟是用於合法的金融預測，還是被當作非法內線交易的工具。儘管 Polymarket 先前主張其活動受言論自由保護，但政府正迅速採取行動，加強對這些市場可提供項目的管控。"
+    },
+    {
+      "id": "p3",
+      "en": "At the heart of the conflict is a disagreement over how to define these platforms. Companies like Kalshi have long argued that they do not offer gambling. Instead, they claim their users are buying “event contracts” or “swaps”—financial tools that allow people to trade on the possibility of specific outcomes. Kalshi has even sued several states to prevent them from enforcing local gambling laws, arguing that only federal regulators, such as the Commodity Futures Trading Commission (CFTC), have the authority to oversee their business. The CFTC has supported this view in the past, claiming exclusive power to regulate these markets.",
+      "zh": "衝突的核心在於對這些平台定義的歧見。像 Kalshi 這類公司長期以來主張它們提供的並非賭博。相反地，它們聲稱用戶購買的是「事件合約」或「交換合約」——這是一種允許人們針對特定結果的可能性進行交易的金融工具。Kalshi 甚至控告多個州，試圖阻止它們執行當地的賭博法規，並主張只有聯邦監管機構，例如商品期貨交易委員會（CFTC），才有權監督其業務。商品期貨交易委員會過去曾支持此觀點，聲稱擁有監管這些市場的專屬權力。"
+    },
+    {
+      "id": "p4",
+      "en": "However, the courts have increasingly rejected the idea that these contracts are anything other than gambling. In a significant ruling this past August, the U.S. Court of Appeals for the Ninth Circuit decided that Nevada has the right to stop Kalshi from offering sports wagers. Writing for the court, Judge Ryan Nelson noted that the substance of these contracts is sports gambling, regardless of the terminology used. The court compared the situation to a famous line from Shakespeare, stating that calling a bet by a different name does not change its true nature. The ruling highlighted that users on these platforms can perform actions identical to traditional betting, such as choosing a point spread or creating complex parlays, which are bets on multiple outcomes at once.",
+      "zh": "然而，法院已越來越傾向於駁回這些合約並非賭博的主張。在今年八月的一項重大判決中，美國第九巡迴上訴法院裁定，內華達州有權禁止 Kalshi 提供體育賽事投注。法官萊恩·尼爾森（Ryan Nelson）在代表法院撰寫意見書時指出，無論使用何種術語，這些合約的本質就是體育博弈。法院將此情況比喻為莎士比亞的名言，指出將賭注換個名稱並不會改變其真實本質。該判決強調，這些平台的用戶可以進行與傳統博弈無異的操作，例如選擇讓分盤或建立複雜的連串過關投注，即同時針對多個結果進行下注。"
+    },
+    {
+      "id": "p5",
+      "en": "This judicial trend has continued across the country, with both Trump-appointed judges and those appointed by Democratic presidents ruling against the companies. According to Ars Technica, these court decisions mean that Kalshi’s sports betting services are no longer available nationwide. States that have strict laws against gambling are now in a stronger position to block these platforms from operating within their borders. Some states may even force these companies to pay back money to consumers who participated in what the courts now consider illegal gambling.",
+      "zh": "這種司法趨勢已蔓延至全美，無論是川普任命的法官還是民主黨總統任命的法官，皆對這些公司做出不利判決。根據科技媒體《Ars Technica》報導，這些法院判決意味著 Kalshi 的體育博弈服務已無法在全美範圍內提供。那些對賭博有嚴格法律規範的州，現在更有立場阻止這些平台在其境內營運。部分州甚至可能強制這些公司向參與了法院現已認定為非法賭博活動的消費者退還款項。"
+    },
+    {
+      "id": "p6",
+      "en": "Lawmakers are also pushing for further restrictions. Senators Adam Schiff and John Curtis have introduced the Prediction Markets Are Gambling Act, which seeks to ban the sports betting and casino-style contracts that currently make up the vast majority of trading volume on these platforms. A report from the CFTC found that through September, sports wagers and parlays accounted for approximately 86 percent of all trading activity on these markets. Senator Curtis has been a vocal critic, stating that these platforms must not be allowed to use federal financial regulations to avoid state and tribal gambling laws.",
+      "zh": "國會議員也正推動進一步的限制。參議員亞當·希夫（Adam Schiff）與約翰·柯蒂斯（John Curtis）提出了《預測市場即賭博法案》（Prediction Markets Are Gambling Act），旨在禁止目前佔這些平台絕大多數交易量的體育博弈與賭場風格合約。商品期貨交易委員會的一份報告發現，截至九月，體育賽事投注與連串過關投注約佔這些市場所有交易活動的百分之八十六。柯蒂斯參議員一直以來都是直言不諱的批評者，他表示絕不能允許這些平台利用聯邦金融法規來規避州政府與原住民部落的賭博法規。"
+    },
+    {
+      "id": "p7",
+      "en": "For the companies involved, the future remains uncertain. Kalshi has already begun referencing the new federal laws in filings to the Supreme Court, attempting to argue that if the federal government is now regulating these specific areas, states should not be allowed to interfere with other types of wagers. However, as the legal pressure grows, industry experts suggest that these platforms may eventually have to change their entire business model. To survive, they might be forced to follow the same strict rules as traditional sportsbooks and casinos, including paying taxes and complying with the specific gambling laws of every state where they operate.",
+      "zh": "對於相關企業而言，未來仍充滿不確定性。Kalshi 已開始在提交給最高法院的文件中引用新的聯邦法律，試圖主張如果聯邦政府現在已在監管這些特定領域，那麼各州就不應被允許干預其他類型的投注。然而，隨著法律壓力增加，產業專家認為這些平台最終可能必須改變其整個商業模式。為了生存，它們可能被迫遵循與傳統運動博弈公司及賭場相同的嚴格規定，包括繳納稅款，並遵守其營運所在各州的特定賭博法規。"
+    }
+  ],
+  "wordCount": 768,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "landscape",
+      "definitionEn": "The general situation or environment in a particular area of activity.",
+      "definitionZh": "（某個領域的）局勢、環境或概況。",
+      "partOfSpeech": "noun (metaphorical)",
+      "noteZh": "常見指自然風景，這裡指產業環境。文中：The landscape for prediction markets in the United States has changed dramatically in recent weeks."
+    },
+    {
+      "term": "tighten",
+      "definitionEn": "To make rules or control stricter.",
+      "definitionZh": "加強、收緊（管制或限制）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見指物理上的「拉緊」，這裡指對政策的管制。文中：the government is moving quickly to tighten control over what these markets can offer."
+    },
+    {
+      "term": "block",
+      "definitionEn": "To prevent something from happening or someone from doing something.",
+      "definitionZh": "阻止、阻礙。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（積木、街區），這裡作動詞用。文中：States that have strict laws against gambling are now in a stronger position to block these platforms from operating within their borders."
+    },
+    {
+      "term": "filings",
+      "definitionEn": "Official documents submitted to a court or government agency.",
+      "definitionZh": "（提交給法院或政府的）正式文件、存檔。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見指「銼刀」或「歸檔」動作，這裡指法律程序中的正式文件。文中：Kalshi has already begun referencing the new federal laws in filings to the Supreme Court"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "publishedAt": "2026-12-30T12:00:04Z"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "publishedAt": "2026-12-30T18:25:25Z"
+    }
+  ],
+  "story": {
+    "id": "global-economic-risks-and-market-volatility",
+    "type": "update",
+    "previousArticles": [
+      {
+        "slug": "global-economic-risks-and-market-volatility-dec-2026",
+        "title": "Suspicious Betting on Military Strikes Raises Concerns Over Prediction Markets",
+        "publishedAt": "2026-12-30T02:40:05.495605Z",
+        "category": "economics",
+        "summaryEn": "Recent betting activity on the prediction market Polymarket has raised serious concerns about potential insider trading. Dozens of new accounts placed highly successful bets on a U.S. military strike in Cuba just before it happened. These events have prompted lawmakers to push for stricter rules on prediction markets. A new bill, the DEATH BETS Act, aims to ban betting on war and death. Experts and officials are now calling for investigations to protect national security and the integrity of these platforms."
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the report from the CFTC, what is the primary driver of trading volume on prediction market platforms?",
+      "options": {
+        "A": "Contracts related to the death of individuals.",
+        "B": "Sports wagers and casino-style parlays.",
+        "C": "Financial forecasting regarding military strikes.",
+        "D": "Swaps involving federal regulatory oversight."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第六段，CFTC 的報告指出，截至九月為止，體育博弈與連串投注（parlays）佔了這些平台所有交易活動的約 86%。選項 A 雖然在第一段提到，但那是被新法禁止的項目，並非交易量的主力。選項 C 是關於 Polymarket 的爭議事件，並非整體交易量的主因。選項 D 的「交換合約」是平台自稱的業務名義，而非實際交易量最大的類別。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the legal strategy of companies like Kalshi regarding state versus federal authority?",
+      "options": {
+        "A": "They prefer state-level regulation to avoid stricter federal oversight.",
+        "B": "They argue that federal regulations should supersede state gambling laws.",
+        "C": "They believe that the Supreme Court will ultimately declare all gambling legal.",
+        "D": "They are actively lobbying for the 'Prediction Markets Are Gambling Act' to pass."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第三段，Kalshi 曾主張只有聯邦監管機構（如 CFTC）有權監督其業務，藉此對抗各州的地方法律。這顯示他們試圖利用聯邦權力來凌駕於各州法律之上。選項 A 與事實相反，他們一直在對抗各州法律。選項 C 文章並未提及他們對最高法院判決的樂觀預期。選項 D 是錯誤的，因為該法案旨在對他們進行更嚴格的限制，他們不可能支持。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fourth paragraph, the court references a famous line from Shakespeare when stating that 'calling a bet by a different name does not change its true nature.' What does the word 'substance' mean in this context?",
+      "options": {
+        "A": "The essential reality or true character of something.",
+        "B": "A physical material or chemical matter.",
+        "C": "The main topic or subject matter of a conversation.",
+        "D": "A significant amount of wealth or assets."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。文中提到「the substance of these contracts is sports gambling」，意指這些合約的「本質」或「核心實質」就是運動博弈，無論平台如何稱呼它們。選項 B 指的是物理上的「物質」，不符合文意。選項 C 提到的「主題」雖接近，但 substance 在此處強調的是事物的「本質」，而非討論的「題目」。選項 D 的「資產」與此句語境完全無關。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "Which of the following best summarizes the central theme of the article?",
+      "options": {
+        "A": "The technological advancements that have made prediction markets more accurate.",
+        "B": "The history of how the CFTC was established to regulate financial markets.",
+        "C": "The growing legal and regulatory challenges threatening the business models of prediction markets.",
+        "D": "The success of prediction markets in preventing illegal insider trading."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。整篇文章從聯邦限制、法院判決、到議員推動的新法案，都在討論預測市場平台如何面臨日益嚴峻的法律與監管壓力，導致其商業模式受到挑戰。選項 A 文章未提及技術進步。選項 B 僅提到 CFTC 的角色，非文章主旨。選項 D 錯誤，文章反而提到這些平台被懷疑涉及內線交易，而非成功防止了它。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
