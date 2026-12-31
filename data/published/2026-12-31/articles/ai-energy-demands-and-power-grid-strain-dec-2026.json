@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-31-ai-energy-demands-and-power-grid-strain",
+  "slug": "ai-energy-demands-and-power-grid-strain-dec-2026",
+  "publishedAt": "2026-12-31T22:14:18.352773Z",
+  "category": "technology",
+  "title": "The Hidden Energy Cost of the AI Revolution",
+  "subtitle": "As tech giants build massive data centers, they are changing how the world produces and uses electricity.",
+  "summary": {
+    "en": "The rapid growth of artificial intelligence is creating a massive demand for electricity. Tech companies are now building their own power infrastructure to support new data centers. This trend is forcing a difficult choice between clean energy goals and the need for reliable power. Some companies are turning to nuclear energy and fossil fuels to keep their systems running. Local communities are worried about how these projects will affect their daily lives and energy bills.",
+    "zh": "人工智慧的快速成長正創造出龐大的電力需求。科技公司目前正自行建造能源基礎設施以支援新的資料中心。這種趨勢迫使企業必須在潔淨能源目標與可靠電力需求之間做出困難的抉擇。部分公司正轉向核能與化石燃料以維持系統運作。當地社區則擔憂這些計畫將如何影響其日常生活與電費支出。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "The rise of artificial intelligence is changing more than just how we work and communicate; it is changing how we power our world. As tech companies build larger and more complex data centers—the giant buildings that house the computers running AI—they require huge amounts of electricity. This demand is now so great that tech giants are becoming major energy producers, moving far beyond their traditional role as simple buyers of power.",
+      "zh": "人工智慧的興起不僅改變了我們工作與溝通的方式，更正在改變我們為世界提供能源的方式。隨著科技公司建造規模更大、更複雜的資料中心（即容納運作人工智慧電腦的巨型建築），它們需要消耗龐大的電力。這種需求目前已大到讓科技巨頭轉變為主要的能源生產者，遠遠超越了它們過去僅作為電力購買者的傳統角色。"
+    },
+    {
+      "id": "p2",
+      "en": "According to The Verge, the scale of this change is massive. In rural Louisiana, a project linked to Meta has grown significantly. Originally, the data center was expected to use three times the electricity of New Orleans. Now, the project has expanded, and local utility company Entergy plans to build ten new gas plants to meet the need. This has caused worry among local residents who fear the noise, construction, and potential increase in their own electricity bills.",
+      "zh": "根據科技媒體「邊緣」（The Verge）報導，這項變革的規模相當巨大。在路易斯安那州的鄉村地區，一個與臉書母公司 Meta 相關的計畫已顯著擴張。起初，該資料中心的預期用電量是紐奧良市的三倍。如今，該計畫規模擴大，當地的公用事業公司安特吉（Entergy）計畫興建十座新的天然氣發電廠以滿足需求。這引起了當地居民的擔憂，他們擔心噪音、施工以及自身電費可能上漲的問題。"
+    },
+    {
+      "id": "p3",
+      "en": "David Brown, a director at the research group Wood Mackenzie, noted that tech companies are no longer just buying electricity from the grid. They are now acting like energy companies themselves. This shift is happening because these companies have made big promises to reach 'net zero'—a state where they remove as much carbon dioxide from the air as they produce. However, the hunger for power needed to run AI systems is making it difficult to keep those climate promises.",
+      "zh": "研究機構伍德麥肯茲（Wood Mackenzie）的總監大衛·布朗（David Brown）指出，科技公司不再只是從電網購買電力，它們現在表現得就像能源公司一樣。這種轉變是因為這些公司曾做出重大承諾，要達成「淨零排放」，即移除與產生等量的二氧化碳。然而，運作人工智慧系統所需的電力需求，正使得這些氣候承諾變得難以維持。"
+    },
+    {
+      "id": "p4",
+      "en": "To solve this problem, tech companies are looking at many different energy sources. While they continue to support renewable energy like wind and solar, they are also showing a new interest in nuclear power. Because next-generation nuclear technology is still years away from being ready for wide use, companies are trying to find faster solutions. For example, The Verge reports that Google is working with Constellation Energy to modernize eleven existing nuclear reactors across several states. These upgrades aim to add nearly 900 megawatts of power, which is a significant amount of electricity, over the next five years.",
+      "zh": "為了克服這個問題，科技公司正尋求多種不同的能源來源。雖然它們持續支持風能與太陽能等再生能源，但也對核能展現出新的興趣。由於下一代核能技術距離廣泛應用還需要數年時間，企業正試圖尋找更快速的解決方案。例如，邊緣報導指出，谷歌（Google）正與星座能源（Constellation Energy）合作，將跨越多個州的十一座現有核反應爐進行現代化升級。這些升級旨在未來五年內增加近九百百萬瓦的電力，這是一筆相當可觀的電量。"
+    },
+    {
+      "id": "p5",
+      "en": "This trend is not without controversy. Some developers are even building 'shadow grids'—private power systems created only to serve their own data centers. This approach allows tech companies to avoid relying on the public grid, but it also means they are building new energy infrastructure that may last for decades. While some of these projects focus on clean energy, others are deepening the nation’s reliance on fossil fuels, such as natural gas, to ensure that AI systems never lose power.",
+      "zh": "這種趨勢並非沒有爭議。一些開發商甚至正在建造「影子電網」，即專門為自家資料中心服務的私人電力系統。這種做法讓科技公司得以避免依賴公共電網，但也意味著它們正在建設可能持續數十年的新能源基礎設施。雖然其中一些計畫聚焦於潔淨能源，但其他計畫則加深了國家對化石燃料（如天然氣）的依賴，以確保人工智慧系統永不斷電。"
+    },
+    {
+      "id": "p6",
+      "en": "For the communities near these new data centers, the changes can be overwhelming. Residents often feel that they have little control over the massive construction projects happening in their backyards. As one resident told The Verge, people are nervous about the future because they cannot fully imagine the changes that are coming to their quiet towns. The tension between the global need for AI progress and the local need for stable, affordable energy is becoming a major issue in the United States.",
+      "zh": "對於這些新資料中心附近的社區而言，這些改變可能令人難以承受。居民通常感到對於發生在自家後院的大型建設工程幾乎沒有掌控權。正如一位居民告訴邊緣媒體，人們對未來感到緊張，因為他們無法完全想像這些改變將如何影響他們寧靜的城鎮。全球對人工智慧發展的需求，與地方對穩定且負擔得起能源的需求之間的緊張關係，正成為美國的一個重大議題。"
+    },
+    {
+      "id": "p7",
+      "en": "Looking ahead, the relationship between tech companies and energy providers will likely become even closer. Google’s recent purchase of Intersect, a company that builds energy infrastructure, is seen by experts as a sign that tech giants want total control over their power supply. This move suggests that the era of tech companies simply plugging into the wall is over. Instead, they are taking charge of the power grid to ensure their AI systems have the energy they need to grow.",
+      "zh": "展望未來，科技公司與能源供應商之間的關係可能會變得更加緊密。谷歌近期收購了能源基礎設施建設公司 Intersect，被專家視為科技巨頭希望全面掌控電力供應的訊號。此舉暗示科技公司單純「插上插頭」的時代已經結束。相反地，它們正接管電力網，以確保其人工智慧系統擁有成長所需的能源。"
+    },
+    {
+      "id": "p8",
+      "en": "Ultimately, the AI revolution is testing the limits of our current energy systems. As tech companies continue to expand, they will have to balance their need for constant, reliable power with the urgent need to protect the environment. Whether they can succeed in this task remains one of the biggest questions in the technology industry today. For now, the race to build the most powerful AI is also a race to secure the most power, and the results of this competition will affect everyone, from the residents of small towns to the global climate.",
+      "zh": "歸根究柢，人工智慧革命正在測試我們現有能源系統的極限。隨著科技公司持續擴張，它們必須在對持續、可靠電力的需求，與保護環境的迫切需求之間取得平衡。它們能否成功完成這項任務，仍是當今科技產業最大的疑問之一。目前，爭奪最強大人工智慧的競賽，同時也是一場確保獲取最多電力的競賽，而這場競爭的結果將影響每一個人，從偏鄉小鎮的居民到全球氣候皆然。"
+    }
+  ],
+  "wordCount": 712,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "house",
+      "definitionEn": "To provide space or a building for something.",
+      "definitionZh": "容納、安置。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（房子），這裡作動詞用。文中：the giant buildings that house the computers running AI—they require huge amounts of electricity."
+    },
+    {
+      "term": "hunger",
+      "definitionEn": "A strong desire for something.",
+      "definitionZh": "渴望、強烈的需求。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見指生理上的飢餓，這裡指對能源的強烈需求。文中：However, the hunger for power needed to run AI systems is making it difficult to keep those climate promises."
+    },
+    {
+      "term": "plugging into",
+      "definitionEn": "To connect to a power source or network.",
+      "definitionZh": "接上電源、連接到（網路或系統）。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "這裡指單純依賴現有的電力供應系統，而非自己發電。文中：This move suggests that the era of tech companies simply plugging into the wall is over."
+    },
+    {
+      "term": "race",
+      "definitionEn": "A situation where people or groups compete to achieve something first.",
+      "definitionZh": "競賽、競爭。",
+      "partOfSpeech": "noun",
+      "noteZh": "常見指跑步比賽，這裡指科技公司間的激烈競爭。文中：For now, the race to build the most powerful AI is also a race to secure the most power, and the results of this competition will affect everyone, from the residents of small towns to the global climate."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title": "2026’s biggest power play",
+      "publishedAt": "2026-12-31T12:00:00Z"
+    }
+  ],
+  "story": {
+    "id": "ai-energy-demands-and-power-grid-strain",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "According to the article, what is the specific goal of Google's collaboration with Constellation Energy?",
+      "options": {
+        "A": "To build entirely new nuclear power plants in rural areas.",
+        "B": "To upgrade eleven existing nuclear reactors to increase power output.",
+        "C": "To develop next-generation nuclear technology that will be ready in five years.",
+        "D": "To replace fossil fuel plants with solar and wind energy infrastructure."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第四段，Google 與 Constellation Energy 合作的目的是「modernize eleven existing nuclear reactors」（現代化升級現有的 11 座核反應爐），目標是在未來五年內增加近 900 兆瓦的電力。選項 A 錯誤，因為他們是在升級現有設施而非新建；選項 C 錯誤，文中提到下一代核能技術尚需多年才能商用；選項 D 錯誤，文中並未提到要完全取代化石燃料，且該計畫專注於核能。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "What can be inferred about the impact of AI data centers on local communities?",
+      "options": {
+        "A": "They always lead to cheaper electricity prices for nearby residents.",
+        "B": "They are welcomed by residents because they bring modern technology to small towns.",
+        "C": "They can create uncertainty and anxiety due to the scale of construction and infrastructure changes.",
+        "D": "They have no effect on local utility companies or regional power grids."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。根據文章第六段，居民對於數據中心帶來的建設感到焦慮，因為他們無法預見這些變化對寧靜小鎮的影響，且擔心電費上漲與噪音問題。選項 A 與文章描述的居民擔憂（電費可能增加）相反；選項 B 與文中提到的居民緊張情緒不符；選項 D 錯誤，因為文章第二段明確指出數據中心的需求迫使電力公司（如 Entergy）必須新建發電廠，對區域電網有巨大影響。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the fifth paragraph, what does the term 'shadow grids' refer to?",
+      "options": {
+        "A": "Public energy systems that are hidden from the government.",
+        "B": "Private, independent power networks built specifically for data centers.",
+        "C": "Renewable energy sources that are not yet efficient enough to use.",
+        "D": "The backup power systems used only during emergencies or blackouts."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第五段，作者將 'shadow grids' 定義為「private power systems created only to serve their own data centers」（僅為服務自身數據中心而建立的私人電力系統）。這顯示它們是獨立於公共電網之外的專屬設施。選項 A 錯誤，因為這並非指隱瞞政府，而是指私人所有；選項 C 錯誤，文中並未以此定義該詞；選項 D 錯誤，這些電網是用於日常運作而非僅限於緊急備用。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the central message of the article regarding the relationship between AI and energy?",
+      "options": {
+        "A": "Tech companies are successfully meeting their 'net zero' climate goals through AI innovation.",
+        "B": "The growth of AI is primarily a technological challenge rather than an environmental one.",
+        "C": "The rapid expansion of AI is forcing tech companies to become major players in energy production, creating complex environmental and social tensions.",
+        "D": "Nuclear power is the only viable solution for tech companies to satisfy the energy demands of their data centers."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。全文核心在於討論 AI 對電力的巨大需求如何改變科技巨頭的角色（從買家變為能源生產者），以及這如何導致氣候承諾與能源需求之間的衝突，並對地方社區產生影響。選項 A 過於樂觀，文中提到這些承諾難以達成；選項 B 錯誤，文章強調了環境與社會影響；選項 D 錯誤，文中提到公司使用多種能源來源，核能只是其中之一，並非唯一方案。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
