@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-02-new-research-on-cellular-aging-and-bacterial",
+  "slug": "new-research-on-cellular-aging-and-bacterial-jan-2027",
+  "publishedAt": "2027-01-02T02:40:41.106181Z",
+  "category": "health",
+  "title": "New Research Shows Bacteria Can Change Our Internal Clocks",
+  "subtitle": "Scientists discover that tiny pieces of bacteria act as a signal that helps reset the timing of our cells.",
+  "summary": {
+    "en": "Researchers have discovered that bacterial debris can influence the internal clocks of human and animal cells. These internal clocks, which usually follow a 24-hour cycle, help our bodies stay in sync with the environment. While light and food are known to control these rhythms, this new study shows that microbes also play a role. The study suggests that even dead bacteria can cause a shift in cellular timing. This finding could change how we understand the relationship between our health and the tiny organisms living inside us.",
+    "zh": "研究人員發現，細菌殘骸可以影響人類和動物細胞的內在時鐘。這些通常遵循二十四小時週期的內在時鐘，有助於我們的身體與環境保持同步。雖然已知光線和食物會控制這些節律，但這項新研究顯示微生物也扮演了重要角色。研究指出，即使是死亡的細菌也能導致細胞時間發生偏移。這項發現可能會改變我們對自身健康與體內微小生物之間關係的理解。"
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "en": "Every cell in the human body contains a small, complex system that acts like an internal clock. This clock follows a cycle of about 24 hours, helping our bodies know when to be awake, when to sleep, and when to perform other important functions. These systems are known as circadian rhythms. Usually, these clocks stay in balance by following signals from the outside world, such as sunlight, changes in temperature, and the times when we eat our meals.",
+      "zh": "人體的每個細胞都包含一個微小且複雜的系統，運作起來就像一個內建的時鐘。這個時鐘遵循大約二十四小時的週期，幫助我們的身體知道何時該清醒、何時該睡眠，以及何時執行其他重要的生理功能。這些系統被稱為晝夜節律。通常，這些時鐘會透過接收來自外界的訊號來保持平衡，例如陽光、溫度的變化以及我們進食的時間。"
+    },
+    {
+      "id": "p2",
+      "en": "However, new research suggests that there is another signal we have been missing. According to Ars Technica, a team of biologists led by Priya Crosby and Jacqueline Kimmey has found that bacteria can also set these cellular clocks. The researchers, working at the University of Edinburgh and the University of California, Santa Cruz, discovered that exposure to bacteria can change the timing of cells by as much as 12 hours. Surprisingly, this effect happened even when the bacteria were dead.",
+      "zh": "然而，最新的研究顯示，還有另一個我們一直忽略的訊號。根據科技新聞網站 Ars Technica 報導，由克羅斯比 (Priya Crosby) 和基米 (Jacqueline Kimmey) 領導的生物學家團隊發現，細菌也能設定這些細胞時鐘。這些研究人員任職於愛丁堡大學 (University of Edinburgh) 和加州大學聖塔克魯茲分校 (University of California, Santa Cruz)，他們發現接觸細菌可以使細胞的生理時鐘偏移多達十二小時。令人驚訝的是，即使細菌已經死亡，這種影響依然存在。"
+    },
+    {
+      "id": "p3",
+      "en": "To understand how this works, it is helpful to look at how these clocks function. The body has a \"master clock\" located in the brain, which receives information about light through our eyes. This master clock then coordinates smaller clocks found in various parts of the body, such as the liver, lungs, and skin. These clocks work through a feedback loop. Certain proteins turn on specific genes, which then create other proteins called PER and CRY. As these proteins build up, they eventually stop the process that created them. Once the proteins break down, the cycle starts over again. Because this loop does not always take exactly 24 hours on its own, the body needs regular corrections from the environment to stay on track.",
+      "zh": "為了理解其運作機制，觀察這些時鐘的功能很有幫助。人體在大腦中設有一個「主時鐘」，透過眼睛接收光線資訊。接著，這個主時鐘會協調分布在身體各部位（如肝臟、肺部和皮膚）的次級時鐘。這些時鐘透過回饋迴路運作：特定的蛋白質會啟動特定基因，進而產生稱為 PER 和 CRY 的蛋白質。當這些蛋白質累積到一定程度，它們最終會停止產生它們的過程。一旦這些蛋白質分解，週期便重新開始。由於這個迴路本身並不總是精確地維持二十四小時，身體需要來自環境的定期校正，才能保持節奏。"
+    },
+    {
+      "id": "p4",
+      "en": "Crosby and Kimmey had several reasons to believe that microbes—the tiny organisms that live inside and around us—might be involved in this process. Ars Technica noted that the number of microbes in the air often increases at night, and about 15 percent of the bacteria in the human gut follow a daily cycle of rising and falling. Furthermore, previous studies showed that mice raised without any microbes often have disrupted internal clocks, and certain substances produced by gut bacteria were already known to influence the clocks of intestinal cells. However, it was not clear until now if bacteria in general could directly affect the core clock system.",
+      "zh": "克羅斯比和基米有幾個理由相信，微生物——即生活在我們體內及周遭的微小生物——可能參與了這個過程。Ars Technica 指出，空氣中的微生物數量通常在夜間增加，且人體腸道中約百分之十五的細菌遵循著每日起伏的週期。此外，先前的研究顯示，在無菌環境下長大的小鼠，其體內時鐘往往會失調，且已知腸道細菌產生的某些物質會影響腸道細胞的時鐘。然而，直到現在，細菌是否能普遍且直接地影響核心時鐘系統，仍未有定論。"
+    },
+    {
+      "id": "p5",
+      "en": "To find out, the research team designed a series of experiments. They exposed lab dishes containing mouse cells to different types of bacteria. They found that the presence of these bacteria caused the cells to shift their internal timing significantly. While the effect was most dramatic in mouse cells, the team also observed that human cells, as well as cells from plants and algae, responded to the bacteria. This suggests that the ability of bacteria to influence biological timing might be a very common feature in nature.",
+      "zh": "為了找出答案，研究團隊設計了一系列實驗。他們將裝有小鼠細胞的實驗皿暴露在不同類型的細菌中。他們發現，這些細菌的存在導致細胞的內在時間發生了顯著偏移。雖然這種影響在小鼠細胞中最為劇烈，但團隊也觀察到人類細胞，以及植物和藻類的細胞，同樣會對細菌產生反應。這顯示細菌影響生物時間的能力，可能是自然界中非常普遍的特徵。"
+    },
+    {
+      "id": "p6",
+      "en": "This discovery is important because it highlights a hidden connection between our health and the world of microbes. For a long time, scientists focused mostly on how light and food control our internal rhythms. Now, it appears that the tiny organisms living within our bodies may act as another layer of timekeeping. If our internal clocks are not properly set, it can lead to various health problems, as the body may struggle to perform its daily tasks at the right time.",
+      "zh": "這項發現之所以重要，是因為它凸顯了我們健康與微生物世界之間隱藏的連結。長期以來，科學家主要關注光線和食物如何控制我們的內在節律。現在看來，生活在我們體內的微小生物可能扮演了另一層計時器的角色。如果我們的內在時鐘沒有正確設定，可能會導致各種健康問題，因為身體可能難以在正確的時間執行日常任務。"
+    },
+    {
+      "id": "p7",
+      "en": "While this research is a significant step forward, there are still many questions to answer. The team’s findings show that even dead bacterial debris can trigger a response in cells, which is an unexpected result. This means that our bodies might be constantly reacting to the presence of these tiny particles, even when the bacteria are not alive. As researchers continue to study this, they hope to learn more about how these signals work and what they mean for human health. Understanding this relationship could eventually lead to new ways to help people whose internal clocks have been disrupted, perhaps by improving the balance of the microbes in their bodies. For now, the study provides a new perspective on the complex ways that our bodies stay in sync with the world around us.",
+      "zh": "雖然這項研究是向前邁出的重要一步，但仍有許多問題待解。團隊的研究結果顯示，即使是死亡的細菌殘骸也能觸發細胞反應，這是一個意想不到的結果。這意味著即使細菌並未存活，我們的身體可能仍持續對這些微小顆粒的存在做出反應。隨著研究人員持續深入研究，他們希望能進一步了解這些訊號如何運作，以及它們對人類健康意味著什麼。理解這種關係最終可能引領出幫助內在時鐘失調者的新方法，或許可以透過改善體內微生物的平衡來達成。目前而言，這項研究為我們身體與周遭世界保持同步的複雜方式，提供了一個新的視角。"
+    }
+  ],
+  "wordCount": 732,
+  "readingLevel": "B1-B2",
+  "keyTerms": [
+    {
+      "term": "set",
+      "definitionEn": "To adjust or fix something to a particular state or time.",
+      "definitionZh": "調整、設定（時間或狀態）。",
+      "partOfSpeech": "verb",
+      "noteZh": "常見作名詞（一套），這裡作動詞，指調整生理時鐘。文中：bacteria can also set these cellular clocks."
+    },
+    {
+      "term": "build up",
+      "definitionEn": "To increase in quantity or size over a period of time.",
+      "definitionZh": "累積、增長。",
+      "partOfSpeech": "phrasal verb",
+      "noteZh": "由動詞與介系詞組成，意思非字面相加，指蛋白質逐漸累積。文中：As these proteins build up, they eventually stop the process that created them."
+    },
+    {
+      "term": "on track",
+      "definitionEn": "Following the correct path or schedule to achieve a goal.",
+      "definitionZh": "在軌道上、進展順利、符合預期。",
+      "partOfSpeech": "idiom",
+      "noteZh": "常見的慣用語，指維持正確的節奏或進度。文中：the body needs regular corrections from the environment to stay on track."
+    },
+    {
+      "term": "in sync",
+      "definitionEn": "Working or moving at the same time or speed as something else.",
+      "definitionZh": "同步、協調一致。",
+      "partOfSpeech": "idiom",
+      "noteZh": "為 synchronized 的縮寫，指與外界節奏保持一致。文中：the study provides a new perspective on the complex ways that our bodies stay in sync with the world around us."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "title": "Bacterial debris can reset cells' internal clocks",
+      "publishedAt": "2027-01-01T17:01:02Z"
+    }
+  ],
+  "story": {
+    "id": "new-research-on-cellular-aging-and-bacterial-debris",
+    "type": "standalone",
+    "previousArticles": []
+  },
+  "quiz": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "question": "What happens to the internal clocks of cells when they are exposed to bacteria, according to the research findings?",
+      "options": {
+        "A": "The cells stop performing their daily functions entirely.",
+        "B": "The timing of the cells can be shifted by as much as 12 hours.",
+        "C": "The cells immediately start producing more PER and CRY proteins.",
+        "D": "The cells become permanently synced with the master clock in the brain."
+      },
+      "correct": "B",
+      "explanationZh": "正確答案為 B。根據文章第二段，研究團隊發現接觸細菌可以使細胞的生理時鐘偏移長達 12 小時。選項 A 錯誤，因為文章未提到功能停止；選項 C 雖然提到蛋白質，但那是細胞時鐘運作的機制，而非接觸細菌後的直接結果；選項 D 錯誤，因為文章強調細菌是額外的訊號，而非讓細胞與大腦時鐘同步。"
+    },
+    {
+      "id": "q2",
+      "type": "inference",
+      "question": "Based on the information provided, why might the body's internal clock be considered 'imperfect' on its own?",
+      "options": {
+        "A": "Because the feedback loop of protein production and breakdown is not naturally set to exactly 24 hours.",
+        "B": "Because the brain is unable to process light signals without the help of gut bacteria.",
+        "C": "Because the master clock is located in the liver and lungs, which are not efficient at keeping time.",
+        "D": "Because the body is unable to produce enough PER and CRY proteins to last a full day."
+      },
+      "correct": "A",
+      "explanationZh": "正確答案為 A。根據第三段，文章提到細胞內部的回饋迴圈並不總是剛好 24 小時，因此身體需要環境訊號來進行修正。選項 B 錯誤，因為大腦接收光訊號是獨立的；選項 C 錯誤，因為大腦才是主時鐘，肝肺屬於次要時鐘；選項 D 錯誤，文章未提及蛋白質產量不足的問題。"
+    },
+    {
+      "id": "q3",
+      "type": "vocabulary",
+      "question": "In the final paragraph, what does the word 'sync' mean as used in the phrase 'stay in sync with the world around us'?",
+      "options": {
+        "A": "To compete with others for resources.",
+        "B": "To create a physical barrier against external threats.",
+        "C": "To be in harmony or at the same time as something else.",
+        "D": "To analyze the history of environmental changes."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。在文中 'stay in sync' 指的是身體的生理節律與環境（如日照、溫度）保持一致或同步。選項 A、B、D 皆與「同步」或「協調」的語意無關，屬於錯誤的詞彙理解。"
+    },
+    {
+      "id": "q4",
+      "type": "main_idea",
+      "question": "What is the primary significance of the research discussed in the article?",
+      "options": {
+        "A": "It proves that dead bacteria are more dangerous to human health than living ones.",
+        "B": "It suggests that light and food are no longer important for our internal rhythms.",
+        "C": "It identifies a new, previously unknown factor—microbes—that influences our biological clocks.",
+        "D": "It explains why human cells are superior to plant and algae cells in regulating time."
+      },
+      "correct": "C",
+      "explanationZh": "正確答案為 C。本文的核心在於介紹一項新研究，指出除了光線和食物外，微生物（細菌）也是調節生物時鐘的重要訊號。選項 A 錯誤，文中並未探討危險性；選項 B 錯誤，光與食物依然重要，微生物只是「額外」的層面；選項 D 錯誤，文章僅提到影響力在人類細胞更顯著，並未比較優劣。"
+    }
+  ],
+  "aiGenerated": true,
+  "aiModel": "gemini/gemini-3.1-flash-lite",
+  "aiDisclaimer": "本文由 AI 綜合多家報導生成，事實請以原始來源為準。"
+}
